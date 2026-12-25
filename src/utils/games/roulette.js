@@ -179,7 +179,7 @@ exports.execute = async (client, message) => {
 
     await gameInteraction.deferUpdate();
 
-    const shot = Math.random() < (isVip ? 0.35 : 0.5); 
+    const shot = Math.random() < (isVip ? 0.35 : 0.5);
 
     if (shot) {
       gameCollector.stop("shot");

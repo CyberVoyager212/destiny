@@ -45,7 +45,6 @@ exports.execute = async (client, message, args) => {
   const city = args.join(' ');
 
   try {
-    // Geocoding
     const geoRes = await fetch(
       `https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(city)}&count=1&language=tr&format=json`
     );
@@ -58,7 +57,6 @@ exports.execute = async (client, message, args) => {
 
     const { latitude, longitude, name, country } = geoData.results[0];
 
-    // Weather forecast API
     const weatherRes = await fetch(
       `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}` +
       `&daily=weathercode,temperature_2m_max,temperature_2m_min,precipitation_sum,windspeed_10m_max,winddirection_10m_dominant` +
@@ -69,7 +67,6 @@ exports.execute = async (client, message, args) => {
     const cw = data.current_weather;
     const daily = data.daily;
 
-    // Daily rows
     const rows = daily.time.map((timeStr, i) => {
       const icon = WMO_ICONS[daily.weathercode[i]] || '🌡️';
       const max = daily.temperature_2m_max[i];

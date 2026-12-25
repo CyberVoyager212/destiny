@@ -73,7 +73,6 @@ exports.execute = async (client, message, args) => {
     collector.on("collect", async (interaction) => {
       try {
         if (interaction.customId === "confirm") {
-          // Re-check balance at confirm time before transferring
           const currentBalance = (await client.db.get(`money_${message.author.id}`)) || 0;
           if (currentBalance < amount) {
             await interaction.deferUpdate().catch(() => {});

@@ -26,7 +26,6 @@ exports.execute = async (client, message, args) => {
   const sub = args[0]?.toLowerCase();
   const db = client.db;
 
-  // Bilingual subcommand support
   const isDaily = sub === 'daily';
   const isWeekly = sub === 'weekly';
 
@@ -43,7 +42,6 @@ exports.execute = async (client, message, args) => {
   const moneyKey = `money_${userId}`;
 
   if (isWeekly) {
-    // ── weekly ────────────────────────────────────────────────────────────
     const lastKey = `lastWeekly_${userId}`;
     const streakKey = `weeklyStreak_${userId}`;
     const now = Date.now();
@@ -99,7 +97,6 @@ exports.execute = async (client, message, args) => {
     return message.channel.send(`${emojis.bot.succes} | ${responseMsg}`);
 
   } else {
-    // ── daily ─────────────────────────────────────────────────────────────
     const lastKey = `lastDaily_${userId}`;
     const streakKey = `streak_${userId}`;
     const now = Date.now();

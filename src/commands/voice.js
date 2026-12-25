@@ -88,7 +88,7 @@ exports.execute = async (client, message, args) => {
     }
 
   } catch (error) {
-    console.error('vc komutu çalıştırılırken hata oluştu:', error);
+    console.error('error running vc command:', error);
     await errorReply(message, `${emojis.bot.error} | ${await t('error_generic')}`, 8000);
   }
 };

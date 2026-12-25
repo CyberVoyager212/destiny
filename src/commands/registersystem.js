@@ -3,13 +3,11 @@ const { errorReply } = require('../utils/helpers/errorReply');
 const { getLang } = require('../utils/helpers/languageHelper');
 const emojis = require('../emoji.json');
 
-// Aktif menüleri takip et
 const activeMenus = new Map();
 
 exports.execute = async (client, message, args) => {
   const userId = message.author.id;
 
-  // Zaten açık menü varsa eski menüyü temizle
   if (activeMenus.has(userId)) {
     const oldMenu = activeMenus.get(userId);
     if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -21,7 +19,6 @@ exports.execute = async (client, message, args) => {
     activeMenus.delete(userId);
   }
 
-  // Ana menüyü göster
   await showMainMenu(client, message);
 };
 
@@ -32,7 +29,6 @@ async function showMainMenu(client, message) {
   const deleteTimestamp = Math.floor((Date.now() + 5 * 60 * 1000) / 1000);
   const db = client.db;
 
-  // Mevcut sistemi kontrol et
   const kayitsizRolID = await db.get(`kayitsizRol_${guildId}`);
   const kayitsizKanalID = await db.get(`kayitsizKanal_${guildId}`);
   const maleRolID = await db.get(`maleRol_${guildId}`);
@@ -169,7 +165,6 @@ async function setupFlow(client, message, interaction, oldMenuMsg) {
     const maleName = await t('role_male');
     const femaleName = await t('role_female');
 
-    // Roller oluştur
     let kayitsizRol = message.guild.roles.cache.find((r) => r.name === unregName) ||
       await message.guild.roles.create({
         name: unregName,
@@ -194,7 +189,6 @@ async function setupFlow(client, message, interaction, oldMenuMsg) {
         ],
       });
 
-    // Kayıtsız rolü tüm kanallardan engelle
     for (const ch of message.guild.channels.cache.values()) {
       if (ch.id !== kayitsizKanal.id) {
         await ch.permissionOverwrites.edit(kayitsizRol, { VIEW_CHANNEL: false }).catch(() => {});
@@ -219,7 +213,6 @@ async function setupFlow(client, message, interaction, oldMenuMsg) {
         });
     }
 
-    // Veritabanına kaydet
     await db.set(`kayitsizRol_${guildId}`, kayitsizRol.id);
     await db.set(`kayitsizKanal_${guildId}`, kayitsizKanal.id);
     await db.set(`yetkiliRol_${guildId}`, yetkiliRol.id);
@@ -330,7 +323,6 @@ async function deleteFlow(client, message, interaction, oldMenuMsg) {
   const femaleRolID = await db.get(`femaleRol_${guildId}`);
   const otoIsim = await db.get(`autoName_${guildId}`);
 
-  // Rolleri ve kanalı sil
   if (kayitsizRolID) {
     const r = message.guild.roles.cache.get(kayitsizRolID);
     if (r) await r.delete().catch(() => {});

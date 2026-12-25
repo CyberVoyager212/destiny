@@ -1,7 +1,6 @@
 require('events').EventEmitter.defaultMaxListeners = 400;
 process.setMaxListeners(400);
 
-// Patch quick.db to use sqlite3 driver instead of better-sqlite3
 const Sqlite3Driver = require('./utils/database/sqliteDriver');
 const OriginalQuickDB = require('quick.db').QuickDB;
 const PatchedQuickDB = class extends OriginalQuickDB {
@@ -66,7 +65,6 @@ client.setMaxListeners(200);
 client.commands = new Collection();
 client.aliases = new Collection();
 client.games = new Map();
-
 
 const db = new QuickDB();
 client.db = db;
@@ -229,4 +227,3 @@ client.ws.on('debug', (info) => {
 client.login(client.config.token).catch((err) => {
   console.error('An error occurred while logging in the bot:', err);
 });
-

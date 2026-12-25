@@ -431,7 +431,7 @@ exports.execute = async (client, message, args) => {
     try {
       await menuMsg.edit({ embeds: [startEmbed], components: [] });
     } catch (e2) {
-      console.error('Embed güncelleme başarısız:', e2);
+      console.error('Embed update failed:', e2);
     }
   }
 

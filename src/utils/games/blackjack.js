@@ -79,7 +79,6 @@ exports.execute = async (client, message) => {
     );
   }
 
-  // ── Bahis seçim menüsü ──────────────────────────────────────────────────
   const betEmbed = new MessageEmbed()
     .setTitle(isVip ? `👑 [VIP] 🃏 ${await t('bet_title')}` : `${SUCC} 🃏 ${await t('bet_title')}`)
     .setDescription(
@@ -152,17 +151,14 @@ exports.execute = async (client, message) => {
     }
   }
 
-  // Bahsi düş
   await client.eco.removeMoney(user.id, betAmount);
 
-  // ── Deste ve eller ──────────────────────────────────────────────────────
   const deck = createDeck();
   let userHand   = [deck.pop(), deck.pop()];
   let dealerHand = [deck.pop(), deck.pop()];
 
-  // ── İlk blackjack kontrolü ─────────────────────────────────────────────
   if (calculateHandValue(userHand) === 21) {
-    const winnings = Math.floor(betAmount * 2.5); // blackjack 3:2
+    const winnings = Math.floor(betAmount * 2.5);
     await client.eco.addMoney(user.id, winnings);
     const bjEmbed = new MessageEmbed()
       .setTitle('🃏 BLACKJACK!')
@@ -181,7 +177,6 @@ exports.execute = async (client, message) => {
     return;
   }
 
-  // ── Oyun embed + butonları ─────────────────────────────────────────────
   const buildGameEmbed = async (extraDesc = '') => {
     const userVal   = calculateHandValue(userHand);
     const dealerOpen = formatHand([dealerHand[0]]);
@@ -218,7 +213,7 @@ exports.execute = async (client, message) => {
   const collector = menuMsg.createMessageComponentCollector({ filter: gameFilter, time: 120000 });
 
   const finishGame = async (interaction) => {
-    // Dağıtıcı 17'ye gelene kadar çeker
+
     let dealerVal = calculateHandValue(dealerHand);
     while (dealerVal < 17) {
       dealerHand.push(deck.pop());
@@ -230,20 +225,20 @@ exports.execute = async (client, message) => {
     let resultTitle, resultColor, moneyResult;
 
     if (dealerVal > 21 || userVal > dealerVal) {
-      // Kazandı
+
       const winnings = betAmount * 2;
       await client.eco.addMoney(user.id, winnings);
       resultTitle = await t('res_win_title');
       resultColor = 'GOLD';
       moneyResult = `+**${winnings.toLocaleString()}** ${chooseEmoji(winnings)}`;
     } else if (userVal === dealerVal) {
-      // Berabere
+
       await client.eco.addMoney(user.id, betAmount);
       resultTitle = await t('res_draw_title');
       resultColor = 'YELLOW';
       moneyResult = await t('res_draw_money', { bet: betAmount.toLocaleString(), emoji: chooseEmoji(betAmount) });
     } else {
-      // Kaybetti
+
       resultTitle = await t('res_lose_title');
       resultColor = 'RED';
       moneyResult = `-**${betAmount.toLocaleString()}** ${chooseEmoji(betAmount)}`;
@@ -278,7 +273,7 @@ exports.execute = async (client, message) => {
       const userVal = calculateHandValue(userHand);
 
       if (userVal > 21) {
-        // Büst
+
         const bustEmbed = new MessageEmbed()
           .setTitle(await t('bust_title'))
           .setColor('RED')
@@ -299,7 +294,6 @@ exports.execute = async (client, message) => {
         return;
       }
 
-      // 21 ise otomatik dur
       if (userVal === 21) {
         return finishGame(interaction);
       }
@@ -310,7 +304,7 @@ exports.execute = async (client, message) => {
       await finishGame(interaction);
 
     } else if (interaction.customId === 'bj_double') {
-      // Double down: bahsi iki katına çıkar, bir kart çek, otomatik dur
+
       const freshBal = await client.eco.fetchMoney(user.id);
       const freshAmount =
         typeof freshBal === 'object' && freshBal.amount != null

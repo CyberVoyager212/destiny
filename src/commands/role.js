@@ -29,7 +29,6 @@ exports.execute = async (client, message, args) => {
       .filter(Boolean)
       .filter((v, i, a) => a.findIndex((x) => x.id === v.id) === i);
 
-  // ── add ──────────────────────────────────────────────────────────────────
   if (['add', 'give'].includes(sub)) {
     const member = message.mentions.members.first();
     if (!member)
@@ -66,7 +65,6 @@ exports.execute = async (client, message, args) => {
     });
   }
 
-  // ── take ────────────────────────────────────────────────────────────────────
   if (['take', 'remove'].includes(sub)) {
     const member = message.mentions.members.first();
     if (!member)
@@ -114,7 +112,6 @@ exports.execute = async (client, message, args) => {
     });
   }
 
-  // ── delete ───────────────────────────────────────────────────────────────────
   if (['delete', 'sil'].includes(sub)) {
     const targets = args.slice(1);
     if (!targets.length)
@@ -149,7 +146,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // ── create ───────────────────────────────────────────────────────────────
   if (['create'].includes(sub)) {
     const [, isim, renk = 'DEFAULT', izinler = ''] = args;
     if (!isim)
@@ -165,12 +161,11 @@ exports.execute = async (client, message, args) => {
         await t('ok_created', { role: rol.toString(), color: renk })
       );
     } catch (e) {
-      console.error('rol oluştur hata:', e);
+      console.error('role create error:', e);
       return message.reply(`${emojis.bot.error} | ${await t('err_create_failed')}`);
     }
   }
 
-  // ── edit ───────────────────────────────────────────────────────────────
   if (['edit'].includes(sub)) {
     const [, target, renk = null, izinler = null] = args;
     const rol = resolveRole(target);
@@ -187,12 +182,11 @@ exports.execute = async (client, message, args) => {
         await t('ok_edited', { role: rol.name })
       );
     } catch (e) {
-      console.error('rol düzenle hata:', e);
+      console.error('role edit error:', e);
       return message.reply(`${emojis.bot.error} | ${await t('err_edit_failed')}`);
     }
   }
 
-  // ── list ─────────────────────────────────────────────────────────────────
   if (['list'].includes(sub)) {
 
     const member = args[1]
@@ -226,7 +220,6 @@ exports.execute = async (client, message, args) => {
     });
   }
 
-  // ── yardım ────────────────────────────────────────────────────────────────
   return message.reply(
     await t('err_invalid_sub')
   );

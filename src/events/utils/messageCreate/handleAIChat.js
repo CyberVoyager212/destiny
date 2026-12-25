@@ -4,7 +4,7 @@ const { sendWithTyping } = require('./helpers');
 const { getEventLang } = require('../eventLang');
 const { getUserLang } = require('../../../utils/helpers/languageHelper');
 
-// Periodic cleanup for aiChatBuffers / aiChatTimeouts so they don't grow forever
+
 const AI_CHAT_CLEANUP_INTERVAL_MS = 10 * 60 * 1000;
 const AI_CHAT_BUFFER_MAX_AGE_MS = 10 * 60 * 1000;
 setInterval(() => {
@@ -18,8 +18,8 @@ setInterval(() => {
     }
   }
   if (global.aiChatTimeouts) {
-    // These timeouts are only 30s; anything still registered after 2 minutes
-    // is orphaned (its callback deletes the entry when it fires).
+
+
     for (const [key, timeout] of global.aiChatTimeouts) {
       if (!timeout || now - (timeout._aiChatSetAt || 0) > 120000) {
         if (timeout) clearTimeout(timeout);
@@ -59,7 +59,7 @@ module.exports = async (client, message) => {
   const botNameFilter = (global.botName || 'destiny').toLowerCase();
   const msgContentTrimmed = content.trim().toLowerCase();
 
-  // Accept both Turkish and English internal command words
+
   const setupCommands = [
     `${botNameFilter} ?ayarla`,
     `${botNameFilter} ?ayar`,

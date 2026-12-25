@@ -21,10 +21,10 @@ function canSendReport() {
 let isReporting = false;
 
 async function reportError(client, err, context = {}) {
-  // If debug is false in botConfig, do NOT log anywhere!
+
   if (botConfig && botConfig.debug === false) return;
 
-  if (isReporting) return; // Prevent recursion
+  if (isReporting) return;
   isReporting = true;
 
   try {

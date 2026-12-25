@@ -66,11 +66,11 @@ exports.execute = async (client, message, args) => {
             ],
           },
         ],
-        reason: 'Sticky assets kanalı (yapışkan mesaj görselleri) oluşturuldu.',
+        reason: 'Sticky assets channel (sticky message images) created.',
       });
       return ch;
     } catch (err) {
-      console.error('Assets kanalı oluşturulamadı:', err);
+      console.error('Could not create assets channel:', err);
       try {
         const ch2 = await guild.channels.create('sticky-assets', {
           type: 'GUILD_TEXT',
@@ -91,11 +91,11 @@ exports.execute = async (client, message, args) => {
             },
           ],
           reason:
-            'Sticky assets kanalı (yapışkan mesaj görselleri) oluşturuldu.',
+            'Sticky assets channel (sticky message images) created.',
         });
         return ch2;
       } catch (err2) {
-        console.error('Assets kanalı (fallback) oluşturulamadı:', err2);
+        console.error('Could not create assets channel (fallback):', err2);
         return null;
       }
     }
@@ -709,7 +709,7 @@ exports.execute = async (client, message, args) => {
             .catch(() => null);
           if (m) await m.delete().catch(() => {});
         } catch (err) {
-          console.warn('Yapışkan mesaj silinirken (mesaj) hata:', err);
+          console.warn('Error deleting sticky message:', err);
         }
       }
 
@@ -719,7 +719,7 @@ exports.execute = async (client, message, args) => {
           const w = webhooks.get(data.webhook.id);
           if (w) await w.delete().catch(() => {});
         } catch (err) {
-          console.warn('Yapışkan webhook silinirken hata:', err);
+          console.warn('Error deleting sticky webhook:', err);
         }
       }
 
@@ -729,10 +729,10 @@ exports.execute = async (client, message, args) => {
           if (assets && assets.id !== target.id) {
             await assets.delete().catch(() => {});
           } else if (assets && assets.id === target.id) {
-            console.warn('Assets kanalı hedef kanal ile aynı, silme atlandı.');
+            console.warn('Assets channel same as target, delete skipped.');
           }
         } catch (err) {
-          console.warn('Assets kanalı silinirken hata:', err);
+          console.warn('Error deleting assets channel:', err);
         }
       }
 

@@ -25,7 +25,6 @@ exports.execute = async (client, message, args) => {
   const userLang = await getUserLang(userId);
   const t = async (key, placeholders = {}) => await getLang(userId, 'loan', key, placeholders);
 
-  // ── borrow ────────────────────────────────────────────────────────────────
   if (sub === 'borrow') {
     if (!args[1] || isNaN(args[1]) || parseInt(args[1]) <= 0) {
       await errorReply(message, `${emojis.bot.error} | ${await t('borrow_invalid_amount')}`, 8000);
@@ -87,7 +86,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── pay ───────────────────────────────────────────────────────────────────
   if (sub === 'pay') {
     if (!args[1] || isNaN(args[1]) || parseInt(args[1]) <= 0) {
       await errorReply(message, `${emojis.bot.error} | ${await t('pay_invalid_amount')}`, 8000);
@@ -155,7 +153,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── status ────────────────────────────────────────────────────────────────
   if (sub === 'status') {
     const loanData = (await client.db.get(`loan_${userId}`)) || { amount: 0, time: null };
     const creditScore = (await client.db.get(`credit_${userId}`)) || 100;

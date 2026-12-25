@@ -43,7 +43,7 @@ module.exports = async (client, message) => {
           console.error('Engel webhook hata:', err);
         });
     } catch (err) {
-      console.error('Engel sistemi hatası:', err);
+      console.error('Block system error:', err);
       try {
         const errorMsg = await getEventLang(message.author.id, 'word_filter_error', {
           emoji: emojis.bot.error,

@@ -132,7 +132,6 @@ exports.execute = async (client, message) => {
     return null;
   };
 
-  // ---------- Flows ----------
 
   const flowRename = async (interaction) => {
     const raw1 = await askInput(interaction, 'prompt_rename_cmd');
@@ -147,7 +146,6 @@ exports.execute = async (client, message) => {
     if (!NAME_REGEX.test(newName)) return fail(interaction, 'error_invalid_name');
     if (newName === found.canonical) return fail(interaction, 'error_same_name');
 
-    // Conflict: another command already owns this trigger
     const conflict = findOtherCommand(newName, found.canonical);
     if (conflict) {
       await runConflictFlow(interaction, found, conflict, newName);
@@ -218,7 +216,6 @@ exports.execute = async (client, message) => {
         return;
       }
 
-      // upref_c_rename: give the conflicting command a different name
       const rawOther = await askInput(ci, 'prompt_other_newname', { cmd: `\`${conflict.canonical}\`` });
       if (rawOther === null) {
         await interaction.followUp({
@@ -330,7 +327,6 @@ exports.execute = async (client, message) => {
     await refreshMenu(interaction);
   };
 
-  // ---------- Menu ----------
 
   const menuMsg = await message.channel.send({
     embeds: [await buildEmbed()],

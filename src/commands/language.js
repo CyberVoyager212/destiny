@@ -8,7 +8,6 @@ exports.execute = async (client, message, args) => {
   const currentLang = await getUserLang(userId);
   const texts = getCommandLang(currentLang, 'language');
 
-  // Build language options for select menu
   const options = Object.entries(SUPPORTED_LANGS).map(([code, info]) => ({
     label: `${info.flag} ${info.name}`,
     value: code,
@@ -54,7 +53,6 @@ exports.execute = async (client, message, args) => {
 
       await setUserLang(userId, selectedLang);
       
-      // Get texts in NEW language
       const newTexts = getCommandLang(selectedLang, 'language');
       const selectedLangInfo = SUPPORTED_LANGS[selectedLang];
 
@@ -80,7 +78,6 @@ exports.execute = async (client, message, args) => {
         ephemeral: true,
       });
 
-      // Update main message with new language
       const updatedOptions = Object.entries(SUPPORTED_LANGS).map(([code, info]) => ({
         label: `${info.flag} ${info.name}`,
         value: code,

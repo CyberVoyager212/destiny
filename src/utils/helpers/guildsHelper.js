@@ -35,7 +35,7 @@ async function handleGuildsFlow(client, interaction, menuMsg, userMsg, timer) {
 
   const titleText = await getUtilLang(userId, 'guilds_title');
   const descTitle = await getUtilLang(userId, 'guilds_desc');
-  
+
   let listStr = descTitle + '\n\n';
   for (let i = 0; i < guilds.length; i++) {
     const g = guilds[i];

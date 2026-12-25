@@ -20,5 +20,7 @@
   "error_outgoing_not_found": "Canale di addio non trovato~",
   "success_setup": "Sistema di benvenuto e addio configurato con successo~",
   "error_save": "Errore durante il salvataggio delle impostazioni!",
-  "command_guide": "Apre il menu benvenuto/uscita (pulsanti: Configura, Disattiva).\nDopo «Configura», invia nel canale:\n<#canaleBenvenuto> ; <#canaleUscita> ; messaggioIngresso ; messaggioUscita [; otorol tipo @ruoli] [; otoisim tipo nome]\n• otorol/otoisim: tipo = `kullanıcı` (membri) o `bot`.\n• Variabili: $etiket (menzione), $sayı (n. membri), $katılım (data di arrivo, solo ingresso), $davet (invitante, solo ingresso), $embed;Titolo (trasforma il messaggio in embed).\nEsempio: {prefix}welcomegoodbye poi #benvenuto ; #addio ; Benvenuto $etiket! ; Arrivederci $etiket ; otorol kullanıcı @Membro"
+  "command_guide": "Apre il menu benvenuto/uscita (pulsanti: Configura, Disattiva).\nDopo «Configura», invia nel canale:\n<#canaleBenvenuto> ; <#canaleUscita> ; messaggioIngresso ; messaggioUscita [; otorol tipo @ruoli] [; otoisim tipo nome]\n• otorol/otoisim: tipo = `kullanıcı` (membri) o `bot`.\n• Variabili: $etiket (menzione), $sayı (n. membri), $katılım (data di arrivo, solo ingresso), $davet (invitante, solo ingresso), $embed;Titolo (trasforma il messaggio in embed).\nEsempio: {prefix}welcomegoodbye poi #benvenuto ; #addio ; Benvenuto $etiket! ; Arrivederci $etiket ; otorol kullanıcı @Membro",
+  "type_user": "Utente",
+  "type_bot": "Bot"
 }

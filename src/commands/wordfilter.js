@@ -5,7 +5,6 @@ const db = new QuickDB();
 const { MessageEmbed, MessageActionRow, MessageButton } = require("discord.js");
 const emojis = require("../emoji.json");
 
-// Aktif menüleri takip et
 const activeMenus = new Map();
 
 exports.execute = async (client, message, args) => {
@@ -14,7 +13,6 @@ exports.execute = async (client, message, args) => {
     const userLang = await getUserLang(userId);
     const t = async (key, placeholders = {}) => await getLang(userId, 'wordfilter', key, placeholders);
     
-    // Zaten açık menü varsa eski menüyü temizle
     if (activeMenus.has(userId)) {
       const oldMenu = activeMenus.get(userId);
       if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -26,7 +24,6 @@ exports.execute = async (client, message, args) => {
       activeMenus.delete(userId);
     }
     
-    // Ana menüyü göster
     await showMainMenu(client, message, userLang);
   } catch (err) {
     console.error("wordfilter error:", err);

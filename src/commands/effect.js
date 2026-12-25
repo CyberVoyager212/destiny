@@ -32,7 +32,6 @@ exports.execute = async (client, message, args) => {
   const sub = args[0]?.toLowerCase();
   const rest = args.slice(1);
 
-  // ── avatar füzyon ──────────────────────────────────────────────────────────
   if (sub === 'avatar') {
     if (!message.guild.me.permissions.has('ATTACH_FILES'))
       return message.reply(`${emojis.bot.error} | ${await t('error_no_permission')}`);
@@ -64,7 +63,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── bulanık ────────────────────────────────────────────────────────────────
   if (sub === 'blur'){
     try {
       const member = resolveMember(message, rest);
@@ -77,12 +75,11 @@ exports.execute = async (client, message, args) => {
         files: [new MessageAttachment(img, 'blur.png')],
       });
     } catch (e) {
-      console.error('efekt bulanık hata:', e);
+      console.error('blur effect error:', e);
       return message.reply(`${emojis.bot.error} | ${await t('error_blur')}`);
     }
   }
 
-  // ── drake ──────────────────────────────────────────────────────────────────
   if (sub === 'drake') {
     const split = rest.join(' ').split(',');
     if (!split[0]?.trim() || !split[1]?.trim())
@@ -103,7 +100,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── captcha ────────────────────────────────────────────────────────────────
   if (sub === 'captcha') {
     const member = resolveMember(message, rest);
     const waitMsg = await message.channel.send(`${await t('preparing_captcha')}`);
@@ -122,7 +118,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // ── changemymind ───────────────────────────────────────────────────────────
   if (sub === 'changemymind' || sub === 'cmm') {
     if (!rest.length)
       return message.reply(`${emojis.bot.error} | ${await t('error_no_text')}`);
@@ -136,7 +131,6 @@ exports.execute = async (client, message, args) => {
     return message.channel.send({ content: `${emojis.bot.succes} | ${await t('success_ready')}`, embeds: [embed] });
   }
 
-  // ── facepalm ────────────────────────────────────────────────────────────────
   if (sub === 'facepalm') {
     const member = resolveMember(message, rest);
     const m = await message.channel.send(`${await t('preparing_facepalm')}`);
@@ -158,7 +152,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── eject ────────────────────────────────────────────────────────────────
   if (sub === 'eject') {
     try {
       const member = rest.length > 0 ? resolveMember(message, rest) : message.member;
@@ -180,7 +173,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── minecraft ──────────────────────────────────────────────────────────────
   if (sub === 'minecraft' || sub === 'mc') {
     const text = rest.join(' ').trim();
     if (!text)
@@ -188,7 +180,7 @@ exports.execute = async (client, message, args) => {
     try {
       const icon = Math.floor(Math.random() * 45) + 1;
       const res = await fetch(`https://api.alexflipnote.dev/achievement?text=${encodeURIComponent(text)}&icon=${icon}`);
-      if (!res.ok) throw new Error(`API Hatası: ${res.status}`);
+      if (!res.ok) throw new Error(`API Error: ${res.status}`);
       const imgBuffer = await res.buffer();
       const att = new MessageAttachment(imgBuffer, 'achievement.png');
       const embed = new MessageEmbed()
@@ -203,7 +195,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── skin ──────────────────────────────────────────────────────────────────
   if (sub === 'skin') {
     const name = rest.join(' ');
     if (!name)
@@ -224,7 +215,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── pat ────────────────────────────────────────────────────────────────────
   if (sub === 'pat') {
     const member = resolveMember(message, rest);
     try {
@@ -242,7 +232,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── yardım ─────────────────────────────────────────────────────────────────
   return message.reply(
     `${emojis.bot.error} | ${await t('error_invalid_sub')}`
   );

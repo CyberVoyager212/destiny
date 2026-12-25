@@ -2,13 +2,11 @@ const { MessageEmbed, MessageActionRow, MessageSelectMenu, MessageButton } = req
 const { errorReply } = require('../utils/helpers/errorReply');
 const { getUserLang, getLang } = require('../utils/helpers/languageHelper');
 const emojis = require("../emoji.json");
-// Aktif menüleri takip et
 const activeMenus = new Map();
 
 exports.execute = async (client, message, args) => {
   const userId = message.author.id;
   
-  // Zaten açık menü varsa eski menüyü temizle
   if (activeMenus.has(userId)) {
     const oldMenu = activeMenus.get(userId);
     if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -20,7 +18,6 @@ exports.execute = async (client, message, args) => {
     activeMenus.delete(userId);
   }
   
-  // Ana menüyü göster
   await showMainMenu(client, message);
 };
 
@@ -47,15 +44,19 @@ async function showMainMenu(client, message) {
   
   if (isEnabled && currentConfig) {
     if (Object.keys(currentConfig.otorol || {}).length > 0) {
-      const otorolText = Object.entries(currentConfig.otorol).map(([type, roles]) => 
-        `**${type}:** ${roles.map(r => `<@&${r}>`).join(', ')}`
-      ).join('\n');
+      const otorolText = (await Promise.all(
+        Object.entries(currentConfig.otorol).map(async ([type, roles]) =>
+          `**${type === 'kullanıcı' ? await t('type_user') : type === 'bot' ? await t('type_bot') : type}:** ${roles.map(r => `<@&${r}>`).join(', ')}`
+        )
+      )).join('\n');
       embed.addField(await t('field_autorole'), otorolText.length > 1000 ? otorolText.slice(0, 1000) + '…' : otorolText, false);
     }
     if (Object.keys(currentConfig.otoisim || {}).length > 0) {
-      const otoisimText = Object.entries(currentConfig.otoisim).map(([type, name]) => 
-        `**${type}:** ${name}`
-      ).join('\n');
+      const otoisimText = (await Promise.all(
+        Object.entries(currentConfig.otoisim).map(async ([type, name]) =>
+          `**${type === 'kullanıcı' ? await t('type_user') : type === 'bot' ? await t('type_bot') : type}:** ${name}`
+        )
+      )).join('\n');
       embed.addField(await t('field_autoname'), otoisimText, false);
     }
   }

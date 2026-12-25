@@ -12,11 +12,6 @@ async function sleep(ms) {
   return new Promise((res) => setTimeout(res, ms));
 }
 
-/**
- * Checks if a user is VIP.
- * @param {string} userId
- * @returns {Promise<boolean>}
- */
 async function getVipStatus(userId) {
   const vips = (await db.get('vips')) || {};
   const vipData = vips[userId];
@@ -39,11 +34,6 @@ const LIMITS = {
   },
 };
 
-/**
- * Checks daily, minute and token limits and consumes 1 token if allowed.
- * @param {string} userId
- * @returns {Promise<object>}
- */
 const { getUtilLang } = require('./utilLang');
 
 async function checkAndConsumeToken(userId, username = 'Kullanıcı') {
@@ -141,10 +131,6 @@ async function checkAndConsumeToken(userId, username = 'Kullanıcı') {
   };
 }
 
-/**
- * Refunds a token and removes the last request timestamp.
- * @param {string} userId
- */
 async function refundToken(userId) {
   const isVip = await getVipStatus(userId);
   const config = isVip ? LIMITS.vip : LIMITS.normal;
@@ -162,11 +148,6 @@ async function refundToken(userId) {
   }
 }
 
-/**
- * Returns the current token and rate limit status without consuming.
- * @param {string} userId
- * @returns {Promise<object>}
- */
 async function getTokenStatus(userId) {
   const isVip = await getVipStatus(userId);
   const config = isVip ? LIMITS.vip : LIMITS.normal;
@@ -218,14 +199,6 @@ async function getTokenStatus(userId) {
   };
 }
 
-/**
- * Centrally performs HTTP request to OpenRouter API (acting as the consolidated "curl").
- * @param {string} apiKey
- * @param {Array} messages
- * @param {string} model
- * @param {object} customOptions
- * @returns {Promise<object>}
- */
 async function fetchChatFromGroq(
   apiKey,
   messages,
@@ -261,22 +234,22 @@ async function fetchChatFromGroq(
         },
         timeout: customOptions.timeout || 40000,
       });
-      break; // başarılı, döngüden çık
+      break;
     } catch (error) {
-      // Rate limit (429) hatası mı kontrol et
+
       if (error.response && error.response.status === 429) {
         const retryAfter = parseInt(error.response.headers['retry-after']) || 20;
         const retryMs = retryAfter * 1000;
-        
+
         console.log(`[Groq Rate Limit] Retry attempt ${retryAttempt + 1}/${maxRetries}, waiting ${retryAfter}s...`);
-        
+
         if (retryAttempt < maxRetries) {
           await sleep(retryMs);
           retryAttempt++;
-          continue; // tekrar dene
+          continue;
         }
       }
-      // Rate limit değil veya max retry aşıldı, hatayı fırlat
+
       throw error;
     }
   }
@@ -333,7 +306,7 @@ async function fetchChatFromGroq(
 
   if (content && typeof content === 'string') {
     content = content.trim();
-    // <think>...</think> bloklarını kaldır
+
     content = content.replace(/<think>[\s\S]*?<\/think>/gi, '').trim();
   } else {
     content = 'No AI response received.';
@@ -368,13 +341,6 @@ async function fetchChatFromGroq(
   return { text: String(content).trim(), suggestions };
 }
 
-/**
- * Handles full AI request cycle: Token limits, VIP adjustments, centralized API request, ads and response signatures.
- * @param {object} client
- * @param {object} messageOrInteraction
- * @param {object} options
- * @returns {Promise<object>}
- */
 async function requestAI(client, messageOrInteraction, options = {}) {
   const isInteraction = !messageOrInteraction.author;
   const user = isInteraction

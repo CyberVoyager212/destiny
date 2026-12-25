@@ -35,7 +35,7 @@ module.exports = async (client, interaction, db) => {
     });
   }
 
-  // İsim değiştir
+
   if (action === 'rename') {
     const text = await getEventLang(userId, 'ps_rename_prompt');
     await interaction.reply({ 
@@ -89,7 +89,7 @@ module.exports = async (client, interaction, db) => {
     });
   }
 
-  // Kilitle/Aç
+
   if (action === 'lock') {
     const me = guild.members.me || (await guild.members.fetchMe().catch(() => null));
     if (!me || !me.permissions.has(Permissions.FLAGS.MANAGE_CHANNELS)) {
@@ -135,7 +135,7 @@ module.exports = async (client, interaction, db) => {
     }
   }
 
-  // Davet et
+
   if (action === 'invite') {
     const invitePrompt = await getEventLang(userId, 'ps_invite_prompt');
     await interaction.reply({ 
@@ -196,7 +196,7 @@ module.exports = async (client, interaction, db) => {
     });
   }
 
-  // Kullanıcı at
+
   if (action === 'kick') {
     const kickPrompt = await getEventLang(userId, 'ps_kick_prompt');
     await interaction.reply({ 
@@ -271,7 +271,7 @@ module.exports = async (client, interaction, db) => {
     });
   }
 
-  // Odayı sil
+
   if (action === 'delete') {
     const deletingText = await getEventLang(userId, 'ps_deleting');
     await interaction.reply({ 

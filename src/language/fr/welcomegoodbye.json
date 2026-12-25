@@ -20,5 +20,7 @@
   "error_outgoing_not_found": "Salon de départ introuvable~",
   "success_setup": "Système de bienvenue et départ configuré avec succès~",
   "error_save": "Erreur lors de l'enregistrement des paramètres !",
-  "command_guide": "Ouvre le menu de bienvenue/départ (boutons : Configurer, Désactiver).\nAprès « Configurer », envoyez dans le salon :\n<#salonBienvenue> ; <#salonDépart> ; messageEntrée ; messageSortie [; otorol type @rôles] [; otoisim type nom]\n• otorol/otoisim : type = `kullanıcı` (membres) ou `bot`.\n• Variables : $etiket (mention), $sayı (nb de membres), $katılım (date d'arrivée, entrée), $davet (inviteur, entrée), $embed;Titre (transforme le message en embed).\nExemple : {prefix}welcomegoodbye puis #bienvenue ; #au-revoir ; Bienvenue $etiket ! ; Au revoir $etiket ; otorol kullanıcı @Membre"
+  "command_guide": "Ouvre le menu de bienvenue/départ (boutons : Configurer, Désactiver).\nAprès « Configurer », envoyez dans le salon :\n<#salonBienvenue> ; <#salonDépart> ; messageEntrée ; messageSortie [; otorol type @rôles] [; otoisim type nom]\n• otorol/otoisim : type = `kullanıcı` (membres) ou `bot`.\n• Variables : $etiket (mention), $sayı (nb de membres), $katılım (date d'arrivée, entrée), $davet (inviteur, entrée), $embed;Titre (transforme le message en embed).\nExemple : {prefix}welcomegoodbye puis #bienvenue ; #au-revoir ; Bienvenue $etiket ! ; Au revoir $etiket ; otorol kullanıcı @Membre",
+  "type_user": "Utilisateur",
+  "type_bot": "Bot"
 }

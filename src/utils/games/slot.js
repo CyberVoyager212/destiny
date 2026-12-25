@@ -42,7 +42,6 @@ exports.execute = async (client, message) => {
     );
   }
 
-  // ── Bahis seçim menüsü ──────────────────────────────────────────────────
   const betEmbed = new MessageEmbed()
     .setTitle(isVip ? await t('slot_bet_title_vip') : await t('slot_bet_title'))
     .setDescription(
@@ -108,7 +107,6 @@ exports.execute = async (client, message) => {
 
   await client.eco.removeMoney(user.id, betAmount);
 
-  // ── Spin ────────────────────────────────────────────────────────────────
   const slotEmojis   = [emojis.slot?.slot1 || '🍒', emojis.slot?.slot2 || '🍋', emojis.slot?.slot3 || '⭐'];
   const spin         = emojis.slot?.spinning || '🔄';
   const multipliers  = { 0: 2, 1: 3, 2: 4 };
@@ -132,7 +130,6 @@ exports.execute = async (client, message) => {
 
   await new Promise((r) => setTimeout(r, 1500));
 
-  // VIP için kazanma ihtimali biraz daha yüksek
   const winChance = isVip ? 0.55 : 0.45;
   const win       = Math.random() < winChance;
   const pick      = Math.floor(Math.random() * slotEmojis.length);
@@ -140,7 +137,6 @@ exports.execute = async (client, message) => {
     ? Array(3).fill(slotEmojis[pick])
     : Array.from({ length: 3 }, () => slotEmojis[Math.floor(Math.random() * slotEmojis.length)]);
 
-  // Tek tek aç animasyonu
   const revealed = [spin, spin, spin];
   for (let i = 0; i < 3; i++) {
     revealed[i] = finalSlots[i];
@@ -152,7 +148,6 @@ exports.execute = async (client, message) => {
     await new Promise((r) => setTimeout(r, 500));
   }
 
-  // Sonuç
   let resultEmbed;
   if (win) {
     const reward = betAmount * multipliers[pick];

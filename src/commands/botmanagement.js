@@ -18,10 +18,9 @@ const { handleGuildsFlow } = require('../utils/helpers/guildsHelper.js');
 const SUCC = (emojis.bot && emojis.bot.succes) || '✅';
 const ERR = (emojis.bot && emojis.bot.error) || '❌';
 
-const DELETE_DELAY = 60_000; // ms — menü etkileşimsiz kalırsa silinir
+const DELETE_DELAY = 60_000;
 const CMD = 'botmanagement';
 
-// ─── Yetki ───────────────────────────────────────────────────────────────────
 function getOwnerId(client) {
   return (client.config && client.config.ownerId) || botConfig.ownerId;
 }
@@ -37,7 +36,6 @@ function makeT(userId) {
   return async (key, placeholders = {}) => getLang(userId, CMD, key, placeholders);
 }
 
-// ─── Timer yardımcısı — sıfırlanabilir ───────────────────────────────────────
 function makeTimer(ms, ...msgs) {
   let handle = setTimeout(() => {
     for (const m of msgs) m?.delete().catch(() => {});
@@ -55,8 +53,6 @@ function makeTimer(ms, ...msgs) {
   };
 }
 
-// ─── Embed yardımcıları ───────────────────────────────────────────────────────
-/** deleteAt: Unix saniye cinsinden silinme zamanı */
 async function footerWithTimer(client, deleteAt, t) {
   return {
     text: await t('footer_bot_mgmt', { username: client.user.username }),
@@ -81,7 +77,6 @@ async function errEmbed(client, desc, deleteAt, t) {
     .setFooter(await footerWithTimer(client, deleteAt, t));
 }
 
-// ─── Restart / Shutdown ───────────────────────────────────────────────────────
 async function doRestart(client, message, t) {
   const ts = Math.floor(Date.now() / 1000) + 5;
   const msg = await message.channel.send(
@@ -120,7 +115,6 @@ async function doShutdown(client, message) {
   process.exit(0);
 }
 
-// ─── Bakım yardımcıları ───────────────────────────────────────────────────────
 async function getKapaliKomutlar(db) {
   const rows = await db.all();
   return rows
@@ -151,7 +145,6 @@ async function komutSil(db, name) {
   await db.delete(`kapaliKomut_${name.toLowerCase()}`);
 }
 
-// ─── KOMUT AKIŞI ─────────────────────────────────────────────────────────────
 async function handleKomutFlow(
   client,
   interaction,
@@ -214,7 +207,6 @@ async function handleKomutFlow(
   await acI.deferUpdate();
   const action = acI.customId;
 
-  // ── EKLE ──────────────────────────────────────────────────────────────────
   if (action === 'ky_ekle') {
     let da = Math.floor((Date.now() + 30000) / 1000);
     const sorEmbed = new MessageEmbed()
@@ -264,7 +256,6 @@ async function handleKomutFlow(
     return;
   }
 
-  // ── SİL ───────────────────────────────────────────────────────────────────
   if (action === 'ky_sil') {
     const kap = await getKapaliKomutlar(db);
     if (!kap.length) {
@@ -342,7 +333,6 @@ async function handleKomutFlow(
     return;
   }
 
-  // ── LİSTE ─────────────────────────────────────────────────────────────────
   if (action === 'ky_liste') {
     timer.reset(DELETE_DELAY);
     const da = Math.floor((Date.now() + DELETE_DELAY) / 1000);
@@ -365,7 +355,6 @@ async function handleKomutFlow(
   }
 }
 
-// ─── BAKIM AKIŞI ─────────────────────────────────────────────────────────────
 async function handleBakimFlow(client, interaction, menuMsg, userMsg, timer, t) {
   timer.reset(DELETE_DELAY);
   let deleteAt = Math.floor((Date.now() + DELETE_DELAY) / 1000);
@@ -451,7 +440,6 @@ async function handleBakimFlow(client, interaction, menuMsg, userMsg, timer, t) 
   const cat = catI.values[0];
   await catI.deferUpdate();
 
-  // ── STATUS ─────────────────────────────────────────────────────────────────
   if (cat === 'status') {
     const kap = await getKapaliKomutlar(db);
     const closedShort = await t('status_closed_short');
@@ -473,7 +461,6 @@ async function handleBakimFlow(client, interaction, menuMsg, userMsg, timer, t) 
     return;
   }
 
-  // ── AI toggle ──────────────────────────────────────────────────────────────
   if (cat === 'ai') {
     if (aiK) await db.delete('bakim_aiKapali');
     else await db.set('bakim_aiKapali', true);
@@ -492,7 +479,6 @@ async function handleBakimFlow(client, interaction, menuMsg, userMsg, timer, t) 
     return;
   }
 
-  // ── BOT toggle ─────────────────────────────────────────────────────────────
   if (cat === 'bot') {
     if (botK) await db.delete('bakim_botKapali');
     else await db.set('bakim_botKapali', true);
@@ -511,7 +497,6 @@ async function handleBakimFlow(client, interaction, menuMsg, userMsg, timer, t) 
     return;
   }
 
-  // ── COMMAND ────────────────────────────────────────────────────────────────
   if (cat === 'command') {
     await handleKomutFlow(
       client,
@@ -527,7 +512,6 @@ async function handleBakimFlow(client, interaction, menuMsg, userMsg, timer, t) 
   }
 }
 
-// ─── ANA MENÜ ─────────────────────────────────────────────────────────────────
 async function showMenu(client, message, t) {
   const db = client.db;
   const aiK = Boolean(await db.get('bakim_aiKapali'));
@@ -612,7 +596,6 @@ async function showMenu(client, message, t) {
   });
 
   collector.on('collect', async (interaction) => {
-    // ── Restart ──────────────────────────────────────────────────────────────
     if (interaction.customId === 'by_restart') {
       timer.cancel();
       collector.stop('used');
@@ -623,7 +606,6 @@ async function showMenu(client, message, t) {
       return;
     }
 
-    // ── Shutdown ─────────────────────────────────────────────────────────────
     if (interaction.customId === 'by_shutdown') {
       if (!isOwner(client, message.author.id)) {
         timer.reset(DELETE_DELAY);
@@ -649,14 +631,12 @@ async function showMenu(client, message, t) {
       return;
     }
 
-    // ── Bakım ─────────────────────────────────────────────────────────────────
     if (interaction.customId === 'by_bakim') {
       collector.stop('used');
       await handleBakimFlow(client, interaction, menuMsg, message, timer, t);
       return;
     }
 
-    // ── Status ────────────────────────────────────────────────────────────────
     if (interaction.customId === 'by_status') {
       timer.reset(DELETE_DELAY);
       const da = Math.floor((Date.now() + DELETE_DELAY) / 1000);
@@ -729,7 +709,6 @@ async function showMenu(client, message, t) {
       return;
     }
 
-    // ── Sunucular ─────────────────────────────────────────────────────────────
     if (interaction.customId === 'by_guilds') {
       collector.stop('used');
       await handleGuildsFlow(client, interaction, menuMsg, message, timer);
@@ -746,7 +725,6 @@ async function showMenu(client, message, t) {
   });
 }
 
-// ─── EXPORTS ──────────────────────────────────────────────────────────────────
 exports.help = {
   name: 'botmanagement',
   aliases: ['bm'],

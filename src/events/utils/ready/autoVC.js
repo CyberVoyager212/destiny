@@ -8,11 +8,11 @@ module.exports = async (client) => {
       if (!data?.id) continue;
       const channel = guild.channels.cache.get(data.id);
       if (!channel) {
-        console.warn(`[AutoVC] Kanal bulunamadı: ${guild.name} (${data.id})`);
+        console.warn(`[AutoVC] Channel not found: ${guild.name} (${data.id})`);
         continue;
       }
       if (!channel.isVoice || !channel.isVoice()) {
-        console.warn(`[AutoVC] Kanal ses kanalı değil: ${guild.name} › ${channel.name}`);
+        console.warn(`[AutoVC] Channel is not a voice channel: ${guild.name} › ${channel.name}`);
         continue;
       }
       if (!channel.permissionsFor(client.user).has(Permissions.FLAGS.CONNECT)) {
@@ -27,7 +27,7 @@ module.exports = async (client) => {
           guildId: guild.id,
           adapterCreator: guild.voiceAdapterCreator,
         });
-        console.log(`[AutoVC] Katıldı: ${guild.name} › ${channel.name}`);
+        console.log(`[AutoVC] Joined: ${guild.name} › ${channel.name}`);
       } catch (err) {
         console.error(
           `[AutoVC] Katılamadı: ${guild.name}/${channel.name}`,
@@ -35,7 +35,7 @@ module.exports = async (client) => {
         );
       }
     } catch (err) {
-      console.error(`[AutoVC] ${guild.name} veri okunamadı:`, err);
+      console.error(`[AutoVC] ${guild.name} Could not read data:`, err);
     }
   }
 };

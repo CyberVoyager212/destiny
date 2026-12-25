@@ -12,10 +12,9 @@ exports.help = {
   permissions: ['VIEW_AUDIT_LOG'],
 };
 
-// Track active menus per user: userId -> { menuMsg, userMsg, collector }
 const activeMenus = new Map();
 
-const MENU_DURATION = 5 * 60 * 1000; // 5 minutes
+const MENU_DURATION = 5 * 60 * 1000;
 
 exports.execute = async (client, message, args) => {
   const userId = message.author.id;
@@ -28,7 +27,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // If user has an existing active menu, clean it up first
   if (activeMenus.has(userId)) {
     const prev = activeMenus.get(userId);
     try { prev.collector.stop('replaced'); } catch {}
@@ -60,7 +58,6 @@ exports.execute = async (client, message, args) => {
     const perPage = 5;
     const maxPage = Math.ceil(entries.length / perPage) - 1;
 
-    // Calculate expiry timestamp (Unix seconds for Discord <t:> format)
     const expiresAt = Math.floor((Date.now() + MENU_DURATION) / 1000);
     const timestampStr = `<t:${expiresAt}:T>`;
 
@@ -109,7 +106,6 @@ exports.execute = async (client, message, args) => {
       time: MENU_DURATION,
     });
 
-    // Store in active map
     activeMenus.set(userId, { menuMsg, userMsg: message, collector });
 
     collector.on('collect', async (interaction) => {

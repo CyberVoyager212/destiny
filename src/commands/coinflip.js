@@ -25,7 +25,6 @@ exports.execute = async (client, message, args) => {
     let taraf = args[0]?.toLowerCase();
     let bahisIndex = 1;
 
-    // coinflip <amount> → random side
     if (!isNaN(taraf)) {
       bahisIndex = 0;
       taraf = Math.random() < 0.5 ? 'heads' : 'tails';
@@ -34,7 +33,6 @@ exports.execute = async (client, message, args) => {
       return;
     }
 
-    // Normalize: yazı/yazi → heads, tura → tails
     if (['yazı', 'yazi'].includes(taraf)) taraf = 'heads';
     if (taraf === 'tura') taraf = 'tails';
 

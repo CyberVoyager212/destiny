@@ -55,7 +55,7 @@ module.exports = async (client, message, prefix) => {
         }
       }
     } catch (err) {
-      console.error('Yanıtlanan mesaj çekilirken bir hata oluştu:', err);
+      console.error('Error fetching replied message:', err);
     }
   }
 
@@ -83,7 +83,7 @@ module.exports = async (client, message, prefix) => {
     }
   });
 
-  // Kullanıcı bazlı komut yeniden adlandırmaları
+
   for (const [canonical, trigger] of Object.entries(userPrefs.renames || {})) {
     const renamedCmd =
       client.commands.get(canonical) ||

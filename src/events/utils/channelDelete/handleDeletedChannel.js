@@ -4,7 +4,7 @@ try {
   joinVoiceChannel = voice.joinVoiceChannel;
   getVoiceConnection = voice.getVoiceConnection;
 } catch (e) {
-  // @discordjs/voice is not installed
+
 }
 const { MessageEmbed } = require('discord.js');
 
@@ -151,7 +151,7 @@ module.exports = async (client, channel) => {
             }
             newArr.push(s);
           } catch (err) {
-            console.error('Sticky yeniden gönderme hatası:', err);
+            console.error('Sticky resend error:', err);
             newArr.push(s);
           }
         }
@@ -187,14 +187,14 @@ module.exports = async (client, channel) => {
             });
             connection.on('stateChange', () => {});
           } catch (err) {
-            console.error('Voice kanalına bağlanırken hata:', err);
+            console.error('Error joining voice channel:', err);
           }
         } else {
-          console.warn('[handleDeletedChannel] @discordjs/voice modülü kurulu değil. Otomatik ses kanalına katılma atlandı.');
+          console.warn('[handleDeletedChannel] @discordjs/voice module not installed. Auto voice join skipped.');
         }
       }
     } catch (err) {
-      console.error('Kanal yeniden oluşturulurken hata:', err);
+      console.error('Error recreating channel:', err);
     }
   } catch (err) {
     console.error('channelDelete handler hata:', err);

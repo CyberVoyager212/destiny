@@ -8,7 +8,7 @@ const emojis = require('../emoji.json');
 
 exports.help = {
   name: 'report',
-  aliases: ['bildir'],
+  aliases: [],
   usage: 'report <text> [photo] | report reply <id> <message> | report delete <id>',
   description: 'Reports issues about the bot',
   category: 'Tools',

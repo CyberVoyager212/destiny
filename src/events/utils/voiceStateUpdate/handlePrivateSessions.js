@@ -62,7 +62,7 @@ module.exports = async (client, oldState, newState) => {
       },
     ];
 
-    // Kullanıcının önceki oda ismini kontrol et
+
     const userNameKey = `privateses_username_${guild.id}_${member.id}`;
     const savedName = await client.db.get(userNameKey);
     
@@ -100,10 +100,10 @@ module.exports = async (client, oldState, newState) => {
       console.warn('Failed to move user:', e.message);
     }
 
-    // Ses kanalının mesaj gönderilmesini aktif et
+
     try {
       await voiceChannel.edit({
-        rateLimitPerUser: 0, // Yavaş mod kapalı
+        rateLimitPerUser: 0,
       });
     } catch (e) {
       console.warn('Failed to set voice channel message rate limit:', e);

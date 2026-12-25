@@ -42,7 +42,6 @@ exports.execute = async (client, message) => {
     );
   }
 
-  // ── Adım 1: Bahis miktarı ────────────────────────────────────────────────
   const betEmbed = new MessageEmbed()
     .setTitle(isVip ? await t('bahis_bet_title_vip') : `${SUCC} ${await t('bahis_bet_title')}`)
     .setDescription(
@@ -106,7 +105,6 @@ exports.execute = async (client, message) => {
     }
   }
 
-  // ── Adım 2: Renk seçimi ──────────────────────────────────────────────────
   const colorEmbed = new MessageEmbed()
     .setTitle(isVip ? `👑 [VIP] ${await t('bahis_color_title')}` : await t('bahis_color_title'))
     .setDescription(
@@ -144,7 +142,6 @@ exports.execute = async (client, message) => {
     return;
   }
 
-  // ── Spin ────────────────────────────────────────────────────────────────
   await client.eco.removeMoney(user.id, betAmount);
 
   const spinEmbed = new MessageEmbed()
@@ -166,8 +163,6 @@ exports.execute = async (client, message) => {
 
   await new Promise((r) => setTimeout(r, 2000));
 
-  // ── Sonuç ────────────────────────────────────────────────────────────────
-  // VIP: siyahın çıkma olasılığı biraz artar
   const rand = Math.random();
   let result;
   if (isVip) {

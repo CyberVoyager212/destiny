@@ -1,6 +1,6 @@
 const { getEventLang } = require('../eventLang');
 
-const CHECK_INTERVAL_MS = 60 * 1000; // 1 minute
+const CHECK_INTERVAL_MS = 60 * 1000;
 
 async function checkReminders(client) {
   try {
@@ -24,24 +24,24 @@ async function checkReminders(client) {
             await user.send(dmText).catch(() => {});
           }
         } catch (e) {
-          console.error('[Reminder] DM gönderme hatası:', e);
+          console.error('[Reminder] DM send error:', e);
         }
 
-        // DB'den sil
+
         await client.db.delete(id).catch(() => {});
-        console.log(`[Reminder] Gönderildi ve silindi: ${id}`);
+        console.log(`[Reminder] Sent and deleted: ${id}`);
       }
     }
   } catch (e) {
-    console.error('[Reminder] Kontrol hatası:', e);
+    console.error('[Reminder] Check error:', e);
   }
 }
 
 module.exports = async (client) => {
-  // Başlangıçta hemen kontrol et
-  await checkReminders(client);
-  console.log('[Reminder] Hatırlatıcı sistemi başlatıldı.');
 
-  // Her dakika kontrol et
+  await checkReminders(client);
+  console.log('[Reminder] Reminder system started.');
+
+
   setInterval(() => checkReminders(client), CHECK_INTERVAL_MS);
 };

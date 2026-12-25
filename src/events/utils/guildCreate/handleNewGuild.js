@@ -83,6 +83,6 @@ module.exports = async (client, guild) => {
       logKanal.send({ embeds: [EmbedGiris] });
     }
   } catch (hata) {
-    console.error("Log kanalına mesaj gönderilemedi:", hata);
+    console.error("Could not send message to log channel:", hata);
   }
 };

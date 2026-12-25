@@ -5,7 +5,6 @@ const { QuickDB } = require('quick.db');
 const db = new QuickDB();
 const emojis = require('../emoji.json');
 
-// Aktif menüleri takip et
 const activeMenus = new Map();
 
 exports.help = {
@@ -34,14 +33,12 @@ exports.execute = async (client, message, args) => {
   const t = async (key, placeholders = {}) =>
     await getLang(userId, 'advancedmute', key, placeholders);
 
-  // Yetkili kontrolü
   const isAdmin = admins.includes(userId) || userId === ownerId;
   const hasPerms =
     message.member.permissions.has('MANAGE_ROLES') ||
     message.member.permissions.has('ADMINISTRATOR');
   const isAuthorized = isAdmin || hasPerms;
 
-  // YETKISIZ KULLANICI
   if (!isAuthorized) {
     if (args.length > 0) {
       const end = await db.get(`mute_end_${guild.id}_${userId}`);
@@ -80,7 +77,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // YETKİLİ KULLANICI
   if (activeMenus.has(userId)) {
     const oldMenu = activeMenus.get(userId);
     if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -283,7 +279,7 @@ async function muteUserFlow(
     muteRole = await guild.roles.create({
       name: 'mute',
       permissions: [],
-      reason: 'Otomatik mute rolü',
+      reason: 'Auto mute role',
     });
 
     for (const c of guild.channels.cache.values()) {

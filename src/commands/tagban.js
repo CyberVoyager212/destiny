@@ -1,13 +1,11 @@
 ﻿const { MessageEmbed, MessageActionRow, MessageButton } = require('discord.js');
 const { getLang } = require('../utils/helpers/languageHelper');
 const emojis = require('../emoji.json');
-// Aktif menüleri takip et
 const activeMenus = new Map();
 
 exports.execute = async (client, message, args) => {
   const userId = message.author.id;
 
-  // Zaten açık menü varsa eski menüyü temizle
   if (activeMenus.has(userId)) {
     const oldMenu = activeMenus.get(userId);
     if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -19,7 +17,6 @@ exports.execute = async (client, message, args) => {
     activeMenus.delete(userId);
   }
 
-  // Ana menüyü göster
   await showMainMenu(client, message);
 };
 
@@ -29,7 +26,6 @@ async function showMainMenu(client, message) {
   const t = async (key, placeholders = {}) => await getLang(userId, 'tagban', key, placeholders);
   const deleteTimestamp = Math.floor((Date.now() + 5 * 60 * 1000) / 1000);
 
-  // Yasaklı etiketleri say
   const allKeys = await client.db.all();
   const bannedCount = allKeys.filter(item =>
     item.id.startsWith(`etiketYasak_${guildId}_`) && item.value === true

@@ -39,7 +39,7 @@ module.exports = async (client, message) => {
 
   const globalPrefix = (client.config && client.config.prefix) || '!';
 
-  // Çoklu prefix desteği: önce `prefixes_` listesini dene, sonra eski tekli prefix
+
   const prefixList = (await db.get(`prefixes_${guildId}`)) || [];
   const legacyPrefix = await db.get(`prefix_${guildId}`);
   const userPrefix = await db.get(`upref_prefix_${userId}`).catch(() => null);

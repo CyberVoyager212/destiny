@@ -3,7 +3,6 @@ const { errorReply } = require('../utils/helpers/errorReply');
 const { getUserLang, getLang } = require('../utils/helpers/languageHelper');
 const emojis = require('../emoji.json');
 
-// Track active menus
 const activeMenus = new Map();
 
 module.exports.help = {
@@ -25,7 +24,6 @@ module.exports.help = {
 module.exports.execute = async (client, message, args) => {
   const userId = message.author.id;
   
-  // Clean up existing menu
   if (activeMenus.has(userId)) {
     const oldMenu = activeMenus.get(userId);
     if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -302,7 +300,6 @@ async function behaviorFlow(client, message, interaction, oldMenuMsg) {
   const behaviorRaw = parts[1].toLowerCase();
   const channelId = message.channel.id;
   
-  // Support both Turkish and English behavior names
   const behaviorMap = {
     'delete': 'delete',
     'sil': 'delete',

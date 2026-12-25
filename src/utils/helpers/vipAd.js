@@ -55,12 +55,10 @@ module.exports = {
     const channel = messageOrInteraction.channel;
     if (!channel) return;
 
-    // Get the user who triggered the command
     const userId =
       messageOrInteraction.author?.id || messageOrInteraction.user?.id;
     const lang = userId ? await getUserLang(userId) : 'en';
 
-    // Load language file, fallback to en
     let texts = loadCommandLang('vipAd', lang);
     if (!texts) texts = loadCommandLang('vipAd', 'en');
     if (!texts) return;

@@ -25,7 +25,6 @@ exports.execute = async (client, message, args) => {
     message.guild.channels.cache.get(arg) ||
     message.guild.channels.cache.find((c) => c.name === arg);
 
-  // ── add ──────────────────────────────────────────────────────────────────
   if (sub === 'add') {
     const names = args.slice(1);
     if (!names.length) {
@@ -68,7 +67,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // ── remove ───────────────────────────────────────────────────────────────────
   if (sub === 'remove') {
     const targets = args.slice(1);
     if (!targets.length) {
@@ -113,7 +111,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // ── list ─────────────────────────────────────────────────────────────────
   if (sub === 'list') {
     const visible = message.guild.channels.cache.filter((c) =>
       c.permissionsFor(message.member).has('VIEW_CHANNEL'),
@@ -166,7 +163,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // ── manage ─────────────────────────────────────────────────────────────────
   if (sub === 'manage') {
     const [, target, izin, ...roles] = args;
     const kanal = resolveChannel(target);
@@ -179,17 +175,15 @@ exports.execute = async (client, message, args) => {
       return;
     }
 
-    // Girilen izni küçük harfe çevirip "no" ile başlayıp başlamadığını kontrol ediyoruz
     const izinVal = izin?.toLowerCase() || '';
     const isDeny = izinVal.startsWith('no');
 
-    // Eğer "no" ile başlıyorsa (örn: noview), baştaki 2 harfi kesip temel izni (view) alıyoruz.
     const baseIzin = isDeny ? izinVal.slice(2) : izinVal;
 
     const permMap = {
       view: 'VIEW_CHANNEL',
       send: 'SEND_MESSAGES',
-      manage: 'MANAGE_CHANNELS', // Not: 'MANAGE_CHANNEL' Djs v13 için 'MANAGE_CHANNELS' olarak güncellendi.
+      manage: 'MANAGE_CHANNELS',
     };
 
     const perm = permMap[baseIzin];
@@ -214,7 +208,6 @@ exports.execute = async (client, message, args) => {
         continue;
       }
       try {
-        // İzin işlemi: isDeny true ise false (kapat), false ise true (aç) değerini alır.
         await kanal.permissionOverwrites.edit(rol, { [perm]: !isDeny });
         ok.push(rol.name);
       } catch {
@@ -240,7 +233,6 @@ exports.execute = async (client, message, args) => {
     });
   }
 
-  // ── lock ─────────────────────────────────────────────────────────────────
   if (sub === 'lock') {
     const action = args[1]?.toLowerCase();
     if (!['lock', 'unlock'].includes(action)) {
@@ -278,7 +270,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
 
-  // ── slowmode ─────────────────────────────────────────────────────────────────
   if (sub === 'slowmode') {
     const time = parseInt(args[1]);
     if (isNaN(time) || time < 0 || time > 21600) {
@@ -298,7 +289,6 @@ exports.execute = async (client, message, args) => {
     );
   }
 
-  // ── hide ─────────────────────────────────────────────────────────────────
   if (sub === 'hide') {
     await message.channel.permissionOverwrites.edit(
       message.guild.roles.everyone,
@@ -309,7 +299,6 @@ exports.execute = async (client, message, args) => {
     );
   }
 
-  // ── show ────────────────────────────────────────────────────────────────────
   if (sub === 'show') {
     await message.channel.permissionOverwrites.edit(
       message.guild.roles.everyone,

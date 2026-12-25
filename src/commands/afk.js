@@ -21,7 +21,6 @@ exports.execute = async (client, message, args) => {
     return await getLang(userId, 'afk', key, placeholders);
   };
 
-  // List subcommand
   const sub = args[0]?.toLowerCase();
   if (sub === 'list') {
     try {
@@ -65,7 +64,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // Enter AFK mode
   try {
     const sebep = args.join(' ') || null;
     const afkKey = `afk_${message.author.id}`;

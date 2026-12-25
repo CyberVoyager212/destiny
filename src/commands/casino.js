@@ -26,12 +26,10 @@ exports.execute = async (client, message) => {
       ? balData.amount
       : Number(balData) || 0;
 
-  // ── Bilet kontrol ───────────────────────────────────────────────────────
   const ticketKey = `kumarhane_ticket_${message.author.id}`;
   const existingTicket = await client.db.get(ticketKey);
   
   if (existingTicket && existingTicket.expiresAt > Date.now()) {
-    // Bilet hala geçerli — direk giriş
     const remainingMs = existingTicket.expiresAt - Date.now();
     const remainingMin = Math.ceil(remainingMs / 60000);
     const expiresAtUnix = Math.floor(existingTicket.expiresAt / 1000);
@@ -40,7 +38,6 @@ exports.execute = async (client, message) => {
     return;
   }
 
-  // ── Bilet süresi dolmuş veya yok — yeni bilet al ─────────────────────────
   let baseFee = 500 + Math.floor(userBalance * 0.007);
   if (isVip) baseFee = Math.floor(baseFee * 0.5);
 
@@ -145,7 +142,6 @@ exports.execute = async (client, message) => {
     const selectedTicket = tickets[ticketIndex];
     const finalPrice = Math.floor(baseFee * selectedTicket.multiplier);
 
-    // Bakiye tekrar kontrol
     const freshBalance = await client.eco.fetchMoney(message.author.id);
     const currentBalance = typeof freshBalance === 'object' ? freshBalance.amount : Number(freshBalance) || 0;
 
@@ -166,7 +162,6 @@ exports.execute = async (client, message) => {
       );
     }
 
-    // Bilet al
     await client.eco.removeMoney(message.author.id, finalPrice);
     const expiresAt = Date.now() + selectedTicket.ms;
     const expiresAtUnix = Math.floor(expiresAt / 1000);

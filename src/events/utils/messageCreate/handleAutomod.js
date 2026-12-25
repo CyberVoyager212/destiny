@@ -41,7 +41,7 @@ const DEFAULT_AUTOMOD = {
 const recentMessages = new Map();
 const lastMessage = new Map();
 
-// Periodic cleanup so these Maps don't grow forever
+
 const AUTOMOD_CLEANUP_INTERVAL_MS = 10 * 60 * 1000;
 const AUTOMOD_ENTRY_MAX_AGE_MS = 60 * 60 * 1000;
 setInterval(() => {
@@ -114,7 +114,7 @@ async function applyAction(action, message, reason, featureCfg, globalCfg) {
           });
           await message.channel.send(createdText).catch(() => {});
         } catch (err) {
-          console.error('Otomod mute rolü oluşturma hatası:', err);
+          console.error('Automod mute role creation error:', err);
         }
       }
 
@@ -146,7 +146,7 @@ async function applyAction(action, message, reason, featureCfg, globalCfg) {
           });
           await message.channel.send(channelCreatedText).catch(() => {});
         } catch (err) {
-          console.error('Kanal oluşturma hatası:', err);
+          console.error('Channel creation error:', err);
         }
       }
 

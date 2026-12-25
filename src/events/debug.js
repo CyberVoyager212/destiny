@@ -33,7 +33,7 @@ module.exports = (client) => {
   if (client.ws && client.ws.on) {
     try {
       client.ws.on('debug', (m) => {
-        if (typeof m === 'string' && m.toLowerCase().includes('animestyle')) reportError(client, new Error(m), { event: 'ws.debug', note: 'Animestyle içerikli WS mesajı (debug)' });
+        if (typeof m === 'string' && m.toLowerCase().includes('animestyle')) reportError(client, new Error(m), { event: 'ws.debug', note: 'WS message containing Animestyle (debug)' });
       });
     } catch (e) { }
   }

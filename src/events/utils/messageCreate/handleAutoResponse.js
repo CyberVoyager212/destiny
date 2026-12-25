@@ -42,7 +42,7 @@ module.exports = async (client, message) => {
               .catch(() => {});
           }
         } catch (err) {
-          console.error('DM gönderilemedi:', err);
+          console.error('Could not send DM:', err);
         }
         continue;
       }

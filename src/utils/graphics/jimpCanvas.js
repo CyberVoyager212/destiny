@@ -22,7 +22,7 @@ class JimpContext2D {
   constructor(canvas) {
     this.canvas = canvas;
     this.image = canvas.image;
-    this._fillStyle = 0xffffffff; // Hex RGBA
+    this._fillStyle = 0xffffffff;
     this._strokeStyle = 0xffffffff;
     this._lineWidth = 1;
     this._font = null;
@@ -127,7 +127,6 @@ class JimpContext2D {
 
     if (polygon.length < 3) return;
 
-    // Bounding box
     let minX = Infinity, maxX = -Infinity;
     let minY = Infinity, maxY = -Infinity;
     for (const p of polygon) {

@@ -9,29 +9,24 @@ const { errorReply, errorSend } = require('../utils/helpers/errorReply');
 const { getUserLang, getCommandLang, formatText, loadCommandLang } = require('../utils/helpers/languageHelper');
 const { getUserPrefs, canonicalName } = require('../utils/helpers/userPrefs');
 
-// Komut adı → dil dosyası adı farklılıkları
 const LANG_FILE_MAP = { registersystem: 'kayitsistemi', automod: 'otomod' };
 function langFileName(commandName) {
   const n = String(commandName || '').toLowerCase();
   return LANG_FILE_MAP[n] || n;
 }
 
-// Aktif menüleri takip et
 const activeMenus = new Map();
 
-// Helper to get command description from language files
 function getCommandDescription(commandName, lang, fallback) {
   const fileName = langFileName(commandName);
   const langData = loadCommandLang(fileName, lang);
   if (langData && langData.command_description) {
     return langData.command_description;
   }
-  // Fallback to English
   const enData = loadCommandLang(fileName, 'en');
   if (enData && enData.command_description) {
     return enData.command_description;
   }
-  // Final fallback
   return fallback || 'No description';
 }
 
@@ -57,7 +52,6 @@ exports.execute = async (client, message, args = []) => {
     const ownerId = client.config?.ownerId || '';
     const admins = client.config?.admins || [];
 
-    // Get user's language
     const userLang = await getUserLang(userId);
     const t = getCommandLang(userLang, 'help');
 
@@ -125,7 +119,6 @@ exports.execute = async (client, message, args = []) => {
           );
           return name === term || aliases.includes(term);
         }) ||
-        // Kullanıcının kendi verdiği komut isimleri
         allCmds.find((cmd) => {
           const canon = canonicalName(cmd);
           const trig = userPrefs.renames?.[canon];
@@ -135,7 +128,6 @@ exports.execute = async (client, message, args = []) => {
       );
     };
 
-    // Tek komut detayı
     const requestedCommand = args[0] ? findCommand(args[0]) : null;
     if (args[0]) {
       if (!requestedCommand) {
@@ -252,7 +244,6 @@ exports.execute = async (client, message, args = []) => {
       return message.channel.send({ embeds: [emb] });
     }
 
-    // Zaten açık menü varsa eski menüyü temizle
     if (activeMenus.has(userId)) {
       const oldMenu = activeMenus.get(userId);
       if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -264,7 +255,6 @@ exports.execute = async (client, message, args = []) => {
       activeMenus.delete(userId);
     }
 
-    // Ana menü
     const buildCategories = (cmdList) => {
       const cats = {};
       cmdList.forEach((cmd) => {
@@ -291,7 +281,6 @@ exports.execute = async (client, message, args = []) => {
         'Tools': '🔧',
         'AI': '🤖',
         'Other': '📁',
-        // Turkish fallbacks
         'Moderasyon': '🛡️',
         'Eğlence': '🎮',
         'Ekonomi': '💰',
@@ -413,7 +402,6 @@ exports.execute = async (client, message, args = []) => {
           : '';
         const meta = [cooldown, perms].filter(Boolean).join(' • ');
         
-        // Get localized description if available
         const desc = (() => {
           const langData = loadCommandLang(c.help.name, userLang);
           if (langData && langData.command_description) {
@@ -429,7 +417,6 @@ exports.execute = async (client, message, args = []) => {
         );
       });
 
-      // Field sayısını çift yapmak için boş field ekle
       if (slice.length % 2 !== 0) {
         emb.addField('\u200b', '\u200b', true);
       }
@@ -566,7 +553,6 @@ exports.execute = async (client, message, args = []) => {
         found.slice(0, 15).forEach((c, i) => {
           const idx = i + 1;
           const cat = c.help?.category || 'Other';
-          // Get localized description if available
           const desc = (() => {
             const langData = loadCommandLang(c.help.name, userLang);
             if (langData && langData.command_description) {

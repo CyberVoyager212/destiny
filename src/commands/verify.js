@@ -257,7 +257,7 @@ module.exports = {
       checkCaptcha();
       setTimeout(() => captchaMessage.delete().catch(() => {}), captchaTimeout);
     } catch (error) {
-      console.error('Doğrulama sırasında bir hata oluştu:', error);
+      console.error('An error occurred during verification:', error);
       return await errorReply(
         message,
         `${emojis.bot.error} | ${await t('error_generic', { user: message.member.displayName })}`,

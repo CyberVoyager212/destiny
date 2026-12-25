@@ -94,7 +94,7 @@ module.exports = async (client, interaction, member) => {
         try {
           msgs = await channel.messages.fetch({ limit: 100 });
         } catch (err) {
-          console.error('[Ticket] Mesajlar alınamadı:', err);
+          console.error('[Ticket] Could not fetch messages:', err);
           msgs = null;
         }
         let content = msgs

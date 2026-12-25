@@ -220,8 +220,8 @@ module.exports.execute = async (client, message) => {
 
     const resultEmbed = new MessageEmbed()
       .setTitle(
-        winnings > 0 
-          ? (isVip ? `👑 [VIP] ${await t('result_title_won_vip')}` : `${emojis.bot.succes} | ${await t('result_title_won')}`) 
+        winnings > 0
+          ? (isVip ? `👑 [VIP] ${await t('result_title_won_vip')}` : `${emojis.bot.succes} | ${await t('result_title_won')}`)
           : (isVip ? `👑 [VIP] ${await t('result_title')}` : `${emojis.bot.error} | 🎡 ${await t('result_title')}`)
       )
       .setDescription(

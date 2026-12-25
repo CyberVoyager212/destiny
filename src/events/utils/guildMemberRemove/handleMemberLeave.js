@@ -7,7 +7,7 @@ module.exports = async (client, member) => {
   try {
     cfg = await client.db.get(`welcomegoodbye_${guildId}`);
   } catch (err) {
-    console.error('[GGR] welcomegoodbye config okunamadı:', err);
+    console.error('[MemberLeave] could not read welcomegoodbye config:', err);
     return;
   }
   if (!cfg?.enabled) return;
@@ -17,7 +17,7 @@ module.exports = async (client, member) => {
     inviterId = await client.db.get(`inviter_${guildId}_${member.user.id}`);
     await client.db.delete(`inviter_${guildId}_${member.user.id}`);
   } catch (err) {
-    console.error('[GGR] inviter okunamadı/silinmedi:', err);
+    console.error('[MemberLeave] Could not read/delete inviter:', err);
   }
 
   let text = (cfg.exitMessage || '')
@@ -42,13 +42,13 @@ module.exports = async (client, member) => {
 
   const ch = member.guild.channels.cache.get(cfg.outgoingChannel);
   if (!ch) {
-    console.warn(`[GGA] outgoingChannel bulunamadı: ${cfg.outgoingChannel}`);
+    console.warn(`[MemberLeave] outgoingChannel not found: ${cfg.outgoingChannel}`);
     return;
   }
   try {
     if (embed) await ch.send({ embeds: [embed] });
     else await ch.send(text);
   } catch (err) {
-    console.error('[GGC] Çıkış mesajı gönderilemedi:', err);
+    console.error('[MemberLeave] Could not send leave message:', err);
   }
 };

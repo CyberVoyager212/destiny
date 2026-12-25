@@ -40,7 +40,7 @@ module.exports = async (client, member) => {
       );
       client.invites.set(guildId, updated);
     } catch (err) {
-      console.error('[GGA] Invite tracking error:', err);
+      console.error('[MemberJoin] Invite tracking error:', err);
     }
   }
 
@@ -51,7 +51,7 @@ module.exports = async (client, member) => {
       await client.db.set(`inviter_${guildId}_${member.user.id}`, 'unknown');
     }
   } catch (err) {
-    console.error('[GGA] inviter kaydedilemedi:', err);
+    console.error('[MemberJoin] inviter kaydedilemedi:', err);
   }
 
   const memberType = member.user.bot ? 'bot' : 'kullanıcı';
@@ -87,7 +87,7 @@ module.exports = async (client, member) => {
     member
       .setNickname(nickname)
       .catch((err) =>
-        console.error(`[AutoName] ${member.user.tag} isim ayarlanamadı:`, err),
+        console.error(`[AutoName] ${member.user.tag} could not set nickname:`, err),
       );
     await new Promise((r) => setTimeout(r, 250));
   }
@@ -126,11 +126,11 @@ module.exports = async (client, member) => {
         if (embed) await ch.send({ embeds: [embed] });
         else await ch.send(text);
       } catch (err) {
-        console.error('[GGA] Giriş mesajı gönderilemedi:', err);
+        console.error('[MemberJoin] Could not send join message:', err);
       }
     } else {
       console.warn(
-        `[GGA] incomingChannel bulunamadı: ${ggsConfig.incomingChannel}`,
+        `[MemberJoin] incomingChannel bulunamadı: ${ggsConfig.incomingChannel}`,
       );
     }
   }
@@ -146,7 +146,7 @@ module.exports = async (client, member) => {
           femaleRolId: ksFemaleRolId,
         });
       } catch (err) {
-        console.error('[GGA] Kayıt menüsü gönderilemedi:', err);
+        console.error('[MemberJoin] Could not send registration menu:', err);
       }
     }
   }
@@ -353,7 +353,7 @@ async function sendRegistrationMenu(client, member, channel, config) {
       menuMsg.delete().catch(() => {});
       
     } catch (err) {
-      console.error('[Kayıt] Hata:', err);
+      console.error('[Register] Error:', err);
       const regErrorText = await getEventLang(staffId, 'reg_error');
       const errMsg = await channel.send(regErrorText);
       setTimeout(() => {

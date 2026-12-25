@@ -19,7 +19,6 @@ exports.execute = async (client, message, args) => {
   const admins = (client.config && client.config.admins) || [];
   const ownerId = client.config && client.config.ownerId;
   
-  // User selection
   let target = message.mentions.members.first();
   
   if (!target && args[0]) {
@@ -44,7 +43,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
   
-  // Permissions
   const isAdmin = admins.includes(userId) || userId === ownerId;
   const hasBanPerm = message.member.permissions.has('BAN_MEMBERS');
   const hasKickPerm = message.member.permissions.has('KICK_MEMBERS');
@@ -57,7 +55,6 @@ exports.execute = async (client, message, args) => {
     return;
   }
   
-  // Clean up existing menu
   if (activeMenus.has(userId)) {
     const oldMenu = activeMenus.get(userId);
     if (oldMenu.timeout) clearTimeout(oldMenu.timeout);
@@ -79,7 +76,6 @@ async function showUserMenu(client, message, target, perms) {
   
   const deleteTimestamp = Math.floor((Date.now() + 5 * 60 * 1000) / 1000);
   
-  // Status map
   const statusMap = {
     online: await t('status_online'),
     idle: await t('status_idle'),
@@ -100,7 +96,6 @@ async function showUserMenu(client, message, target, perms) {
   const accountAge = moment.duration(moment().diff(moment(target.user.createdAt)));
   const accountAgeString = `${accountAge.years()}y ${accountAge.months()}m ${accountAge.days()}d`;
   
-  // Get moderator notes
   const notes = (await db.get(`modNotes_${message.guild.id}_${target.id}`)) || [];
   const notesText = notes.length > 0 
     ? notes.slice(-3).map(n => `• ${n.note} - <@${n.admin}> (<t:${Math.floor(n.time / 1000)}:R>)`).join('\n')
@@ -157,10 +152,8 @@ async function showUserMenu(client, message, target, perms) {
     })
     .setTimestamp();
   
-  // Build button rows based on permissions
   const rows = [];
   
-  // ROW 1: Admin Actions
   if (perms.isAdmin) {
     const adminRow = new MessageActionRow().addComponents(
       new MessageButton()
@@ -182,7 +175,6 @@ async function showUserMenu(client, message, target, perms) {
     rows.push(adminRow);
   }
   
-  // ROW 2: Ban Actions
   if (perms.hasBanPerm) {
     const banRow = new MessageActionRow().addComponents(
       new MessageButton()
@@ -209,7 +201,6 @@ async function showUserMenu(client, message, target, perms) {
     rows.push(banRow);
   }
   
-  // ROW 3: Moderation Actions
   const modButtons = [];
   
   if (perms.hasKickPerm) {
@@ -247,7 +238,6 @@ async function showUserMenu(client, message, target, perms) {
     rows.push(modRow);
   }
   
-  // ROW 4: NEW FEATURES - User Management
   const userMgmtButtons = [];
   
   if (perms.hasManageNicknames) {
@@ -285,7 +275,6 @@ async function showUserMenu(client, message, target, perms) {
     rows.push(userMgmtRow);
   }
   
-  // ROW LAST: Close Button
   const closeRow = new MessageActionRow().addComponents(
     new MessageButton()
       .setCustomId('ky_close')
@@ -316,7 +305,6 @@ async function showUserMenu(client, message, target, perms) {
       return;
     }
     
-    // Existing flows
     if (cid === 'ky_botban') await botbanFlow(client, message, interaction, target, menuMsg);
     else if (cid === 'ky_sendmessage') await sendMessageFlow(client, message, interaction, target);
     else if (cid === 'ky_vip') await vipFlow(client, message, interaction, target);
@@ -327,7 +315,6 @@ async function showUserMenu(client, message, target, perms) {
     else if (cid === 'ky_kick') await kickFlow(client, message, interaction, target, menuMsg);
     else if (cid === 'ky_warn') await warnFlow(client, message, interaction, target);
     else if (cid === 'ky_mute') await muteFlow(client, message, interaction, target);
-    // NEW FEATURES
     else if (cid === 'ky_nickname') await nicknameFlow(client, message, interaction, target);
     else if (cid === 'ky_roles') await rolesFlow(client, message, interaction, target);
     else if (cid === 'ky_notes') await notesFlow(client, message, interaction, target);
@@ -351,7 +338,6 @@ async function showUserMenu(client, message, target, perms) {
   });
 }
 
-// ===== FLOW FUNCTIONS =====
 
 async function botbanFlow(client, message, interaction, target, oldMenuMsg) {
   const userId = message.author.id;
@@ -466,7 +452,6 @@ async function vipFlow(client, message, interaction, target) {
     const inputMsg = collected.first();
     const durationStr = inputMsg.content.trim();
     
-    // Support both Turkish and English units
     const match = durationStr.match(/^(\d+)(g|d|s|h|w)$/i);
     if (!match) {
       const errMsg = await message.channel.send(
@@ -888,7 +873,7 @@ async function warnFlow(client, message, interaction, target) {
         `${emojis.bot.succes} | ${await t('warn_ban_success', { user: target.user.tag })}`
       );
     } catch (e) {
-      console.error('Warn->ban hatası:', e);
+      console.error('Warn->ban error:', e);
     }
   }
 }
@@ -955,7 +940,6 @@ async function muteFlow(client, message, interaction, target) {
   }
 }
 
-// ===== NEW FEATURE FLOWS =====
 
 async function nicknameFlow(client, message, interaction, target) {
   const userId = message.author.id;
@@ -1045,7 +1029,6 @@ async function rolesFlow(client, message, interaction, target) {
   const parts = inputMsg.content.trim().split(/\s+/);
   const action = parts[0]?.toLowerCase();
   
-  // List roles
   if (action === 'list') {
     const roles = target.roles.cache
       .filter(r => r.id !== message.guild.id)
@@ -1068,12 +1051,10 @@ async function rolesFlow(client, message, interaction, target) {
     return;
   }
   
-  // Add/Remove role
   if ((action === 'add' || action === 'remove') && parts.length > 1) {
     const roleQuery = parts.slice(1).join(' ');
     let role;
     
-    // Find role by ID, mention, or name
     if (/^\d{17,19}$/.test(roleQuery)) {
       role = message.guild.roles.cache.get(roleQuery);
     } else if (roleQuery.startsWith('<@&') && roleQuery.endsWith('>')) {
@@ -1157,7 +1138,6 @@ async function notesFlow(client, message, interaction, target) {
   const noteText = inputMsg.content.trim();
   
   if (noteText.toLowerCase() === 'list') {
-    // Show all notes
     const notes = (await db.get(`modNotes_${message.guild.id}_${target.id}`)) || [];
     
     if (notes.length === 0) {
@@ -1193,7 +1173,6 @@ async function notesFlow(client, message, interaction, target) {
     return;
   }
   
-  // Add note
   let notes = (await db.get(`modNotes_${message.guild.id}_${target.id}`)) || [];
   notes.push({
     note: noteText,

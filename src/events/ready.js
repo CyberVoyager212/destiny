@@ -13,7 +13,7 @@ module.exports = async (client) => {
     `[Ready] ${client.user.tag} is ready. Connected to ${client.guilds.cache.size} guilds.`,
   );
 
-  // Restart sonrası: DB'deki mesaj ID'lerini sil
+
   const pending = await client.db
     .get('restart_pending_delete')
     .catch(() => null);

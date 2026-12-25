@@ -40,6 +40,6 @@ module.exports = async (client, guild) => {
       logKanal.send({ embeds: [EmbedCikis] });
     }
   } catch (hata) {
-    console.error("Kanal bulunamadı veya mesaj gönderilemedi:", hata);
+    console.error("Channel not found or message could not be sent:", hata);
   }
 };

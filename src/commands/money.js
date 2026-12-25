@@ -24,13 +24,11 @@ exports.execute = async (client, message, args) => {
   const t = async (key, placeholders = {}) => await getLang(userId, 'money', key, placeholders);
   const sub = args[0]?.toLowerCase();
 
-  // Bilingual subcommand support
   const isAdd = sub === 'add';
   const isRemove = sub === 'remove';
   const isSet = sub === 'set';
   const isReset = sub === 'reset';
 
-  // ── add ───────────────────────────────────────────────────────────────────
   if (isAdd) {
     const user = message.mentions.users.first();
     if (!user) {
@@ -60,7 +58,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── remove ────────────────────────────────────────────────────────────────
   if (isRemove) {
     const user = message.mentions.users.first();
     if (!user) {
@@ -90,7 +87,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── set ───────────────────────────────────────────────────────────────────
   if (isSet) {
     const user = message.mentions.users.first();
     if (!user) {
@@ -120,7 +116,6 @@ exports.execute = async (client, message, args) => {
     }
   }
 
-  // ── reset ─────────────────────────────────────────────────────────────────
   if (isReset) {
     const resetAll = args[1] === 'all';
     const user = message.mentions.users.first();

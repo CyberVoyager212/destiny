@@ -19,9 +19,7 @@ exports.execute = async (client, message, args) => {
     const db = client.db;
     const defaultPrefix = client.config.prefix || '!';
 
-    // DB'den kayıtlı prefix listesini al
     let prefixes = (await db.get(`prefixes_${guildId}`)) || [];
-    // Geriye dönük uyumluluk: eski tek prefix varsa listeye al
     const legacyPrefix = await db.get(`prefix_${guildId}`);
     if (legacyPrefix && !prefixes.includes(legacyPrefix)) {
       prefixes.push(legacyPrefix);
@@ -32,7 +30,6 @@ exports.execute = async (client, message, args) => {
     const allPrefixes = [...new Set([defaultPrefix, ...prefixes])];
     const sub = args[0]?.toLowerCase();
 
-    // ── prefix (argümansız) ─────────────────────────────────────────────
     if (!args[0]) {
       const botMsg = await message.channel.send(
         `ℹ️ | ${await t('info_current', {
@@ -47,7 +44,6 @@ exports.execute = async (client, message, args) => {
       return;
     }
 
-    // ── prefix sıfırla/reset ────────────────────────────────────────────
     if (['reset'].includes(sub)) {
       await db.set(`prefixes_${guildId}`, []);
       const botMsg = await message.channel.send(
@@ -60,7 +56,6 @@ exports.execute = async (client, message, args) => {
       return;
     }
 
-    // ── prefix sil/remove <pref> ────────────────────────────────────────
     if (['remove'].includes(sub)) {
       const target = args[1];
       if (!target) {
@@ -98,7 +93,6 @@ exports.execute = async (client, message, args) => {
       return;
     }
 
-    // ── prefix <yeni> ────────────────────────────────────────────────────
     const newPrefix = args[0];
 
     if (newPrefix.length > 5) {

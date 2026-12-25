@@ -91,14 +91,14 @@ module.exports = async (client) => {
 
   client.stopStatusLoop = () => {
     const cleared = safeClear('statusLoopId');
-    if (cleared) console.log('[Ready] Varsayılan status döngüsü durduruldu.');
-    else console.log('[Ready] Varsayılan status döngüsü yoktu.');
+    if (cleared) console.log('[Ready] Default status loop stopped.');
+    else console.log('[Ready] No default status loop.');
   };
 
   client.startCustomStatusLoop = (items = [], intervalMs = 5000) => {
     try {
       if (!Array.isArray(items) || items.length === 0) {
-        console.log('[Ready] startCustomStatusLoop: boş liste, işlem iptal.');
+        console.log('[Ready] startCustomStatusLoop: empty list, aborting.');
         return;
       }
 
@@ -142,8 +142,8 @@ module.exports = async (client) => {
 
   client.stopCustomStatusLoop = () => {
     const cleared = safeClear('customLoopId');
-    if (cleared) console.log('[Ready] Özel status döngüsü durduruldu.');
-    else console.log('[Ready] Özel status döngüsü yoktu.');
+    if (cleared) console.log('[Ready] Custom status loop stopped.');
+    else console.log('[Ready] No custom status loop.');
   };
 
   client.resetStatusLoop = () => {
@@ -171,6 +171,6 @@ module.exports = async (client) => {
   try {
     client.startStatusLoop(client.defaultStatuses, 10000);
   } catch (err) {
-    console.error('[Ready] İlk status döngüsü başlatılamadı:', err);
+    console.error('[Ready] Could not start initial status loop:', err);
   }
 };
