@@ -208,35 +208,69 @@ async function startSetupFlow(client, message, interaction, oldMenuMsg) {
   let otorolConfig = {};
   let otoisimConfig = {};
 
+  const normalizeType = (raw) => {
+    const v = String(raw || '').toLowerCase();
+    if (v === 'bot') return 'bot';
+    return 'kullanıcı';
+  };
+
+  const findRole = (str) => {
+    const clean = String(str || '').trim().replace(/^@+/, '');
+    if (!clean) return null;
+    const idMatch = clean.match(/^(?:<@&)?(\d{17,20})>?$/);
+    if (idMatch) {
+      const byId = message.guild.roles.cache.get(idMatch[1]);
+      if (byId) return byId;
+    }
+    return (
+      message.guild.roles.cache.get(clean) ||
+      message.guild.roles.cache.find(
+        (r) => r.name.toLowerCase() === clean.toLowerCase()
+      )
+    );
+  };
+
+  const addRole = (type, role) => {
+    if (!role) return;
+    if (!otorolConfig[type]) otorolConfig[type] = [];
+    if (!otorolConfig[type].includes(role.id)) otorolConfig[type].push(role.id);
+  };
+
   for (let i = 4; i < parts.length; i++) {
     const part = parts[i];
     const lowerPart = part.toLowerCase();
-    if (lowerPart.startsWith("otorol")) {
-      const tokens = part.split(" ").filter((t) => t.trim() !== "");
+    if (lowerPart.startsWith('otorol') || lowerPart.startsWith('autorole')) {
+      const tokens = part.split(' ').filter((t) => t.trim() !== '');
       if (tokens.length < 3) continue;
-      const type = tokens[1].toLowerCase();
-      const roles = tokens.slice(2);
-      roles.forEach((roleStr) => {
-        let role = null;
-        const roleIdMatch = roleStr.match(/^<@&(\d+)>$/);
-        if (roleIdMatch) role = message.guild.roles.cache.get(roleIdMatch[1]);
-        if (!role) {
-          role =
-            message.guild.roles.cache.get(roleStr) ||
-            message.guild.roles.cache.find(
-              (r) => r.name.toLowerCase() === roleStr.toLowerCase()
-            );
+      const type = normalizeType(tokens[1]);
+      const rest = part.slice(part.indexOf(tokens[1]) + tokens[1].length).trim();
+
+      const mentionIds = [...rest.matchAll(/<@&(\d+)>/g)].map((m) => m[1]);
+      mentionIds.forEach((id) => addRole(type, message.guild.roles.cache.get(id)));
+
+      const remainder = rest.replace(/<@&\d+>/g, '');
+      const segments = remainder.split(',').map((s) => s.trim()).filter(Boolean);
+      for (const seg of segments.length ? segments : [remainder.trim()]) {
+        if (!seg) continue;
+        let role = findRole(seg);
+        if (!role && seg.includes(' ')) {
+          for (const tok of seg.split(/\s+/)) {
+            role = findRole(tok);
+            if (role) { addRole(type, role); role = null; }
+          }
+          continue;
         }
-        if (role) {
-          if (!otorolConfig[type]) otorolConfig[type] = [];
-          otorolConfig[type].push(role.id);
-        }
-      });
-    } else if (lowerPart.startsWith("otoisim")) {
-      const tokens = part.split(" ").filter((t) => t.trim() !== "");
+        addRole(type, role);
+      }
+    } else if (
+      lowerPart.startsWith('otoisim') ||
+      lowerPart.startsWith('autoname') ||
+      lowerPart.startsWith('autoisim')
+    ) {
+      const tokens = part.split(' ').filter((t) => t.trim() !== '');
       if (tokens.length < 3) continue;
-      const type = tokens[1].toLowerCase();
-      const name = tokens.slice(2).join(" ");
+      const type = normalizeType(tokens[1]);
+      const name = tokens.slice(2).join(' ');
       otoisimConfig[type] = name;
     }
   }
