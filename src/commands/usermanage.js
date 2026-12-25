@@ -11,6 +11,7 @@ exports.help = {
   description: 'User management menu with moderation actions',
   category: 'Moderation',
   cooldown: 3,
+  permissions: ['BAN_MEMBERS', 'KICK_MEMBERS', 'MODERATE_MEMBERS'],
 };
 
 exports.execute = async (client, message, args) => {
