@@ -7,5 +7,5 @@
   "success_sent": "**{user}**, intégration envoyée avec succès au canal {channel}!",
   "error_generic": "**{user}**, une erreur s'est produite ou l'opération a expiré~ Veuillez réessayer :c",
   "embed_footer": "Créé par: {user}",
-  "command_guide": "Crée un message embed dans le salon indiqué.\nExemple : {prefix}embed #channel"
+  "command_guide": "Crée un embed dans le salon indiqué.\nUsage : {prefix}embed #salon — le bot demande ensuite le titre puis la description (répondez « cancel » pour annuler). Couleur aléatoire, pied de page avec votre pseudo.\nExemple : {prefix}embed #annonces"
 }

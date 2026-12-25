@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, you need to tell me who to ban~ can't just stare at you :<",
   "success_message": "**{user}**, mass ban completed!\n🔨 **Successfully banned:** {success} users\n{error_emoji} **Failed:** {failed} users ~ sorry, some hiccups :c",
   "ban_reason": "Mass Ban - Moderator: {moderator}",
-  "command_guide": "Usage: {prefix}massban @user1 @user2 ... Example: {prefix}massban @spammer1 @spammer2 — bans all listed users."
+  "command_guide": "Bulk-bans every mentioned user at once. The bot needs the ban permission.\nUsage: {prefix}massban @user1 @user2 ...\nExample: {prefix}massban @spammer1 @spammer2"
 }

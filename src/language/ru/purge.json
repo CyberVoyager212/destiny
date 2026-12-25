@@ -6,5 +6,5 @@
   "error_channels": "Ошибка удаления некоторых каналов: {channels}. Пожалуйста, проверьте это вручную~",
   "error_generic": "**{user}**, ух! Произошла проблема, и транзакция не могла быть завершена... повторите попытку позже~ :c",
   "command_description": "Bulk message deletion.",
-  "command_guide": "Use `{prefix}purge <@user|keyword> ; [#channel|all]` to delete messages from a user or containing a keyword."
+  "command_guide": "Массово удаляет сообщения по пользователю или ключевому слову. Добавьте '; #канал' для одного канала или '; all' для всего сервера.\nИспользование: {prefix}purge <@пользователь|слово> ; [#канал|all]\nПример: {prefix}purge @спамер ; all"
 }

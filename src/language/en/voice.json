@@ -10,5 +10,5 @@
   "error_leave": "Could not leave the voice channel.",
   "error_generic": "An error occurred: {error}",
   "command_description": "Persistent voice channel join system.",
-  "command_guide": "Usage: {prefix}voice <join|leave|status>. Example: {prefix}voice join — makes the bot join a voice channel; {prefix}voice leave disconnects, {prefix}voice status shows state."
+  "command_guide": "{prefix}voice <join|leave|status> — persistent voice connection (needs MANAGE_GUILD).\n• join : connects the bot to YOUR current voice channel and saves the setting (the channel is kept after restarts). Join a voice channel first.\n• leave : disconnects and clears the saved channel.\n• status : shows which channel the bot is in or that it's off. Example: {prefix}voice join"
 }

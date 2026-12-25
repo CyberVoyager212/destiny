@@ -10,5 +10,5 @@
   "streak_weekly": "🔥 **Série hebdomadaire :** `{streak}`. semaine! (Bonus : +{bonus})",
   "streak_daily": "🔥 **Série suite :** journée `{streak}` !",
   "streak_new": "✨Vous avez commencé une nouvelle série !",
-  "command_guide": "Réclame ta récompense d'argent quotidienne ou hebdomadaire.\nExemple : {prefix}reward daily"
+  "command_guide": "Récupère votre récompense en argent. Quotidienne toutes les 24 h, hebdomadaire tous les 7 jours ; les séries ajoutent des bonus et les VIP gagnent plus.\nUtilisation : {prefix}reward <daily|weekly>\nExemple : {prefix}reward daily"
 }

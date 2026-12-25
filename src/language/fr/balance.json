@@ -5,5 +5,5 @@
   "balance_label": "💳 **Solde :** `{balance}` {emoji}",
   "rank_label": "🏆 **Tri :** `{position}`",
   "error_generic": "Une erreur s'est produite lors de l'obtention du solde ~ Veuillez être patient et réessayer :c",
-  "command_guide": "Affiche votre solde ou celui d'un autre utilisateur. Exemple : {prefix}balance @user"
+  "command_guide": "Affiche le solde et le rang économique d'un utilisateur.\nUtilisation : {prefix}balance [@utilisateur]\nExemple : {prefix}balance @Max — sans @utilisateur, affiche votre propre solde."
 }

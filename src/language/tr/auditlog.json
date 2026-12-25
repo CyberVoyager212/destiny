@@ -14,5 +14,5 @@
   "log_reason": "**📝 Sebep:** {reason}",
   "reason_none": "Sebep belirtilmemiş",
   "embed_expires": "⏱️ Menü silinme zamanı: {timestamp}",
-  "command_guide": "Kullanım: {prefix}auditlog. Örnek: {prefix}auditlog — son 50 audit log kaydını (silme, ban, kanal değişikliği vb.) gösterir."
+  "command_guide": "Sunucunun son 50 denetim kaydını etkileşimli bir menüde gösterir.\nKullanım: {prefix}auditlog\nVIEW_AUDIT_LOG yetkisi gerektirir."
 }

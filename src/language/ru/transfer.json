@@ -11,5 +11,5 @@
   "btn_confirm": "Подтвердить ✅",
   "btn_cancel": "Отмена ❌",
   "command_description": "Transfer money.",
-  "command_guide": "Use `{prefix}transfer <member> <amount>` to send money to another user."
+  "command_guide": "Использование: {prefix}transfer @участник <сумма>.\nБот покажет подтверждение с кнопками — нажмите «Подтвердить» за 15 секунд.\nНельзя переводить при наличии непогашенного кредита; сумма проверяется по балансу.\nПример: {prefix}transfer @Маша 250"
 }

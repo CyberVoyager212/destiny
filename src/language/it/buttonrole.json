@@ -15,5 +15,5 @@
   "usage_emoji": "emoji",
   "usage_role2": "@role2",
   "usage_emoji2": "emoji",
-  "command_guide": "Configura `{prefix}buttonrole setup @role ; emoji ; @role2 ; emoji2`; usa `{prefix}buttonrole remove` per eliminarlo."
+  "command_guide": "Sistema di ruoli auto-assegnabili con pulsanti emoji.\nFormato: {prefix}buttonrole setup @ruolo ; emoji ; @ruolo2 ; emoji2 ... (coppie ruolo/emoji separate da «;», ripetibili).\nEsempio: {prefix}buttonrole setup @VIP ; 😀 ; @Membro ; 🔥\n{prefix}buttonrole remove rimuove il pannello."
 }

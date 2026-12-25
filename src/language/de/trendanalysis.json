@@ -4,6 +4,6 @@
   "embed_title": "Stündliche Nachrichtenaktivität",
   "footer": "Analysiert von {user}",
   "error_generic": "{user}, ein Fehler ist aufgetreten: {error}",
-  "command_guide": "Analysiert die Nachrichtenaktivität des Servers und zeigt Trends an. Beispiel: {prefix}trendanalysis",
-  "command_description": "Analysiert die Nachrichtenaktivität auf dem Server."
+  "command_guide": "Analysiert die Nachrichtenaktivität des Servers als Stunden-Diagramm anhand gespeicherter Nachrichten.\nVerwendung: {prefix}trendanalysis\nBeispiel: {prefix}trendanalysis",
+  "command_description": "Analysiert die Nachrichtenaktivität im Server."
 }

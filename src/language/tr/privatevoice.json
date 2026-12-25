@@ -15,5 +15,5 @@
   "listen_not_found": "❌ Belirtilen isimde veya ID'de ses kanalı bulunamadı.",
   "listen_success": "✅ Özel ses hub'ı {channel} olarak ayarlandı!",
   "command_description": "Özel sesli kanal sistemini yönetir.",
-  "command_guide": "Kullanım: {prefix}privatevoice <create|delete|listen|setup> [hub-adı] [kategori-adı]. Örnek: {prefix}privatevoice setup Sesli - Kategori — hub ve kategori oluşturur."
+  "command_guide": "{prefix}privatevoice <create|delete|listen|setup> [hub-adı] [kategori-adı] — özel sesli kanal sistemi (hub ses kanalına giren herkes için geçici kanal açılır).\n• setup : hub ses kanalını ve kategoriyi oluşturur/kaydeder. Hub adı TEK kelime olmalı; kategori adı geri kalan argümanlar. İsim verilmezse 'Özel Ses' / 'Özel Ses Kanalları' kullanılır. Örnek: {prefix}privatevoice setup ÖzelSes Özel Ses Kanalları\n• create : hub'ı oluşturur; zaten varsa hata verir.\n• listen <hub-adı veya kanal-id> : mevcut bir sesli kanalı hub olarak ayarlar.\n• delete : kayıtlı hub kanalını siler ve ayarı temizler."
 }

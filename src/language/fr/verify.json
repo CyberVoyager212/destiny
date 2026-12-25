@@ -22,6 +22,6 @@
   "help_delete": "• « Effacer les paramètres de vérification » : supprime les paramètres de vérification.",
   "help_verify": "• « vérifier » — Les utilisateurs reçoivent un code de vérification et sont vérifiés.",
   "help_setup": "Vous pouvez configurer les paramètres de vérification avec **vérifier les paramètres** :\n• `verify set @CustomRole #Channel @Role1,@Role2,...` — Définit un rôle personnalisé, un canal et un ou plusieurs rôles de vérification.\n• Les rôles doivent être séparés par des virgules.\nExemple : `verify set @Pending #verification @Member,@Authority`",
-  "command_guide": "Les utilisateurs effectuent la vérification par captcha. Admins : setup pour les rôles et le salon, delete pour supprimer, help pour l'aide.\nExemple : {prefix}verify",
+  "command_guide": "Vérification par captcha.\n• Utilisateurs : lancez {prefix}verify dans le salon de vérification configuré pour recevoir le code CAPTCHA et valider votre accès.\n• Admins : {prefix}verify setup @RôlePersonnalisé #Salon @Rôle1,@Rôle2,... définit le salon et les rôles attribués (rôles séparés par des virgules). {prefix}verify delete supprime la configuration ; {prefix}verify help affiche l'aide.\nExemple : {prefix}verify",
   "command_description": "Vérification des utilisateurs avec captcha ; les admins la configurent avec setup/delete."
 }

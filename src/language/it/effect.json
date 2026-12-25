@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}** ha fatto una carezza carina all'utente {target}! 💖",
   "error_pat": "Impossibile ricevere l'immagine di Pat~",
   "error_invalid_sub": "Sottocomandi: `avatar`, `blur`, `drake`, `delete`, `captcha`, `changemymind`, `facepalm`, `eject`, `minecraft`, `skin`, `pat`, `rip`",
-  "command_guide": "Esegui `{prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat>` per applicare un effetto."
+  "command_guide": "Genera divertenti effetti visivi per utenti o testi.\nUso: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@utente]\nEsempi:\n{prefix}effect drake Mi piace la pizza, Adoro la pizza\n{prefix}effect blur @Luca\n{prefix}effect pat @Luca"
 }

@@ -31,5 +31,5 @@
   "err_invalid_sub": "❌ | **{user}**, неверная подкоманда! Используйте `add`, `delete` или `list` qwq~",
   "unknown": "неизвестно",
   "command_description": "Sticky messages.",
-  "command_guide": "Use `{prefix}stickymessage <add|delete|list>` to pin a message that stays at the bottom of the channel."
+  "command_guide": "Использование: {prefix}stickymessage <add|delete|list>.\n• add — интерактивно: бот спросит канал, тип (обычное/embed/webhook) и содержимое; «geç»/«skip» пропускает необязательные шаги. Либо одной строкой: {prefix}stickymessage add #канал ; тип ; ...\n• delete — удалить закреплённое сообщение текущего канала (интерактивно).\n• list — список закреплённых сообщений сервера.\nПри каждом новом сообщении в канале бот пересылает закреплённое.\nПример: {prefix}stickymessage add — затем отвечайте на вопросы; или {prefix}stickymessage list"
 }

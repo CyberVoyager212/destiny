@@ -7,5 +7,5 @@
   "footer": "请求者：{user}",
   "error_generic": "**{user}**，出问题了qwq~\n> 错误：`{error}`",
   "command_description": "列出拥有指定角色的用户。",
-  "command_guide": "列出拥有某角色的成员：{prefix}whohasrole @角色。"
+  "command_guide": "列出拥有指定角色（提及或角色 ID）的所有成员。\n用法：{prefix}whohasrole @角色\n示例：{prefix}whohasrole @VIP\n需要「管理角色」权限。"
 }

@@ -1,5 +1,5 @@
 {
-  "command_description": "يظهر الأوقات الحالية لمدن مختلفة",
+  "command_description": "يعرض الأوقات الحالية لمدن مختلفة.",
   "embed_title": "التوقيت العالمي 🌍",
   "embed_footer": "المطلوب بواسطة: {requester}",
   "error_fetch": "عفوًا~ **{user}**، حدث خطأ أثناء استرداد التوقيت العالمي :c يرجى المحاولة مرة أخرى!",
@@ -10,5 +10,5 @@
   "city_sydney": "🇦🇺 سيدني",
   "city_berlin": "🇩🇪 برلين",
   "city_saopaulo": "🇧🇷ساو باولو",
-  "command_guide": "عرض ساعات العالم الحية من مدن مختلفة: {prefix}worldtime."
+  "command_guide": "يعرض ساعات مباشرة لمدن مثل إسطنبول ونيويورك ولندن وطوكيو وسيدني وبرلين وساو باولو.\nالاستخدام: {prefix}worldtime\nمثال: {prefix}worldtime"
 }

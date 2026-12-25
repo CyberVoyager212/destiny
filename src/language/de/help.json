@@ -41,7 +41,7 @@
   "error_loading_menu": "Beim Laden des Hilfemenüs ist ein Fehler aufgetreten.",
   "command_description": "Entdecken Sie die Befehle! Zeigt das Kategoriemenü oder die Befehlsdetails an",
   "error_category_not_found": "Kategorie nicht gefunden.",
-  "command_guide": "Zeigt das Hilfe-Menü mit allen Kategorien oder Details zu einem bestimmten Befehl.\nBeispiel: {prefix}help ping",
+  "command_guide": "{prefix}help zeigt das nach Kategorien sortierte Befehlsmenü mit Suchschaltfläche.\n{prefix}help <Befehl> zeigt alle Details: Nutzung, Cooldown, Berechtigungen und Beispiele.\nBeispiel: {prefix}help balance",
   "command_detail_guide": "Anleitung",
   "command_detail_renamed": "Antwortet auch auf"
 }

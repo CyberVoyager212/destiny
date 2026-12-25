@@ -10,5 +10,5 @@
   "embed_menu_delete": "Bu menü <t:{timestamp}:R> otomatik kapanacaktır.",
   "field_next_token": "Sonraki Token",
   "field_full_capacity": "⚡ Kapasite Tam Dolu!",
-  "command_guide": "Kullanım: {prefix}ai. Örnek: {prefix}ai — kalan AI token hakkınızı ve yenilenme süresini gösterir."
+  "command_guide": "Kalan AI token hakkınızı ve yenilenme süresini gösterir.\nKullanım: {prefix}ai\nÖrnek: {prefix}ai — canlı durum panelini açar (takma ad: token)."
 }

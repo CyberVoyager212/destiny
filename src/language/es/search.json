@@ -11,5 +11,5 @@
   "button_close": "✕ Cerrar",
   "button_next": "Siguiente ▶",
   "error_generic": "Ocurrió un error al buscar~ :c",
-  "command_guide": "Busca en Google y muestra los resultados.\nEjemplo: {prefix}search bot discord"
+  "command_guide": "Busca en Google y muestra 5 resultados por página con botones ◀/▶.\nUso: {prefix}search <consulta>\nEjemplo: {prefix}search discord bot\nAlias: {prefix}websearch"
 }

@@ -31,5 +31,5 @@
   "list_empty": "No active giveaways on the server~",
   "winner_label": "Winner",
   "winners_label": "Winners",
-  "command_guide": "Usage: {prefix}giveaway <start|end|cancel|list> [args]. Example: {prefix}giveaway start 1h @role Prize — starts a 1-hour giveaway."
+  "command_guide": "{prefix}giveaway <start|end|cancel|list> — giveaway management (MANAGE_GUILD).\n• start <duration> <winner-count> <prize> : duration uses 'ms' format (1h, 30m, 1d…). Winners are picked randomly among 🎉 reactors; it ends when time is up or early via {prefix}giveaway end <message-id>.\n• cancel <message-id> : cancels an ongoing giveaway and deletes the announcement message.\n• list : lists all active/ended giveaways with prize, end time and winner count. Example: {prefix}giveaway start 1h 2 Nitro 1 Month"
 }

@@ -1,5 +1,5 @@
 {
-  "command_description": "Shows real-time clocks from cities around the world.",
+  "command_description": "Shows real-time clocks from different cities around the world.",
   "embed_title": "World Times 🌍",
   "embed_footer": "Requested by {requester}",
   "error_fetch": "Oyy~ **{user}**, an error occurred while fetching world times :c Please try again!",
@@ -10,5 +10,5 @@
   "city_sydney": "🇦🇺 Sydney",
   "city_berlin": "🇩🇪 Berlin",
   "city_saopaulo": "🇧🇷Sao Paulo",
-  "command_guide": "Usage: {prefix}worldtime. Example: {prefix}worldtime — lists current times in various cities."
+  "command_guide": "Shows real-time clocks for cities like Istanbul, New York, London, Tokyo, Sydney, Berlin and São Paulo.\nUsage: {prefix}worldtime\nExample: {prefix}worldtime"
 }

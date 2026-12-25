@@ -36,5 +36,5 @@
   "autoname_success": "✅ Nome automatico impostato su **{name}**!",
   "delete_success": "✅ Sistema di registrazione e tutti i ruoli/canali creati cancellati.",
   "command_description": "Server registration system setup.",
-  "command_guide": "Esegui `{prefix}kayitsistemi` (alias `{prefix}register`) per aprire il menu di configurazione della registrazione."
+  "command_guide": "Apre il menu del sistema di registrazione (scade dopo 5 min).\n• Setup: crea automaticamente il ruolo «non registrato», il canale e i ruoli di genere (modalità `gender` o `normal`).\n• Autoname: imposta il prefisso del nickname dei nuovi membri (es. `Utente` → `Utente#1234`).\n• Delete: elimina il sistema e i ruoli/canali creati.\nEsempio: {prefix}registersystem poi pulsante Setup, modalità gender."
 }

@@ -13,5 +13,5 @@
   "reset_user_field": "Kullanıcı",
   "reset_balance_field": "Yeni Bakiye",
   "error_invalid_subcommand": "Geçerli alt komutlar: `add`, `remove`, `set`, `reset`",
-  "command_guide": "Kullanım: {prefix}money <add|remove|set|reset> @kullanıcı [miktar]. Örnek: {prefix}money add @Ahmet 1000 — kullanıcıya 1000 para ekler."
+  "command_guide": "{prefix}money <add|remove|set|reset> @kullanıcı [miktar] — admin para yönetimi.\n• add @kullanıcı 1000 : bakiyeye ekler. • remove @kullanıcı 500 : bakiyeden düşer. • set @kullanıcı 2500 : bakiyeyi doğrudan ayarlar. • reset @kullanıcı : bakiyeyi 0 yapar; {prefix}money reset all tüm üyelerin bakiyesini sıfırlar. Örnek: {prefix}money add @Ahmet 1000"
 }

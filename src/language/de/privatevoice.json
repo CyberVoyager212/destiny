@@ -14,6 +14,6 @@
   "delete_success": "✅ Privates Sprachsystem und Hub-Kanal gelöscht.",
   "listen_not_found": "❌ Kein Sprachkanal mit diesem Namen oder dieser ID gefunden.",
   "listen_success": "✅ Privater Sprach-Hub auf {channel} eingestellt!",
-  "command_guide": "Verwaltet private Sprachkanäle: create/setup richten Hub und Kategorie ein, delete entfernt sie, listen schaltet das Mitschneiden ein.\nBeispiel: {prefix}privatevoice setup Lobby Allgemein",
+  "command_guide": "{prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name] — privates Sprachkanal-System (wer dem Hub-Kanal beitritt, bekommt einen eigenen Temp-Kanal).\n• setup : erstellt/registriert den Hub-Sprachkanal und die Kategorie. Der Hub-Name muss EIN Wort sein; der Kategoriename sind die übrigen Argumente. Standard: 'Private Stimme' / 'Private Sprachkanäle'. Beispiel: {prefix}privatevoice setup PrivateStimme Private Sprachkanäle\n• create : erstellt den Hub; Fehler, falls er existiert.\n• listen <hub-name oder kanal-id> : registriert einen bestehenden Sprachkanal als Hub.\n• delete : löscht den registrierten Hub-Kanal und setzt die Einstellung zurück.",
   "command_description": "Verwaltet das private Sprachkanal-System."
 }

@@ -17,5 +17,5 @@
   "recommend_description": "Bugünkü şanslı animen: **{anime}** ✨",
   "recommend_footer": "{botName} | Havuzda kalan izlemediğin anime: {remaining}",
   "error_generic": "Öneri yapılırken teknik bir hata oluştu~ 😢",
-  "command_guide": "Kullanım: {prefix}animerecommend [remove]. Örnek: {prefix}animerecommend — havuzdan rastgele bir anime önerir; {prefix}animerecommend remove önerileri kaldırır."
+  "command_guide": "Sunucu havuzundan anime önerir.\nKullanım: {prefix}animerecommend [remove]\nÖrnek: {prefix}animerecommend remove — öneri kanalını ve sistemi siler."
 }

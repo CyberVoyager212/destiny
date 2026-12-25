@@ -23,5 +23,5 @@
   "help_verify": "• `verify` — Kullanıcılar doğrulama kodu alır ve doğrulanır.",
   "help_setup": "**verify ayar yap** ile doğrulama ayarlarını yapılandırabilirsin:\n• `verify ayar yap @CustomRole #Kanal @Rol1,@Rol2,...` — Bir özel rol, bir kanal ve bir veya daha fazla doğrulama rolü ayarlar.\n• Roller virgülle ayrılmalıdır.\nÖrnek: `verify ayar yap @Bekleyen #doğrulama @Üye,@Yetkili`",
   "command_description": "Captcha ile kullanıcı doğrulaması; adminler kurulum yapar.",
-  "command_guide": "Kullanım: {prefix}verify [setup <@rol1,@rol2,...> <#kanal> [@özelRol]|delete|help]. Örnek: {prefix}verify setup @Üye @Doğrulandı #doğrulama — doğrulama sistemini kurar."
+  "command_guide": "{prefix}verify captcha'lı doğrulama sistemidir (kullanıcı başına 3 deneme, 50 sn süre).\n• Kurulum (admin): {prefix}verify setup yap @ÖzelRol @DoğrulamaRolü #doğrulama-kanalı — ilk bahsedilen rol, doğrulama sonrası KALDIRILAN özel roldür; kalan roller doğrulanan üyeye verilir. Birden fazla doğrulama rolü ekleyebilirsiniz. Ayrıntılı örnek için: {prefix}verify setup yap help\n• Silme (admin): {prefix}verify setup delete\n• Kullanıcı: ayarlı kanalda {prefix}verify yazar, captcha resmini çözer; doğruysa roller verilir."
 }

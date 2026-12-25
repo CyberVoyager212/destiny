@@ -20,5 +20,5 @@
   "success_reset": "Sunucu için tüm komut kısıtlama yapılandırmaları silindi!",
   "scope_guild": "sunucuda",
   "scope_channel": "bu kanalda",
-  "command_guide": "Kullanım: {prefix}commandrestrict. Örnek: {prefix}commandrestrict — menüden komutları kısıtlayabilir, izin verebilir, davranış ayarlayabilir veya sıfırlayabilirsiniz."
+  "command_guide": "{prefix}commandrestrict komut kısıtlama menüsünü açar (5 dk, ADMINISTRATOR gerekir). Butonlar: Kısıtla, İzin Ver, Davranış, Sıfırla.\nKısıtlamak için 'Kısıtla'ya basıp sohbete şunu yazın: [kanal|sunucu] <komut adı veya #hepsi#>\n• kanal help → sadece bu kanalda help komutu kapalı; sunucu #hepsi# → tüm sunucuda tüm komutlar kapalı.\n• 'İzin Ver' aynı formatla kuralı siler.\n• 'Davranış': [kanal|sunucu] <sil|uyar|uyar_sonra_sil> — ihlalde mesaj silinir / uyarılır / önce uyarılıp sonra silinir.\n• 'Sıfırla': sunucudaki tüm kısıtlama ve davranış kurallarını temizler.\nÖrnek akış: {prefix}commandrestrict → Kısıtla → 'kanal spam' yazın."
 }

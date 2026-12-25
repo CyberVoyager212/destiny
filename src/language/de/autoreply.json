@@ -26,5 +26,5 @@
   "l_title_field": "Titel",
   "err_invalid_sub": "❌ | **{user}**, ungültiger Unterbefehl! Verwendung: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Verwaltet automatische Antworten auf Nachrichten.",
-  "command_guide": "Verwaltet automatische Antworten. Nutze Unterbefehle add, delete, list und help mit den passenden Argumenten.\nBeispiel: {prefix}autoreply add hallo Hi!"
+  "command_guide": "{prefix}autoreply <add|delete|list|help> — Auto-Antwort-System. Beim Hinzufügen Felder mit ';' trennen:\n{prefix}autoreply add <auslöser> ; <antwort> ; <embed:0/1> ; <genau:0/1> [; <embed-titel>] [; <optionen>]\nembed=1 erfordert einen Titel. genau=1 antwortet nur bei exakter Übereinstimmung, 0 bei Teil-Treffern. Optionen (kommagetrennt): mention, delete (löscht die Auslösernachricht), dm, webhook, typing, ephemeral (selbstlöschend), ephemeralSec=<sek> (Standard 8). Beispiel: {prefix}autoreply add hi ; Hallo! ; 0 ; 0 ; mention,delete\n{prefix}autoreply delete <auslöser> entfernt ihn; list zeigt alle; help Details."
 }

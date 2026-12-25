@@ -20,5 +20,5 @@
   "success_reset": "Все настройки ограничения команд для сервера удалены!",
   "scope_guild": "на сервере",
   "scope_channel": "на этом канале",
-  "command_guide": "Run `{prefix}commandrestrict` to open the menu and restrict commands per channel or server."
+  "command_guide": "Использование: {prefix}commandrestrict — панель ограничений команд (админ, 5 минут).\nКнопки:\n• «Ограничить» — отправьте: <channel|server> <команда|#hepsi#>. server/sunucu/guild = весь сервер, иначе текущий канал. #hepsi#/hepsi/all блокирует ВСЕ команды.\n• «Разрешить» — тот же формат, снимает правило.\n• «Поведение» — <channel|server> <delete|warn|warn_then_delete> (или sil/uyar/uyar_sonra_sil) — действие при нарушении.\n• «Сброс» — удаляет все правила и смежные исключения.\nПример: {prefix}commandrestrict → «Ограничить» → введите: server hepsi"
 }

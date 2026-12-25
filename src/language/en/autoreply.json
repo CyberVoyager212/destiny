@@ -26,5 +26,5 @@
   "l_title_field": "Title",
   "err_invalid_sub": "❌ | **{user}**, invalid subcommand! Usage: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Manages the auto-reply system.",
-  "command_guide": "Usage: {prefix}autoreply <add|delete|list|help> <...>. Example: {prefix}autoreply add hi Hello there! Use {prefix}autoreply list to see your rules."
+  "command_guide": "{prefix}autoreply <add|delete|list|help> — auto-reply system. When adding, separate fields with ';':\n{prefix}autoreply add <trigger> ; <response> ; <embed:0/1> ; <exact:0/1> [; <embed title>] [; <options>]\nembed=1 requires a title. exact=1 replies only on a full match, 0 on partial matches. Options (comma-separated): mention, delete (deletes the trigger message), dm, webhook, typing, ephemeral (self-deletes), ephemeralSec=<sec> (default 8). Example: {prefix}autoreply add hi ; Hello! ; 0 ; 0 ; mention,delete\n{prefix}autoreply delete <trigger> removes it; list shows all; help shows details."
 }

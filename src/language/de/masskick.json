@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, wenn du mir nicht sagst, wen ich wegwerfen soll, starre ich nur ... :<",
   "success_message": "**{user}**, Transaktion abgeschlossen!\n👢 **Erfolgreich geworfen:** {success} Personen\n{error_emoji} **Fehlgeschlagene:** {failed} Person ~ Ich glaube, sie waren etwas mürrisch :c",
   "kick_reason": "Massenentsorgung – Autorisiert: {moderator}",
-  "command_guide": "Wirft mehrere Nutzer auf einmal vom Server. Erwähne alle Nutzer, die gekickt werden sollen.\nBeispiel: {prefix}masskick @user1 @user2"
+  "command_guide": "Kickt alle erwähnten Nutzer auf einmal vom Server.\nVerwendung: {prefix}masskick @Nutzer1 @Nutzer2 ...\nBeispiel: {prefix}masskick @Nutzer1 @Nutzer2"
 }

@@ -9,5 +9,5 @@
   "confirm_word": "подтвердить",
   "cancel_word": "отмена",
   "command_description": "Deletes messages.",
-  "command_guide": "Run `{prefix}clear <amount>` to bulk-delete messages, e.g. `{prefix}clear 20`."
+  "command_guide": "Массово удаляет сообщения в канале.\nИспользование: {prefix}clear <количество>\nПример: {prefix}clear 10 — удаляет последние 10 сообщений; сообщения старше 14 дней требуют подтверждения."
 }

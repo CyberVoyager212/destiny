@@ -31,5 +31,5 @@
   "err_invalid_sub": "❌ | **{user}**, sottocomando non valido! Usa `add`, `delete` o `list` qwq~",
   "unknown": "sconosciuto",
   "command_description": "Sticky messages.",
-  "command_guide": "Usa `{prefix}stickymessage <add|delete|list>` per fissare un messaggio che resta in fondo al canale."
+  "command_guide": "Messaggi fissati automatici.\n• {prefix}stickymessage add — modalità guidata (domande successive) o formato inline: add #canale ; tipo ; ... dove tipo = düz (testo), embed o webhook (usa «geç»/skip per saltare un campo).\n• delete — elimina il messaggio fissato di un canale; list — elenca i canali interessati.\nEsempio: {prefix}stickymessage add #regole Leggi le regole"
 }

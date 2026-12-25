@@ -10,5 +10,5 @@
   "streak_weekly": "\n🔥 **Weekly Streak:** `{streak}` weeks! (Bonus: +{bonus})",
   "streak_daily": "🔥 **Streak continues:** `{streak}` days!",
   "streak_new": "✨ Started a new streak!",
-  "command_guide": "Usage: {prefix}reward <daily|weekly>. Example: {prefix}reward daily — claim your daily reward."
+  "command_guide": "Claims your money reward. Daily resets every 24h, weekly every 7 days; streaks add bonuses and VIPs earn more.\nUsage: {prefix}reward <daily|weekly>\nExample: {prefix}reward daily"
 }

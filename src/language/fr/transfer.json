@@ -10,6 +10,6 @@
   "error_generic": "Une erreur s'est produite qwq~ veuillez réessayer.",
   "btn_confirm": "Confirmer ✅",
   "btn_cancel": "Annuler ❌",
-  "command_guide": "Transfère de l'argent à un autre membre.\nExemple : {prefix}transfer @user 200",
+  "command_guide": "Transfère de l'argent à un membre (confirmation par bouton requise ; impossible si vous avez un prêt en cours).\nUsage : {prefix}transfer @membre <montant>\nExemple : {prefix}transfer @ami 200",
   "command_description": "Transfère de l’argent à l’utilisateur indiqué."
 }

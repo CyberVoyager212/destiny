@@ -15,5 +15,5 @@
   "listen_not_found": "❌ Nessun canale vocale trovato con quel nome o ID.",
   "listen_success": "✅ Hub voice privato impostato su {channel}!",
   "command_description": "Private voice channels.",
-  "command_guide": "Usa `{prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name]` — es. `{prefix}privatevoice setup` crea l'hub join-to-create."
+  "command_guide": "Canali vocali privati (join-to-create).\n• setup [nome-hub] [nome-categoria] o create — crea la categoria e il canale hub; chi entra nell'hub ottiene un canale privato.\n• listen [nome-o-id] — usa un canale vocale esistente come hub.\n• delete — elimina l'hub e la config.\nEsempio: {prefix}privatevoice setup Lobby Generale"
 }

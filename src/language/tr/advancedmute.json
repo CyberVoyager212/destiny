@@ -31,5 +31,5 @@
   "check_expired": "{user} mute süresi bitmiş!",
   "check_result": "**{user}** mute bitiş: <t:{timestamp}:R>",
   "remove_success": "Mute sistemi başarıyla kaldırıldı!",
-  "command_guide": "Kullanım: {prefix}advancedmute [süre]. Örnek: {prefix}advancedmute 30m. Yetkisiz kullanıcılar kendi susturma sürelerini görür; yetkililer menüden işlem yapar."
+  "command_guide": "Yetkili kullanıcılara gelişmiş susturma menüsü açar (sustur / susturmayı kaldır / süre kontrol / sistemi kaldır).\nKullanım: {prefix}advancedmute [süre]\nYetkisizseniz {prefix}advancedmute <süre> kendi kalan susturma sürenizi gösterir. Takma ad: amute."
 }

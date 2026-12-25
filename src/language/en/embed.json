@@ -7,5 +7,5 @@
   "success_sent": "**{user}**, embed successfully sent to {channel}!",
   "error_generic": "**{user}**, an error occurred or the operation timed out~ Please try again :c",
   "embed_footer": "Created by {user}",
-  "command_guide": "Usage: {prefix}embed #channel. Example: {prefix}embed #announcements — starts the embed creation flow in that channel."
+  "command_guide": "{prefix}embed #channel — sends an embed to the mentioned channel. Example: {prefix}embed #announcements. The bot then asks step by step: title → description. Answer each within 30 s; type 'iptal'/'cancel' to abort. The embed gets a random color and a footer with the sender's name."
 }

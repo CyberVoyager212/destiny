@@ -15,5 +15,5 @@
   "usage_emoji": "emoji",
   "usage_role2": "@role2",
   "usage_emoji2": "emoji",
-  "command_guide": "创建表情按钮自选身份组：{prefix}buttonrole setup @角色 ; 😀 ; @角色2 ; 🔥；删除用 {prefix}buttonrole remove。"
+  "command_guide": "用法：{prefix}buttonrole setup @角色 ; 表情 ; @角色2 ; 表情2 [; ...] — 以分号分隔的“角色;表情”对（至少一对，每行最多5个按钮）。\n机器人发送带表情按钮的面板，点击发放身份组，再次点击移除。\n删除面板：{prefix}buttonrole remove。\n示例：{prefix}buttonrole setup @VIP ; 👑 ; @游戏 ; 🎮 ; @音乐 ; 🎧"
 }

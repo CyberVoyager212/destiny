@@ -27,5 +27,5 @@
   "system_uptime_format": "{minutes}分钟",
   "footer": "请求者：{username}",
   "error_generic": "检索机器人信息时出现问题😢请稍后重试~",
-  "command_guide": "查看机器人详细信息与活动状态：{prefix}botinfo。"
+  "command_guide": "显示机器人的详细信息：运行时间、服务器、用户、延迟、内存等。\n用法：{prefix}botinfo"
 }

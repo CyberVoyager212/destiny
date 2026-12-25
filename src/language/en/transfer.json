@@ -11,5 +11,5 @@
   "btn_confirm": "Confirm ✅",
   "btn_cancel": "Cancel ❌",
   "command_description": "Transfers money to the specified user.",
-  "command_guide": "Usage: {prefix}transfer <member> <amount>. Example: {prefix}transfer @Alice 250 — sends 250 money to Alice."
+  "command_guide": "{prefix}transfer <member> <amount> — sends money to another member. Mention the user or give their ID. You can't transfer while you have an active loan; insufficient balance errors out. A confirm button appears before sending (15 s). Example: {prefix}transfer @John 250"
 }

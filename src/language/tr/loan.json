@@ -14,5 +14,5 @@
   "status_no_loan": "Şu anda borcun yok~ Kredi: **{credit}** 💎",
   "status_info": "💸 **Mevcut Borcun:** {amount} {emoji}\n📅 **Alındığı zaman:** {time}\n📊 **Kredi Puanın:** {credit}",
   "error_invalid_subcommand": "Alt komutlar: `borrow`, `pay`, `status`",
-  "command_guide": "Kullanım: {prefix}loan borrow <miktar> | {prefix}loan pay <miktar> | {prefix}loan status. Örnek: {prefix}loan borrow 500 — 500 kredi çeker."
+  "command_guide": "{prefix}loan <borrow|pay|status> <miktar> — kredi sistemi.\n• borrow <miktar> : kredi çeker (aynı anda tek aktif kredi olur; üst sınır kredi skorunuz ×1000, VIP'de ×2000). Büyük tutarlar kredi skorunu düşürür.\n• pay <miktar> : borcu öder; her geçen gün %5 (VIP %2) faiz işler, erken tam ödeme skoru yükseltir.\n• status : borç tutarı, başlangıç zamanı ve kredi skorunuzu gösterir. Örnek: {prefix}loan borrow 500"
 }

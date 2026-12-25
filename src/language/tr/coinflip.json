@@ -9,5 +9,5 @@
   "heads": "YAZI",
   "tails": "TURA",
   "command_description": "Yazı tura bahsi oynar.",
-  "command_guide": "Kullanım: {prefix}coinflip <heads|tails> [miktar]. Örnek: {prefix}coinflip heads 100 — 100 para ile yazıya bahis yaparsınız."
+  "command_guide": "Yazı-tura atarak coin bahsi yapar.\nKullanım: {prefix}coinflip <heads|tails|amount> [amount]\nÖrnek: {prefix}coinflip heads 100 veya {prefix}coinflip 50 — sadece miktar = rastgele taraf."
 }

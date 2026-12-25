@@ -13,6 +13,6 @@
   "job_intern": "Interne",
   "job_surveyor": "Sondeur",
   "job_translator": "Traducteur",
-  "command_guide": "Travaillez pour gagner de l'argent. Respectez le temps de recharge entre les utilisations. Exemple : {prefix}work",
-  "command_description": "Travaillez pour gagner de l’argent."
+  "command_guide": "Travaillez à un job aléatoire pour gagner de l'argent ; cooldown de 60 s, les VIP gagnent plus.\nUtilisation : {prefix}work\nExemple : {prefix}work",
+  "command_description": "Travaillez pour gagner de l'argent."
 }

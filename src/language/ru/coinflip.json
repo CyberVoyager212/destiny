@@ -9,5 +9,5 @@
   "heads": "ПИСЬМО",
   "tails": "головы",
   "command_description": "Coin flip betting.",
-  "command_guide": "Use `{prefix}coinflip <heads|tails> [amount]`, e.g. `{prefix}coinflip heads 50`."
+  "command_guide": "Ставит монеты на подбрасывание монеты (орёл или решка).\nИспользование: {prefix}coinflip <heads|tails|amount> [amount]\nПример: {prefix}coinflip heads 100 или {prefix}coinflip 50 — только сумма = случайная сторона."
 }

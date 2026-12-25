@@ -17,5 +17,5 @@
   "type_user": "usuario",
   "type_role": "role",
   "list_total": "Total: {count}",
-  "command_guide": "Abre el menú para gestionar baneos por tag de usuarios y roles. Ejemplo: {prefix}tagban"
+  "command_guide": "Menú de baneo por tag (caduca a los 5 min).\n• Banear tag — menciona o escribe el ID de un usuario o rol que no podrá ser etiquetado.\n• Desbanear — quita la restricción; Lista — muestra los tags baneados.\nEjemplo: {prefix}tagban"
 }

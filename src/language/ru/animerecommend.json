@@ -17,5 +17,5 @@
   "recommend_description": "Ваше счастливое аниме сегодня: **{anime}** ✨",
   "recommend_footer": "{botName}| Аниме, которое вы не смотрели в бассейне: {remaining}",
   "error_generic": "При предложении произошла техническая ошибка~ 😢",
-  "command_guide": "Use `{prefix}animerecommend [remove]` to get a random anime suggestion or remove one from the pool."
+  "command_guide": "Рекомендует аниме из серверного пула.\nИспользование: {prefix}animerecommend [remove]\nПример: {prefix}animerecommend remove — удаляет канал/систему рекомендаций."
 }

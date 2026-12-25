@@ -31,5 +31,5 @@
   "check_expired": "Il silenziamento {user}è scaduto!",
   "check_result": "**{user}** fine muto: <t:{timestamp}:R>",
   "remove_success": "Sistema muto rimosso con successo!",
-  "command_guide": "Esegui `{prefix}advancedmute [duration]` per aprire il menu di muta; senza permessi mostra il tuo tempo di muta."
+  "command_guide": "Apre il menu mute avanzato per gli utenti autorizzati (mute / smute / verifica tempo / rimuovi sistema).\nUso: {prefix}advancedmute [durata]\nNon autorizzato: {prefix}advancedmute <durata> mostra il tuo tempo di mute rimanente. Alias: amute."
 }

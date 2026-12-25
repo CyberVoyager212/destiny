@@ -14,5 +14,5 @@
   "status_no_loan": "Actualmente estás libre de deudas ~ Crédito: **{credit}** 💎",
   "status_info": "💸 **Deuda actual:** {amount}{emoji}📅 **Cuando se recibió:** {time}📊 **Su puntaje crediticio:** {credit}",
   "error_invalid_subcommand": "Subcomandos: `borrow`, `pay`, `status`",
-  "command_guide": "Gestiona préstamos: borrow para pedir, pay para pagar, status para el estado actual.\nEjemplo: {prefix}loan borrow 500"
+  "command_guide": "Préstamos.\n• {prefix}loan borrow <cantidad> — pedir prestado (límite según tu crédito; VIP = límite doble).\n• {prefix}loan pay <cantidad> — pagar; {prefix}loan status — deuda, fecha y puntuación crediticia.\nEjemplo: {prefix}loan borrow 500"
 }

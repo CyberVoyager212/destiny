@@ -86,5 +86,5 @@
   "error_unknown": "Bilinmeyen hata",
   "panel_expired": "Panel süresi doldu. Komutu yeniden çalıştırarak açabilirsin.",
   "command_description": "Sunucunun otomatik moderasyon ayarlarını gelişmiş panelden yönetir.",
-  "command_guide": "Kullanım: {prefix}otomod. Örnek: {prefix}otomod — panelden küfür filtresi, yoksayılacak roller/kanallar ve komut kısıtlamalarını ayarlarsınız."
+  "command_guide": "{prefix}otomod etkileşimli otomatik moderasyon panelini açar (5 dk).\nPanelden: ana sistemi açıp kapatabilir, özellik menüsünden filtre seçebilir, ayarları JSON olarak dışa/içe aktarabilir veya her şeyi sıfırlayabilirsiniz.\nÖzellikler: profanity (küfür), antispam, antiinvite, antilink, massmention (toplu etiket), anticaps (fazla büyük harf), repeated (tekrar mesaj), antiattachment, emojiSpam, minAccountAge (hesap yaşı).\nHer özellikte 'Yapılandır' butonuna basıp sohbete key=value (örn: action=delete, threshold=5) veya JSON yazarsınız; action değerleri: delete, warn, mute, kick, ban. Küfür yönetimi: add <kelime> / remove <kelime> / list. Yoksayma: addrole @rol, removerole @rol, addchan #kanal, removechan #kanal."
 }

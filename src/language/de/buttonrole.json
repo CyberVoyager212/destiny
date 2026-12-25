@@ -15,5 +15,5 @@
   "menu_description": "Drücke die Buttons unten, um die gewünschten Rollen zu erhalten.\n\n{pairs}",
   "success_setup": "Button-Rollensystem eingerichtet!",
   "success_removed": "Button-Rollen-Nachricht gelöscht.",
-  "command_guide": "Richtet ein Rollenauswahlsystem mit Emoji-Buttons ein. Format: setup @rolle ; emoji ; @rolle2 … ; mit \"remove\" entfernen.\nBeispiel: {prefix}buttonrole setup @VIP ; 😀 ; @Member ; 🔥"
+  "command_guide": "{prefix}buttonrole setup @Rolle ; emoji ; @Rolle2 ; emoji2 — erstellt ein Rollenmenü mit Emoji-Buttons. Rollen-/Emoji-Paare werden der Reihe nach mit ';' getrennt geschrieben; jedes Paar ist eine Rolle + ein Emoji. Mehrere Paare sind möglich. Ein Button-Klick schaltet die Rolle für das Mitglied um. {prefix}buttonrole remove (oder 'sil') löscht das Menü samt Daten. Beispiel: {prefix}buttonrole setup @Mitglied ; 😀 ; @VIP ; 🔥"
 }

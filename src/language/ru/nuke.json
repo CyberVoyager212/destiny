@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, канал очищается... просто наберитесь терпения~ >w<",
   "success_message": "# **Обстрелян {username}** 🎉✨\nКанал полностью очищен~",
   "error_generic": "**{user}**, ух! Не удалось уничтожить канал... попробуйте еще раз >.<",
-  "command_guide": "Run `{prefix}nuke` to wipe every message and reset the channel (admin only)."
+  "command_guide": "Уничтожает канал: клонирует его, удаляет оригинал (все сообщения стираются) и сохраняет те же настройки.\nИспользование: {prefix}nuke\nТребуется разрешение управление каналами. Пример: {prefix}nuke"
 }

@@ -11,5 +11,5 @@
   "type_fast": "**SEI SCHNELL! SCHREIBEN Sie „{word}“!**",
   "no_winner": "**Niemand hat gewonnen!**",
   "winner": "**Gewinner: {winner}!**",
-  "command_guide": "Fordert den angegebenen Nutzer zu einem Duell heraus. Beispiel: {prefix}gunfight @user"
+  "command_guide": "Startet ein Tipp-Duell mit einem Nutzer. Er muss mit 'evet/yes' annehmen, dann gewinnt, wer das gezeigte Wort zuerst tippt.\nVerwendung: {prefix}gunfight [@Nutzer]\nBeispiel: {prefix}gunfight @Max"
 }

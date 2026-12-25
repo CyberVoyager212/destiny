@@ -14,5 +14,5 @@
   "ticket_channel_ready": "**{user}**, ticket kanalın hazır! {channel} \n> Haydi, sorularını orada paylaşabilirsin :3",
   "error_generic": "**{user}**, ticket açılırken beklenmedik bir hata oldu >~< \n> Hata: `{error}`",
   "command_description": "Destek taleplerini oluşturur ve yönetir.",
-  "command_guide": "Kullanım: {prefix}ticket. Örnek: {prefix}ticket — talep paneli açılır; butonlarla yeni talep oluşturur veya mevcut talepleri yönetirsiniz."
+  "command_guide": "{prefix}ticket iki şekilde çalışır:\n• Üye: komutu yazın, çıkan soruya 'onayla' yazın ('iptal' iptal eder). ticket-<kullanıcıadınız> adında özel bir kanal açılır; aynı anda tek ticket olur.\n• Yetkili (ADMINISTRATOR): komutu yazınca panel ayarları sorulur — başlık, açıklama ve alt bilgi. Varsayılanlar için 'geç' yazın; alt bilgide ?saat veya ?time gerçek saatle değiştirilir. Gönderilen embed + 'Open Ticket' butonu, üyelerin talep oluşturduğu paneldir.\nTicket kanalındaki butonlar: Close talebi kapatıp 'ticket-arsiv' kategorisine taşır, Add User kanala yeni üye ekler."
 }

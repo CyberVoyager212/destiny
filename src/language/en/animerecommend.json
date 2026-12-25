@@ -17,5 +17,5 @@
   "recommend_description": "Your lucky anime today: **{anime}** ✨",
   "recommend_footer": "{botName} | Unwatched anime remaining in pool: {remaining}",
   "error_generic": "A technical error occurred while recommending~ 😢",
-  "command_guide": "Usage: {prefix}animerecommend [remove]. Example: {prefix}animerecommend — suggests a random anime from the pool; {prefix}animerecommend remove clears recommendations."
+  "command_guide": "Recommends an anime from the server pool.\nUsage: {prefix}animerecommend [remove]\nExample: {prefix}animerecommend remove — deletes the recommendation channel/system."
 }

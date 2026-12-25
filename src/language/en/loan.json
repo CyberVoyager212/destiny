@@ -14,5 +14,5 @@
   "status_no_loan": "You have no loan right now~ Credit: **{credit}** 💎",
   "status_info": "💸 **Your Current Loan:** {amount} {emoji}\n📅 **Borrowed:** {time}\n📊 **Your Credit Score:** {credit}",
   "error_invalid_subcommand": "Subcommands: `borrow`, `pay`, `status`",
-  "command_guide": "Usage: {prefix}loan borrow <amount> | {prefix}loan pay <amount> | {prefix}loan status. Example: {prefix}loan borrow 500 — take a 500 loan."
+  "command_guide": "{prefix}loan <borrow|pay|status> <amount> — loan system.\n• borrow <amount> : takes a loan (only one active loan at a time; cap = credit score ×1000, ×2000 for VIP). Large amounts lower your credit score.\n• pay <amount> : repays debt; 5% interest per day (2% VIP) accrues, early full repayment raises your score.\n• status : shows debt amount, start time and credit score. Example: {prefix}loan borrow 500"
 }

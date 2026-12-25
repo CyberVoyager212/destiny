@@ -37,5 +37,7 @@
   "error_cancelled": "Cancelado.",
   "error_already_disabled": "`{cmd}` ya está desactivado para ti.",
   "error_not_disabled": "`{cmd}` no está desactivado — nada que activar.",
-  "error_prefix_invalid": "¡Prefijo no válido! Máx. 5 caracteres, sin espacios. Envía `reset` para el valor predeterminado."
+  "error_prefix_invalid": "¡Prefijo no válido! Máx. 5 caracteres, sin espacios. Envía `reset` para el valor predeterminado.",
+  "command_description": "Personaliza tu experiencia: renombra comandos, define tu propio prefijo o desactiva/activa comandos para ti mismo.",
+  "command_guide": "Abre un menú de preferencias personales (válido 5 minutos) con botones:\n🔤 Renombrar — elige un comando y dale un nuevo nombre (el nombre antiguo sigue funcionando)\n🔣 Prefijo — define tu propio prefijo (los comandos quedan como {prefix}ayuda) o restablécelo\n🚫 Desactivar — apaga comandos solo para ti\n✅ Activar — reactiva comandos para ti\nAdemás 🔄 Actualizar y ❌ Cerrar. Los nombres antiguos de comandos siguen funcionando tras renombrar."
 }

@@ -24,5 +24,5 @@
   "error_invalid_usage": "Хм, похоже, команда была использована неправильно. Вы можете написать «отчет о помощи», чтобы получить помощь ~",
   "error_generic": "К сожалению, произошла непредвиденная ошибка~ Можете ли вы попробовать еще раз?",
   "extra_photo_title": "📎 Дополнительное фото #{number}",
-  "command_guide": "Use `{prefix}report <text> [photo]` to report a problem, `{prefix}report reply <id> <message>` to answer, `{prefix}report delete <id>` to remove."
+  "command_guide": "Использование: {prefix}report <текст> [вложение].\nБот покажет предпросмотр с ID жалобы — ответьте «evet»/«yes», чтобы отправить админам в ЛС (фото тоже), или «hayır»/«no» для отмены.\nАдмины: {prefix}report reply <id> <ответ> — ответ уходит автору в ЛС; {prefix}report delete <id> — удалить жалобу.\nПример: {prefix}report Команда баланса не работает"
 }

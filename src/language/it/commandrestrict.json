@@ -20,5 +20,5 @@
   "success_reset": "Tutte le configurazioni di restrizione dei comandi per il server sono state eliminate!",
   "scope_guild": "sul server",
   "scope_channel": "su questo canale",
-  "command_guide": "Esegui `{prefix}commandrestrict` per aprire il menu e limitare i comandi per canale o server."
+  "command_guide": "Apre il menu di restrizione dei comandi (scade dopo 5 min).\n• «Chiudi/Apri comando»: formato [canale|server] <nome comando o #all#> — es. `channel help`, `server #all#`.\n• «Comportamento»: [canale|server] <delete|warn|delete_after_warn> — sanzione applicata.\n• «Reimposta» cancella le restrizioni.\nEsempio: {prefix}commandrestrict"
 }

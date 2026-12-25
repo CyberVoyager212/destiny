@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}** gave {target} a cute pat! 💖",
   "error_pat": "Pat image could not be retrieved~",
   "error_invalid_sub": "Subcommands: `avatar`, `blur`, `drake`, `delete`, `captcha`, `changemymind`, `facepalm`, `eject`, `minecraft`, `skin`, `pat`, `rip`",
-  "command_guide": "Usage: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@user]. Example: {prefix}effect drake @Alice."
+  "command_guide": "Generates fun visual effects for users or text.\nUsage: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@user]\nExamples:\n{prefix}effect drake I like pizza, I love pizza\n{prefix}effect blur @Alice\n{prefix}effect pat @Alice"
 }

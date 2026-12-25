@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**，如果你不告诉我应该扔掉谁，我就只是盯着看......：<",
   "success_message": "**{user}**，交易完成！\n👢 **成功投掷：** {success} 人\n{error_emoji} **失败者：** {failed} 人 ~ 我认为他们有点脾气暴躁：c",
   "kick_reason": "大规模处置 - 授权：{moderator}",
-  "command_guide": "批量踢出用户：{prefix}masskick @用户1 @用户2 …。"
+  "command_guide": "批量踢出用户。\n例如 {prefix}masskick @用户1 @用户2 …。\n例如 {prefix}masskick @用户1 @用户2 …。"
 }

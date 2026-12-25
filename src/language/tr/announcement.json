@@ -7,5 +7,5 @@
   "embed_footer": "Duyuruyu gönderen: {sender}",
   "error_send": "**{user}**, duyuru mesajı gönderilirken bir hata oluştu~ Lütfen tekrar dene :c",
   "dm_title": "📢 **DUYURU**",
-  "command_guide": "Kullanım: {prefix}announcement <mesaj>. Örnek: {prefix}announcement Bakım yarın saat 15:00'te! Mesaj, her üyenin tercih ettiği dilde başlıklı olarak DM ile iletilir."
+  "command_guide": "{prefix}announcement <mesaj> — sunucudaki TÜM üyelere DM ile duyuru gönderir (botlar hariç). Başlık her üyenin kendi dilinde gösterilir. DM'ler 500 ms arayla gönderilir; DM'leri kapalı olanlar başarısız sayılır. Sonunda kaç kişiye ulaşıldığını gösteren özet embed'i gelir. Örnek: {prefix}announcement Yarın saat 15:00'te bakım var!"
 }

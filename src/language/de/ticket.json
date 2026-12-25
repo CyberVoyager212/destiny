@@ -13,6 +13,6 @@
   "ticket_created_description": "{success} | {user}, Ihre Supportanfrage wurde erfolgreich erstellt~ \n> Sie können Ihr Ticket mit den Schaltflächen unten verwalten.",
   "ticket_channel_ready": "**{user}**, Ihr Ticketkanal ist bereit! {channel} \n> Komm schon, du kannst dort deine Fragen teilen :3",
   "error_generic": "**{user}**, beim Öffnen des Tickets ist ein unerwarteter Fehler aufgetreten >~< \n> Fehler: `{error}`",
-  "command_guide": "Öffnet das Ticket-Panel: Nutzer erstellen Support-Tickets, Admins können das Panel einrichten. Beispiel: {prefix}ticket",
+  "command_guide": "{prefix}ticket funktioniert auf zwei Arten:\n• Mitglied: Befehl ausführen und auf die Frage mit 'onayla' antworten ('iptal' bricht ab). Ein privater Kanal ticket-<deinname> wird erstellt; nur ein Ticket gleichzeitig.\n• Admin (ADMINISTRATOR): Der Befehl startet das Panel-Setup — Titel, Beschreibung und Footer werden abgefragt; 'geç'/'skip' übernimmt Standardwerte; ?saat/?time im Footer wird durch die aktuelle Uhrzeit ersetzt. Das gesendete Embed + 'Open Ticket'-Button ist das Panel für Mitglieder.\nButtons im Ticket: Close archiviert den Kanal unter 'ticket-arsiv', Add User lädt ein weiteres Mitglied ein.",
   "command_description": "Erstellt und verwaltet Support-Tickets."
 }

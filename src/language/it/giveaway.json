@@ -31,5 +31,5 @@
   "list_empty": "Non ci sono giveaway attivi sul server~",
   "winner_label": "Vincitore",
   "winners_label": "Vincitori",
-  "command_guide": "Usa `{prefix}giveaway <start|end|cancel|list> [args]`, es. `{prefix}giveaway start 1h Nitro 3`."
+  "command_guide": "Giveaway (reazione 🎉 per partecipare).\n• start <durata> <vincenti> <premio> — es. start 1h 2 Nitro (durate: 10s, 5m, 2h, 1d...).\n• end / cancel <id-messaggio> — termina o annulla; list — giveaway attivi.\nEsempio: {prefix}giveaway start 1h 1 Un Nitro"
 }

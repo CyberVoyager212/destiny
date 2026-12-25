@@ -9,5 +9,5 @@
   "success_channel_list": "Фильтры {channel}:\n`{filters}`",
   "error_no_server_filters": "На данный момент на сервере не установлены фильтры~",
   "success_server_list": "Фильтры серверов:\n{filters}",
-  "command_guide": "Use `{prefix}filter <add|remove|list> [#channel] [words]` to manage automatic filters."
+  "command_guide": "Использование: {prefix}filter <add|remove|list> [#канал] [слово1,слово2,...].\nФильтры через запятую, действуют на указанный канал (или текущий).\nТипы: обычное слово, #number# (числа), #word# (слова), #url# (ссылки); префикс ! инвертирует (блокировать всё, КРОМЕ совпадения).\n• add — добавить; remove — убрать (без слов — очистить канал); list — показать (без канала — все).\nПример: {prefix}filter add #general реклама,spam,#url# ; {prefix}filter list"
 }

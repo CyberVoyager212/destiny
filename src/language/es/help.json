@@ -41,7 +41,7 @@
   "error_loading_menu": "Se produjo un error al cargar el menú de ayuda.",
   "command_description": "¡Descubre los comandos! Muestra el menú de categorías o el detalle del comando.",
   "error_category_not_found": "Categoría no encontrada.",
-  "command_guide": "Muestra el menú de ayuda con todas las categorías o detalles de un comando.\nEjemplo: {prefix}help ping",
+  "command_guide": "{prefix}help muestra el menú de comandos por categorías con un botón de búsqueda.\n{prefix}help <comando> muestra los detalles: uso, cooldown, permisos y ejemplos.\nEjemplo: {prefix}help balance",
   "command_detail_guide": "Guía",
   "command_detail_renamed": "También responde a"
 }

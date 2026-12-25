@@ -10,6 +10,6 @@
   "field_boost": "Boosts",
   "error_send_embed": "{user}, die Infocard konnte nicht gesendet werden.",
   "error_generic": "{user}, ein Fehler ist aufgetreten: {error}",
-  "command_guide": "Zeigt Name, Mitglieder, Kanäle und weitere Basisdaten des Servers. Beispiel: {prefix}serverinfo",
-  "command_description": "Zeigt die grundlegenden Informationen des Servers an."
+  "command_guide": "Zeigt die Grundinformationen des Servers: Name, Inhaber, Mitglieder-/Kanalanzahl u. a.\nVerwendung: {prefix}serverinfo\nBeispiel: {prefix}serverinfo",
+  "command_description": "Zeigt die Grundinformationen des Servers an."
 }

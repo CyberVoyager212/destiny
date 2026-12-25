@@ -14,5 +14,5 @@
   "log_reason": "**📝 Reason:** {reason}",
   "reason_none": "No reason specified",
   "embed_expires": "⏱️ Menu expires: {timestamp}",
-  "command_guide": "Usage: {prefix}auditlog. Example: {prefix}auditlog — shows the last 50 audit log entries (deletions, bans, channel changes, etc.)."
+  "command_guide": "Shows the last 50 audit log entries of the server in an interactive menu.\nUsage: {prefix}auditlog\nRequires the VIEW_AUDIT_LOG permission."
 }

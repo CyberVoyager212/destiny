@@ -23,5 +23,5 @@
   "help_verify": "• `verify` — Users get verification code and verify.",
   "help_setup": "Configure verification settings with **verify setup**:\n• `verify setup @CustomRole #Channel @Role1,@Role2,...` — Sets a custom role, channel, and one or more verification roles.\n• Roles must be comma-separated.\nExample: `verify setup @Waiting #verification @Member,@Verified`",
   "command_description": "User verification with captcha; admins configure with setup/delete.",
-  "command_guide": "Usage: {prefix}verify [setup <@role1,@role2,...> <#channel> [@customRole]|delete|help]. Example: {prefix}verify setup @Member @Verified #verify — configures verification."
+  "command_guide": "{prefix}verify is a captcha-based verification system (3 attempts, 50 s per user).\n• Setup (admin): {prefix}verify setup yap @CustomRole @VerifiedRole #verify-channel — the FIRST mentioned role is the custom role REMOVED after verification; the remaining roles are granted. You can add multiple verification roles. For detailed examples: {prefix}verify setup yap help\n• Delete (admin): {prefix}verify setup delete\n• User: run {prefix}verify in the configured channel, solve the captcha; roles are granted on success."
 }

@@ -4,6 +4,6 @@
   "embed_title": "نشاط الرسائل بالساعة",
   "footer": "تم التحليل بواسطة {user}",
   "error_generic": "{user}، حدث خطأ: {error}",
-  "command_description": "تحليل نشاط الرسائل في السيرفر.",
-  "command_guide": "تحليل اتجاه نشاط الرسائل في السيرفر: {prefix}trendanalysis لعرض إحصاءات النشر حسب الأوقات."
+  "command_description": "يحلل نشاط الرسائل في السيرفر.",
+  "command_guide": "يحلل نشاط الرسائل في السيرفر على شكل رسم بياني بالساعة بناءً على الرسائل المسجلة.\nالاستخدام: {prefix}trendanalysis\nمثال: {prefix}trendanalysis"
 }

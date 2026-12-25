@@ -1,5 +1,5 @@
 {
-  "command_description": "Zeigt eine 7-Tage-Wettervorhersage",
+  "command_description": "Zeigt die 7-Tage-Wettervorhersage an.",
   "error_no_city": "**{user}**, geben Sie einen Stadtnamen ein~ :c",
   "error_city_notfound": "**{user}**, Stadt „{city}“ nicht gefunden~ :c",
   "error_fetch": "**{user}**, es gab ein Problem beim Abrufen der Wettervorhersage~ :c",
@@ -7,5 +7,5 @@
   "current_weather": "**Aktuell:** „{temp}°C“ 💨 „{wind}km/h {dir}“.",
   "forecast_title": "📅 7-Tage-Vorhersage",
   "embed_footer": "Angefordert von: {requester}• Open-Meteo",
-  "command_guide": "Zeigt die 7-Tage-Wettervorhersage für die angegebene Stadt.\nBeispiel: {prefix}weather Berlin"
+  "command_guide": "Zeigt die 7-Tage-Wettervorhersage mit Symbolen und Windrichtung.\nVerwendung: {prefix}weather <stadt>\nBeispiel: {prefix}weather Berlin"
 }

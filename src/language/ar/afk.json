@@ -8,5 +8,5 @@
   "success_afk": "لقد انتقلت إلى وضع AFK~ 💤{reason}",
   "success_afk_reason": "السبب: **{reason}**",
   "error_afk": "حدث خطأ عند التبديل إلى وضع AFK~ 😢",
-  "command_guide": "تعيين حالة الغياب: {prefix}afk [السبب]؛ وعرض جميع المستخدمين الغائبين: {prefix}afk list."
+  "command_guide": "يدخلك في وضع AFK مع سبب اختياري أو يسرد المستخدمين AFK.\nالاستخدام: {prefix}afk [السبب] | {prefix}afk list\nمثال: {prefix}afk غداء — يتم إشعارك عند مناداة أحد."
 }

@@ -10,6 +10,6 @@
   "field_boost": "Boosts",
   "error_send_embed": "{user}, no se pudo enviar el embed de info.",
   "error_generic": "{user}, ocurrió un error: {error}",
-  "command_guide": "Muestra el nombre, miembros, canales y otros datos básicos del servidor. Ejemplo: {prefix}serverinfo",
+  "command_guide": "Muestra la información básica del servidor: nombre, propietario, número de miembros/canales, etc.\nUso: {prefix}serverinfo\nEjemplo: {prefix}serverinfo",
   "command_description": "Muestra la información básica del servidor."
 }

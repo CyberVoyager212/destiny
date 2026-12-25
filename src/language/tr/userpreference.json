@@ -37,5 +37,7 @@
   "error_cancelled": "İptal edildi.",
   "error_already_disabled": "`{cmd}` zaten senin için devre dışı.",
   "error_not_disabled": "`{cmd}` devre dışı değil — aktif edecek bir şey yok.",
-  "error_prefix_invalid": "Geçersiz prefix! En fazla 5 karakter, boşluk olamaz. Varsayılana dönmek için `reset` gönder."
+  "error_prefix_invalid": "Geçersiz prefix! En fazla 5 karakter, boşluk olamaz. Varsayılana dönmek için `reset` gönder.",
+  "command_description": "Komut deneyimini kişiselleştir: komutları yeniden adlandır, kendi önekini belirle veya komutları kendin için kapat/aç.",
+  "command_guide": "Kişisel ayarlar menüsünü açar (5 dakika geçerli) ve düğmeler sunar:\n🔤 Yeniden Adlandır — bir komut seçip yeni isim ver (eski isim çalışmaya devam eder)\n🔣 Önek — kendine özel önek belirle (komutlar {prefix}yardım gibi çalışır) veya sıfırla\n🚫 Devre Dışı — komutları yalnızca kendin için kapat\n✅ Etkinleştir — komutları kendin için tekrar aç\nAyrıca 🔄 Yenile ve ❌ Kapat düğmeleri var. Yeniden adlandırmadan sonra eski komut adları da çalışır."
 }

@@ -13,6 +13,6 @@
   "job_intern": "Praktikant",
   "job_surveyor": "Meinungsforscher",
   "job_translator": "Übersetzer",
-  "command_guide": "Arbeite, um Geld zu verdienen. Beachte die Abklingzeit zwischen den Einsätzen. Beispiel: {prefix}work",
-  "command_description": "Arbeite, um Geld zu verdienen."
+  "command_guide": "Verdiene Geld mit einem zufälligen Job; 60 Sekunden Cooldown, VIPs verdienen mehr.\nVerwendung: {prefix}work\nBeispiel: {prefix}work",
+  "command_description": "Arbeiten, um Geld zu verdienen."
 }

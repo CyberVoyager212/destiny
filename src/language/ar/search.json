@@ -1,5 +1,5 @@
 {
-  "command_description": "يقوم بالبحث في جوجل ويظهر النتائج.",
+  "command_description": "يبحث في Google ويعرض النتائج.",
   "error_no_query": "اكتب الكلمة التي تريد البحث عنها ~ :c",
   "searching": "البحث عن `{query}'...",
   "error_no_results": "لا توجد نتائج لـ `{query}`~ 😢",
@@ -11,5 +11,5 @@
   "button_close": "✕ إغلاق",
   "button_next": "التالي ◀",
   "error_generic": "حدث خطأ أثناء البحث ~ :c",
-  "command_guide": "البحث في Google وعرض النتائج: {prefix}search <الكلمة>، مثلاً {prefix}search طقس."
+  "command_guide": "يبحث في Google ويعرض 5 نتائج لكل صفحة مع أزرار ◀/▶ للتنقل.\nالاستخدام: {prefix}search <الاستعلام>\nمثال: {prefix}search discord bot\nالاسم المستعار: {prefix}websearch"
 }

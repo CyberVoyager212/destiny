@@ -86,5 +86,5 @@
   "error_unknown": "Неизвестная ошибка",
   "panel_expired": "Срок действия панели истек.Повторно запустите команду, чтобы снова открыть ее.",
   "command_description": "Auto-moderation settings.",
-  "command_guide": "Run `{prefix}automod` (alias `{prefix}otomod`) to open the advanced auto-mod panel and configure filters."
+  "command_guide": "Использование: {prefix}automod (или {prefix}otomod) — интерактивная панель авто-модерации.\nФункции (выбор в меню): profanity (мат), antispam (сообщения за интервал), antiinvite и antilink (приглашения/ссылки), massmention (массовые упоминания), anticaps (капс), repeated (повторы), antiattachment (вложения), emojiSpam (спам эмодзи), minAccountAge (мин. возраст аккаунта).\nДля каждой: кнопки вкл/выкл и «Настроить» — отправьте JSON {\"action\":\"mute\"} или пары ключ=значение, напр. action=mute messages=5 interval=7. Действия: delete, warn, mute, kick, ban.\n«Игнор» — исключения: addrole <@&id>, removerole <id>, addchan <#id>, removechan <id>.\n«Профанаити» — список слов: add/remove/list.\nExport/Import JSON и Reset внизу панели. Пример: {prefix}otomod"
 }

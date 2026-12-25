@@ -26,5 +26,5 @@
   "l_title_field": "Заголовок",
   "err_invalid_sub": "❌ | **{user}**, неверная подкоманда! Использование: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Auto-reply system management.",
-  "command_guide": "Use `{prefix}autoreply <add|delete|list|help> <...>` to manage automatic replies, e.g. `{prefix}autoreply list`."
+  "command_guide": "Использование: {prefix}autoreply <add|delete|list|help>.\nДобавление: {prefix}autoreply add <триггер> ; <ответ> ; <embed 0/1> ; <точное 0/1> ; [заголовок] ; [опции]\n• embed=1 — ответ эмбедом (заголовок тогда обязателен); exact=1 — только точное совпадение, 0 — частичное вхождение.\n• Опции через запятую: mention (упомянуть автора), delete (удалить сообщение), dm, webhook, typing, ephemeral, ephemeralSec=5.\n{prefix}autoreply delete <триггер> — удалить; {prefix}autoreply list — список; {prefix}autoreply help — подробная справка.\nПример: {prefix}autoreply add привет ; Здравствуй! ; 0 ; 1 ; mention,delete"
 }

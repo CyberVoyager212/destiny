@@ -98,5 +98,5 @@
   "banned_role_name": "已封禁",
   "mute_timeout_reason": "定时禁言：{minutes} 分钟（管理员：{by}）",
   "warn_ban_reason": "达到 5 次警告。",
-  "command_guide": "打开用户管理菜单：{prefix}usermanage @用户，可执行封禁、禁言、踢出、加减角色等管理操作。"
+  "command_guide": "用法：{prefix}usermanage @用户|ID|昵称。\n用户管理面板（需要封禁/踢出/禁言权限或管理员）。按钮：\n• botban — 加入/移出机器人黑名单。\n• VIP — 给予VIP，时长格式如 5d、12h、1w。\n• Send DM — 给用户发私信。\n• ban / softban / invisban / unban — 封禁、软封禁（清消息）、隐形封禁、解封。\n• kick 踢出；warn 警告；mute 禁言。\n• Change Nickname 改昵称；Manage Roles — 回复 list / add <身份组> / remove <身份组>；Add Note 备注；View Activity 活跃度。\n• Close 关闭。面板5分钟有效。\n示例：{prefix}usermanage @刷屏者 → 点击所需按钮"
 }

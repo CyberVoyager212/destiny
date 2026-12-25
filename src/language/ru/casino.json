@@ -26,5 +26,5 @@
   "game_loading_soon": "Игра скоро начнётся.",
   "error_game_failed": "{user}, не удалось запустить игру. Попробуйте ещё раз.",
   "command_description": "Casino main menu.",
-  "command_guide": "Run `{prefix}casino` to open the casino menu and play games for money."
+  "command_guide": "Открывает казино. Сначала покупаете временный билет (10 мин / 30 мин / 1 час), потом выбираете игру из кнопок: Slot, Color Bet, Poker, Roulette, Craps, Blackjack, Baccarat, Keno, Sic Bo, Big Six.\nИспользование: {prefix}casino\nПример: {prefix}casino"
 }

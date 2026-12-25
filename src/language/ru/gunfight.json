@@ -11,5 +11,5 @@
   "type_fast": "**БУДЬТЕ БЫСТРО! НАПИШИТЕ `{word}`!**",
   "no_winner": "**Никто не выиграл!**",
   "winner": "**Победитель: {winner}!**",
-  "command_guide": "Run `{prefix}gunfight [@user]` to challenge someone to a duel."
+  "command_guide": "Начинает текстовую дуэль с пользователем. Он должен ответить evet/yes, потом оба стараются первыми напечатать показанное слово.\nИспользование: {prefix}gunfight [@пользователь]\nПример: {prefix}gunfight @Ivan — кто первый напечатает слово, тот выиграл."
 }

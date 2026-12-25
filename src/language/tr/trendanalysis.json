@@ -5,5 +5,5 @@
   "footer": "{user} tarafından analiz edildi",
   "error_generic": "{user}, bir hata oluştu: {error}",
   "command_description": "Sunucudaki mesaj aktivitesini analiz eder.",
-  "command_guide": "Kullanım: {prefix}trendanalysis. Örnek: {prefix}trendanalysis — mesaj yoğunluğu ve aktivite analizini gösterir."
+  "command_guide": "Kaydedilen mesajlara göre sunucudaki mesaj aktivitesini saatlik grafik olarak analiz eder.\nKullanım: {prefix}trendanalysis\nÖrnek: {prefix}trendanalysis"
 }

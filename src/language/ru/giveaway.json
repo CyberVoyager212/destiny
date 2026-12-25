@@ -31,5 +31,5 @@
   "list_empty": "На сервере нет активной раздачи~",
   "winner_label": "Победитель",
   "winners_label": "Победители",
-  "command_guide": "Use `{prefix}giveaway <start|end|cancel|list> [args]`, e.g. `{prefix}giveaway start 1h Nitro 3`."
+  "command_guide": "Использование: {prefix}giveaway <start|end|cancel|list>.\n• start <длительность> <число победителей> <приз...> — длительность: 30s, 10m, 2h, 7d. Участие — реакцией 🎉 на сообщении.\n• end <ID сообщения> — завершить досрочно и выбрать победителей.\n• cancel <ID сообщения> — отменить и удалить розыгрыш.\n• list — список активных и завершённых розыгрышей.\nID виден в ответе после start и в списке.\nПример: {prefix}giveaway start 2h 1 Роль VIP ; {prefix}giveaway list"
 }

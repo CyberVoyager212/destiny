@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, si tu ne me dis pas qui je dois jeter, je me contenterai de regarder... :<",
   "success_message": "**{user}**, transaction terminée !\n👢 **Lancé avec succès :** {success} personnes\n{error_emoji} **Ceux qui ont échoué :** {failed} personne ~ Je pense qu'ils se sont avérés un peu grincheux :c",
   "kick_reason": "Élimination massive - Autorisée : {moderator}",
-  "command_guide": "Expulse plusieurs utilisateurs en une fois. Mentionnez tous les utilisateurs à expulser.\nExemple : {prefix}masskick @user1 @user2"
+  "command_guide": "Exclut en masse tous les utilisateurs mentionnés du serveur.\nUtilisation : {prefix}masskick @user1 @user2 ...\nExemple : {prefix}masskick @user1 @user2"
 }

@@ -24,5 +24,5 @@
   "error_invalid_usage": "Hımm, komut doğru kullanılmamış gibi. Yardım almak için `help report` yazabilirsin~",
   "error_generic": "Ayy, beklenmedik bir hata oluştu~ Bir daha dener misin?",
   "extra_photo_title": "📎 Ek Fotoğraf #{number}",
-  "command_guide": "Kullanım: {prefix}report <metin> [fotoğraf] | {prefix}report reply <id> <mesaj> | {prefix}report delete <id>. Örnek: {prefix}report komut çalışmıyor."
+  "command_guide": "{prefix}report <metin> [ek dosya] — bota hata/öneri bildirir. Mesaj gönderince onay istenir; 'evet' yazarsanız bildirim ID'siyle birlikte tüm bot adminlerine DM gider. Ekler (fotoğraf) da iletilir. Admin komutları: {prefix}report reply <id> <cevap> — bildirene DM ile yanıtlar; {prefix}report delete <id> — bildirimi siler. Örnek: {prefix}report Komut çalışmıyor"
 }

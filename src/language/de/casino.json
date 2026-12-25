@@ -25,6 +25,6 @@
   "game_loading_info": "🎮 **{game}** wird für {player} geladen...",
   "game_loading_soon": "Das Spiel startet in Kürze.",
   "error_game_failed": "{user}, das Spiel konnte nicht gestartet werden. Bitte versuche es erneut.",
-  "command_guide": "Öffnet das Hauptmenü des Casinos mit Spielen und Einsätzen. Beispiel: {prefix}casino",
+  "command_guide": "Öffnet das Casino. Zuerst kaufst du ein Zeit-Ticket (10 Min / 30 Min / 1 Std.), dann wählst du ein Spiel über die Buttons: Slot, Color Bet, Poker, Roulette, Craps, Blackjack, Baccarat, Keno, Sic Bo oder Big Six.\nVerwendung: {prefix}casino\nBeispiel: {prefix}casino",
   "command_description": "Öffnet das Hauptmenü des Casinos."
 }

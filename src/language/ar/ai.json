@@ -10,5 +10,5 @@
   "embed_menu_delete": "سيتم إغلاق هذه القائمة تلقائيًا <t:{timestamp}:R>.",
   "field_next_token": "الرمز التالي خلال",
   "field_full_capacity": "⚡ السعة مكتملة!",
-  "command_guide": "عرض رصيد رموز AI المتبقية ووقت التحديث: {prefix}ai."
+  "command_guide": "يعرض حقوق رموز الذكاء الاصطناعي المتبقية لديك ووقت التجديد.\nالاستخدام: {prefix}ai\nمثال: {prefix}ai — يفتح لوحة حالة مباشرة (الاسم المستعار: token)."
 }

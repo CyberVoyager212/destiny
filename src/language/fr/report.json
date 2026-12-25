@@ -24,5 +24,5 @@
   "error_invalid_usage": "Hmm, on dirait que la commande n'a pas été utilisée correctement. Vous pouvez rédiger un « rapport d'aide » pour obtenir de l'aide~",
   "error_generic": "Oups, une erreur inattendue s'est produite ~ Pouvez-vous réessayer ?",
   "extra_photo_title": "📎 Photo supplémentaire # {number}",
-  "command_guide": "Signale un problème concernant le bot. Utilisez report reply pour répondre et report delete pour supprimer un signalement.\nExemple : {prefix}report Le bot ne répond pas"
+  "command_guide": "Signale un problème au bot (texte + photo optionnelle ; écrivez « oui » pour confirmer).\n• {prefix}report <texte> [photo] — créer un signalement.\n• {prefix}report reply <id> <message> — admin : répondre ; {prefix}report delete <id> — admin : supprimer.\nExemple : {prefix}report Le bot ne répond pas"
 }

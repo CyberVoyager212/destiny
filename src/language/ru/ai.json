@@ -10,5 +10,5 @@
   "embed_menu_delete": "Это меню автоматически закроется <t:{timestamp}:R>.",
   "field_next_token": "Следующий токен через",
   "field_full_capacity": "⚡ Полная емкость!",
-  "command_guide": "Run `{prefix}ai` (alias `{prefix}token`) to see your remaining AI credits and refresh time."
+  "command_guide": "Показывает оставшиеся права на AI-токены и время обновления.\nИспользование: {prefix}ai\nПример: {prefix}ai — открывает панель статуса в реальном времени (алиас: token)."
 }

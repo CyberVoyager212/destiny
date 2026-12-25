@@ -7,5 +7,5 @@
   "current_weather": "**Şu An:** `{temp}°C`  💨 `{wind} km/h {dir}`",
   "forecast_title": "📅 7 Günlük Tahmin",
   "embed_footer": "İsteyen: {requester} • Open-Meteo",
-  "command_guide": "Kullanım: {prefix}weather <şehir>. Örnek: {prefix}weather İstanbul — 7 günlük hava tahminini listeler."
+  "command_guide": "7 günlük hava tahminini ikonlar ve rüzgâr yönüyle gösterir.\nKullanım: {prefix}weather <şehir>\nÖrnek: {prefix}weather İstanbul"
 }

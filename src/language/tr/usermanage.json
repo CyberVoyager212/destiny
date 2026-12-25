@@ -98,5 +98,5 @@
   "banned_role_name": "Yasaklı",
   "mute_timeout_reason": "Süreli mute: {minutes} dakika (Yetkili: {by})",
   "warn_ban_reason": "5 uyarıya ulaştı.",
-  "command_guide": "Kullanım: {prefix}usermanage @kullanıcı. Örnek: {prefix}usermanage @spam — ban, kick, uyarı, rol ve not işlemlerini menüden yaparsınız."
+  "command_guide": "{prefix}usermanage @kullanıcı (veya ID/kullanıcı adı) — hedef üye için moderasyon menüsü açar (5 dk). Menüdeki işlemler: ban, invisban, softban, unban, kick, uyarı (warn), susturma (mute), DM gönderme, botban listesi, VIP verme, takma ad değiştirme, rol yönetimi ve moderatör notları. Butonlar yetkinize göre görünür; hedefin bilgileri (durum, roller, hesap yaşı, son notlar) embed'de gösterilir. Örnek: {prefix}usermanage @Spamci"
 }

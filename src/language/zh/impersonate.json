@@ -3,5 +3,5 @@
   "error_no_user": "**{user}**，请标记要冒充的用户！ >>///<",
   "error_no_message": "**{user}**，看来你忘了写留言了~ qwq",
   "error_generic": "呼~发生错误 **{user}** :c 请重试！",
-  "command_guide": "以指定用户身份发言：{prefix}impersonate @用户 <消息>。"
+  "command_guide": "以指定用户身份发言。\n用法 {prefix}impersonate @用户 <消息>。\n例如 {prefix}impersonate @用户 你好。"
 }

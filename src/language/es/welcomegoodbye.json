@@ -20,5 +20,5 @@
   "error_outgoing_not_found": "Canal de despedida no encontrado~",
   "success_setup": "Sistema de bienvenida y despedida configurado con éxito~",
   "error_save": "¡Error al guardar la configuración!",
-  "command_guide": "Abre el menú de mensajes de bienvenida y despedida: define canales, configura roles y nombres automáticos, activa o desactiva el sistema. Ejemplo: {prefix}welcomegoodbye"
+  "command_guide": "Abre el menú de bienvenida/despedida (botones: Configurar, Desactivar).\nTras pulsar «Configurar», envía en el canal:\n<#canalBienvenida> ; <#canalDespedida> ; mensajeEntrada ; mensajeSalida [; otorol tipo @roles] [; otoisim tipo nombre]\n• otorol/otoisim: tipo = `kullanıcı` (miembros) o `bot`.\n• Variables: $etiket (mención), $sayı (n.º de miembros), $katılım (fecha de llegada, solo entrada), $davet (invitador, solo entrada), $embed;Título (convierte el mensaje en embed).\nEjemplo: {prefix}welcomegoodbye y luego #bienvenida ; #despedida ; ¡Bienvenido $etiket! ; Adiós $etiket ; otorol kullanıcı @Miembro"
 }

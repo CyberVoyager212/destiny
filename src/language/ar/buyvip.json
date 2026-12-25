@@ -17,5 +17,5 @@
   "error_generic_title": "حدث خطأ",
   "error_generic": "⚠️ حدث خطأ أثناء إرسال معلومات VIP!\n\nيرجى المحاولة مرة أخرى في وقت لاحق.",
   "command_description": "دعوة سيرفر الدعم وتعليمات شراء VIP.",
-  "command_guide": "عرض تعليمات شراء VIP ودعوة سيرفر الدعم: {prefix}buyvip."
+  "command_guide": "يرسل مزايا VIP وتعليمات الشراء عبر الرسائل الخاصة.\nالاستخدام: {prefix}buyvip"
 }

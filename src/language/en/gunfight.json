@@ -11,5 +11,5 @@
   "type_fast": "**BE FAST! TYPE `{word}`!**",
   "no_winner": "**Nobody won!**",
   "winner": "**Winner: {winner}!**",
-  "command_guide": "Usage: {prefix}gunfight [@user]. Example: {prefix}gunfight @Alice — the fight starts if they accept."
+  "command_guide": "Starts a typing duel with a user. They must reply 'evet/yes' to accept, then both race to type the shown word.\nUsage: {prefix}gunfight [@user]\nExample: {prefix}gunfight @Bob — whoever types the word first wins."
 }

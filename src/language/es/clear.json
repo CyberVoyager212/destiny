@@ -9,5 +9,5 @@
   "confirm_word": "confirmar",
   "cancel_word": "cancelar",
   "command_description": "Elimina la cantidad de mensajes indicada.",
-  "command_guide": "Elimina una cantidad específica de mensajes del canal.\nEjemplo: {prefix}clear 20"
+  "command_guide": "Elimina mensajes del canal en masa.\nUso: {prefix}clear <cantidad>\nEjemplo: {prefix}clear 10 — borra los últimos 10 mensajes; los de más de 14 días requieren 'confirm'."
 }

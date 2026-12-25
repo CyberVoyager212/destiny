@@ -10,5 +10,5 @@
   "embed_menu_delete": "此菜单将在 <t:{timestamp}:R> 自动关闭。",
   "field_next_token": "下次 Token 恢复",
   "field_full_capacity": "⚡ 额度已满！",
-  "command_guide": "查看剩余 AI Token 额度与刷新时间：{prefix}ai。"
+  "command_guide": "显示您剩余的 AI 令牌额度及刷新时间。\n用法：{prefix}ai\n示例：{prefix}ai — 打开实时状态面板（别名：token）。"
 }

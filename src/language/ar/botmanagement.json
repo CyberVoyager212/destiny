@@ -84,5 +84,5 @@
   "label_open": "مفتوح",
   "label_active": "نشط",
   "label_stopped": "متوقف",
-  "command_guide": "فتح لوحة إدارة البوت: {prefix}botmanagement [r|s|maintenance] لإعادة التشغيل أو الإيقاف أو وضع الصيانة."
+  "command_guide": "لوحة تحكم البوت للمشرفين فقط.\nالاستخدام: {prefix}botmanagement [r|s|maintenance]\n• r — إعادة تشغيل • s — إيقاف (للمالك فقط) • maintenance <status|ai|bot|command> — وضع الصيانة."
 }

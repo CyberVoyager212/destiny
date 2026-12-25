@@ -20,5 +20,5 @@
   "list_footer": "Totale: parole {count}",
   "list_note": "Viene visualizzata la prima parola {limit}.",
   "error_generic": "Si è verificato un errore durante l'esecuzione del comando~",
-  "command_guide": "Esegui `{prefix}wordfilter` per aprire il menu del sistema di filtro parole."
+  "command_guide": "Menu del filtro parole (scade dopo 5 min, mostra il numero di parole bloccate).\n• Aggiungi parola — digita la parola o frase da bloccare (max 200 caratteri).\n• Elimina parola — rimuove una voce; Elenco — mostra tutte le parole/frasi bloccate.\nEsempio: {prefix}wordfilter"
 }

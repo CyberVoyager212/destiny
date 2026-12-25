@@ -7,5 +7,5 @@
   "embed_footer": "Anuncio publicado por: {sender}",
   "error_send": "**{user}**, hubo un error al enviar el mensaje de anuncio~ Inténtalo de nuevo :c",
   "dm_title": "📢 **ANUNCIO**",
-  "command_guide": "Envía un anuncio por MD a todos los miembros con encabezado en su idioma preferido. Ejemplo: {prefix}announcement Mantenimiento el domingo"
+  "command_guide": "Envía un anuncio por MD a todos los miembros del servidor (excepto bots), con encabezado en su idioma preferido. Solo administradores.\nEjemplo: {prefix}announcement Mantenimiento el domingo de 3 a 5"
 }

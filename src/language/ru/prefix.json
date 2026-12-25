@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` уже есть в списке активных префиксов~ :c",
   "success_add": "`{prefix}` добавлен в качестве префикса! ✨\n📋 **Активные префиксы:** {all}\n> Вы можете просмотреть команды с помощью `{prefix}help` или `{default}help`~",
   "error_generic": "Произошла ошибка при установке префикса~ 😢",
-  "command_guide": "Use `{prefix}prefix [new|remove|reset]` to add, remove or reset custom prefixes for your server."
+  "command_guide": "Использование: {prefix}prefix [действие].\n• Без аргументов — показать все активные префиксы сервера.\n• {prefix}prefix <новый> — добавить префикс (до 5 символов), напр. {prefix}prefix . — теперь и .команда работает.\n• {prefix}prefix remove <!> — удалить префикс (основной удалить нельзя).\n• {prefix}prefix reset — сбросить до префикса по умолчанию.\nПример: {prefix}prefix . ; {prefix}prefix ; {prefix}prefix reset"
 }

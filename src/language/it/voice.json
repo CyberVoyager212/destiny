@@ -10,5 +10,5 @@
   "error_leave": "Impossibile lasciare il canale vocale.",
   "error_generic": "Si è verificato un errore: {error}",
   "command_description": "Auto-join voice system.",
-  "command_guide": "Usa `{prefix}voice <join|leave|status>` — es. `{prefix}voice join` fa unire il bot automaticamente a un canale vocale."
+  "command_guide": "Connessione vocale persistente del bot.\n• {prefix}voice join — connette il bot al tuo canale vocale attuale.\n• {prefix}voice leave — disconnette il bot.\n• {prefix}voice status — mostra lo stato della connessione.\nEsempio: {prefix}voice join"
 }

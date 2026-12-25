@@ -10,5 +10,5 @@
   "error_leave": "无法离开语音频道。",
   "error_generic": "发生错误：{error}",
   "command_description": "持久语音频道加入系统。",
-  "command_guide": "语音频道管理：{prefix}voice <join|leave|status>，让机器人加入、离开语音频道或查看连接状态。"
+  "command_guide": "用法：{prefix}voice <join|leave|status>。\n• join — 机器人加入你当前所在的语音频道并保持连接（绑定会保存）。\n• leave — 断开连接并清除绑定。\n• status — 显示机器人当前连接的频道。\n使用 join 前你必须已在语音频道中。别名：katıl/ayrıl/durum。\n示例：先进入语音频道，再发送 {prefix}voice join"
 }

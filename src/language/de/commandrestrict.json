@@ -20,5 +20,5 @@
   "success_reset": "Alle Befehlseinschränkungskonfigurationen für den Server wurden gelöscht!",
   "scope_guild": "auf dem Server",
   "scope_channel": "auf diesem Kanal",
-  "command_guide": "Öffnet das Menü zur Verwaltung von Kanal- und Server-Befehlsbeschränkungen. Beispiel: {prefix}commandrestrict"
+  "command_guide": "{prefix}commandrestrict öffnet das Befehls-Einschränkungsmenü (5 Min., braucht ADMINISTRATOR). Buttons: Einschränken, Erlauben, Verhalten, Zurücksetzen.\nZum Einschränken 'Einschränken' drücken und senden: [kanal|sunucu] <befehl oder #hepsi#>\n• kanal help → der help-Befehl ist nur in diesem Kanal gesperrt; sunucu #hepsi# → ALLE Befehle serverweit gesperrt.\n• 'Erlauben' entfernt eine Regel im selben Format.\n• 'Verhalten': [kanal|sunucu] <sil|uyar|uyar_sonra_sil> — bei Verstoß wird die Nachricht gelöscht / gewarnt / zuerst gewarnt dann gelöscht.\n• 'Zurücksetzen': löscht alle Einschränkungs- und Verhaltensregeln des Servers.\nBeispiel: {prefix}commandrestrict → Einschränken → 'kanal spam' senden."
 }

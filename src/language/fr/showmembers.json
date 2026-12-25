@@ -3,6 +3,6 @@
   "error_no_members": "Aucun membre trouvé sur le serveur~ :c",
   "success": "Total **{count} membres trouvés** !\nVous pouvez télécharger les membres du serveur au format .txt ci-dessous ✨",
   "error_generic": "**{user}**, pouah ! Une erreur s'est produite lors du recrutement des membres~ :c",
-  "command_guide": "Liste les pseudos et identifiants de tous les membres du serveur. Exemple : {prefix}showmembers",
-  "command_description": "Liste les pseudos et identifiants de tous les membres."
+  "command_guide": "Liste tous les pseudonymes et IDs des membres (permission d'audit log requise).\nUtilisation : {prefix}showmembers\nExemple : {prefix}showmembers",
+  "command_description": "Liste les pseudonymes et IDs de tous les membres."
 }

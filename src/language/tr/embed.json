@@ -7,5 +7,5 @@
   "success_sent": "**{user}**, embed başarıyla {channel} kanalına gönderildi!",
   "error_generic": "**{user}**, bir hata oluştu veya işlem zaman aşımına uğradı~ Lütfen tekrar dene :c",
   "embed_footer": "Oluşturan: {user}",
-  "command_guide": "Kullanım: {prefix}embed #kanal. Örnek: {prefix}embed #duyuru — kanalda embed oluşturma adımlarını başlatır."
+  "command_guide": "{prefix}embed #kanal — belirtilen kanala embed mesajı gönderir. Örnek: {prefix}embed #duyuru. Bot sırayla sorar: başlık → açıklama. Her soruya 30 sn içinde cevap verin; iptal için 'iptal' yazın. Embed rastgele renkte, alt bilgide gönderenin adıyla oluşturulur."
 }

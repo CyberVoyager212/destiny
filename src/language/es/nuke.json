@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, el canal se está limpiando... sólo ten paciencia~ >w<",
   "success_message": "# **Aniquilado por {username}** 🎉✨\nEl canal ha sido completamente limpiado~",
   "error_generic": "**{user}**, ¡uf! Hubo un problema al bombardear el canal... inténtalo de nuevo >.<",
-  "command_guide": "Elimina todos los mensajes del canal y lo restablece. Ejemplo: {prefix}nuke"
+  "command_guide": "Nukea el canal: lo clona, elimina el original (borrando todos los mensajes) y mantiene los mismos ajustes.\nUso: {prefix}nuke\nRequiere Gestionar canales. Ejemplo: {prefix}nuke"
 }

@@ -15,5 +15,5 @@
   "button_prev": "◀️ Precedente",
   "button_next": "Avanti ▶️",
   "button_last": "Ultimo ⏩",
-  "command_guide": "Usa `{prefix}deletedmessages` per vedere le eliminazioni recenti, `delete <user> [time]` per rimuovere i record o `download` per esportare."
+  "command_guide": "Consulta i messaggi eliminati di recente (paginazione con pulsanti).\n• {prefix}deletedmessages — lista paginata delle eliminazioni.\n• {prefix}dmsgs download — esporta tutto in un .txt; dmsgs delete <numero|utente> [tempo] — admin: cancella record.\nEsempio: {prefix}deletedmessages"
 }

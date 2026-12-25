@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, der Kanal wird gelöscht... hab einfach etwas Geduld~ >w<",
   "success_message": "# **Nuked by {username}** 🎉✨\nDer Kanal wurde vollständig gelöscht~",
   "error_generic": "**{user}**, pfui! Beim Deaktivieren des Kanals ist ein Problem aufgetreten. Versuchen Sie es noch einmal >.<",
-  "command_guide": "Löscht alle Nachrichten im Kanal und setzt ihn zurück. Beispiel: {prefix}nuke"
+  "command_guide": "Nukt den Kanal: Er wird geklont, das Original gelöscht (alle Nachrichten weg) und mit gleichen Einstellungen neu erstellt.\nVerwendung: {prefix}nuke\nErfordert Kanäle verwalten. Beispiel: {prefix}nuke"
 }

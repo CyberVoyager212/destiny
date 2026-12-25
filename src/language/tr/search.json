@@ -11,5 +11,5 @@
   "button_close": "✕ Kapat",
   "button_next": "Sonraki ▶",
   "error_generic": "Arama yapılırken bir hata oluştu~ :c",
-  "command_guide": "Kullanım: {prefix}search <sorgu>. Örnek: {prefix}search discord bot — arama sonuçlarını listeler."
+  "command_guide": "Google'da arar ve sayfa başına 5 sonuç gösterir; ◀/▶ düğmeleriyle sayfalar arasında gezinebilirsin.\nKullanım: {prefix}search <sorgu>\nÖrnek: {prefix}search discord bot\nTakma ad: {prefix}websearch"
 }

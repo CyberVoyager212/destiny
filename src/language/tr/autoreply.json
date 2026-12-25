@@ -26,5 +26,5 @@
   "l_title_field": "Başlık",
   "err_invalid_sub": "❌ | **{user}**, geçersiz alt komut! Kullanım: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Otomatik yanıt sistemini yönetir.",
-  "command_guide": "Kullanım: {prefix}autoreply <add|delete|list|help> <...>. Örnek: {prefix}autoreply add selam Selamlar! Kuralları görmek için {prefix}autoreply list."
+  "command_guide": "{prefix}autoreply <add|delete|list|help> — otomatik cevap sistemi. Eklerken alanları ';' ile ayırın:\n{prefix}autoreply add <tetikleyici> ; <cevap> ; <embed:0/1> ; <tam:0/1> [; <embed başlığı>] [; <opsiyonlar>]\nembed=1 ise başlık zorunludur. tam=1 ise mesaj tamamen eşleşmelidir, 0 ise içeriyorsa cevaplar. Opsiyonlar virgülle: mention (kullanıcıyı etiketle), delete (tetikleyen mesajı sil), dm (cevabı DM at), webhook, typing (yazıyor efekti), ephemeral (birkaç sn sonra sil), ephemeralSec=<sn> (varsayılan 8). Örnek: {prefix}autoreply add selam ; Merhaba! ; 0 ; 0 ; mention,delete\n{prefix}autoreply delete <tetikleyici> — siler; {prefix}autoreply list — listeler; help — ayrıntılı yardım."
 }

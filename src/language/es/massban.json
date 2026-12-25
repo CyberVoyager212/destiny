@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, tienes que decirme a quién debo prohibir~ No puedo simplemente mirarte sin comprender :<",
   "success_message": "**{user}**, ¡prohibición masiva completada!\n🔨 **Bloqueado con éxito por:** {success} personas\n{error_emoji} **Fallados:** {failed} persona ~ lo siento, hubo un pequeño problema :c",
   "ban_reason": "Prohibición masiva - Moderador: {moderator}",
-  "command_guide": "Banea a varios usuarios a la vez. Menciona a todos los usuarios a banear.\nEjemplo: {prefix}massban @user1 @user2"
+  "command_guide": "Banea en masa a todos los usuarios mencionados. El bot necesita permiso de baneo.\nUso: {prefix}massban @usuario1 @usuario2 ...\nEjemplo: {prefix}massban @spam1 @spam2"
 }

@@ -14,5 +14,5 @@
   "status_no_loan": "أنت حاليًا خالي من الديون~ Credit: **{credit}** 💎",
   "status_info": "💸 **الدين الحالي:** {amount}{emoji}📅 **عند الاستلام:** {time}📊 **درجة الائتمان الخاصة بك:** {credit}",
   "error_invalid_subcommand": "الأوامر الفرعية: `borrow`، `pay`، `status`",
-  "command_guide": "إدارة القروض: {prefix}loan borrow <المبلغ> للاستلاف، و{prefix}loan pay <المبلغ> للسداد، و{prefix}loan status لعرض الحالة."
+  "command_guide": "الاستخدام: {prefix}loan <borrow|pay|status> [مبلغ].\n• borrow <مبلغ> — اقتراض (قرض واحد نشط؛ الحد=الرتبة×1000، ولـVIP ×2000). المبالغ الكبيرة تخفض الرتبة.\n• pay <مبلغ> — سداد (كلي/جزئي). فائدة مركبة: 5% يومياً (2% للـVIP)؛ التأخير يخفض الرتبة والسداد السريع يرفعها.\n• status — يعرض الدين وتاريخ القرض والرتبة.\nمثال: {prefix}loan borrow 500 ; لاحقاً {prefix}loan pay 200 ; {prefix}loan status"
 }

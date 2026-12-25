@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, devi dirmi chi dovrei bannare~ Non posso fissarti senza capire :<",
   "success_message": "**{user}**, divieto di massa completato!\n🔨 **Bannato con successo da:** {success} persone\n{error_emoji} **Quelli non riusciti:** {failed} persona ~ mi dispiace, c'è stato un piccolo intoppo :c",
   "ban_reason": "Divieto di massa - Moderatore: {moderator}",
-  "command_guide": "Admin: usa `{prefix}massban @user1 @user2 ...` per bannare più utenti contemporaneamente."
+  "command_guide": "Banna in blocco tutti gli utenti menzionati. Il bot deve avere il permesso di ban.\nUso: {prefix}massban @utente1 @utente2 ...\nEsempio: {prefix}massban @spammer1 @spammer2"
 }

@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} | المتصدرين",
   "embed_footer": "إجمالي {count} من المستخدمين المدرجين.",
   "unknown_user": "مستخدم غير معروف",
-  "command_guide": "عرض ترتيب لوحة المتصدرين بالمال: {prefix}leaderboard."
+  "command_guide": "يعرض أغنى 10 أعضاء في السيرفر حسب رصيد المال.\nالاستخدام: {prefix}leaderboard\nمثال: {prefix}leaderboard"
 }

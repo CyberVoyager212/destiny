@@ -1,5 +1,5 @@
 {
-  "command_description": "Показывает текущее время в разных городах",
+  "command_description": "Показывает часы реального времени разных городов мира.",
   "embed_title": "Мировое время 🌍",
   "embed_footer": "Запрошено: {requester}",
   "error_fetch": "К сожалению~ **{user}**, произошла ошибка при получении мирового времени :c Пожалуйста, попробуйте еще раз!",
@@ -10,5 +10,5 @@
   "city_sydney": "🇦🇺 Сидней",
   "city_berlin": "🇩🇪 Берлин",
   "city_saopaulo": "🇧🇷Сан-Паулу",
-  "command_guide": "Run `{prefix}worldtime` to see real-time clocks of cities around the world."
+  "command_guide": "Показывает часы реального времени для Стамбула, Нью-Йорка, Лондона, Токио, Сиднея, Берлина и Сан-Паулу.\nИспользование: {prefix}worldtime\nПример: {prefix}worldtime"
 }

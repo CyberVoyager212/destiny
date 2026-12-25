@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` موجود بالفعل في قائمة البادئات النشطة ~ :c",
   "success_add": "تمت إضافة `{prefix}` كبادئة! ✨\n📋 **البادئات النشطة:** {all}\n> يمكنك رؤية الأوامر باستخدام `{prefix}help` أو `{default}help`~",
   "error_generic": "حدث خطأ أثناء ضبط البادئة~ 😢",
-  "command_guide": "عرض البادئات: {prefix}prefix؛ للإضافة استخدم new، وللحذف remove، وللاستعادة الافتراضية reset."
+  "command_guide": "الاستخدام: {prefix}prefix [إجراء].\n• بدون معاملات — عرض كل البادئات النشطة في السيرفر.\n• {prefix}prefix <بادئة_جديدة> — إضافة بادئة (حتى 5 أحرف) مثل {prefix}prefix . فيعمل .أمر أيضاً.\n• {prefix}prefix remove <بادئة> — حذف بادئة (الافتراضية لا تُحذف).\n• {prefix}prefix reset — إعادة لبادئة السيرفر الافتراضية.\nمثال: {prefix}prefix . ; {prefix}prefix ; {prefix}prefix reset"
 }

@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "Your stealth duration has ended but my role ranking isn't enough to restore your roles (Hierarchy error)! 😵",
   "success_restored": "Stealth mode ended~ roles restored! >_<",
   "error_restore_failed": "Stealth mode ended but roles couldn't be restored due to an unknown error~ uwu 😵",
-  "command_guide": "Usage: {prefix}adminstealth [duration]. Example: {prefix}adminstealth 10m. Your channels become invisible for the duration and are restored afterwards."
+  "command_guide": "Puts you in stealth mode: channels become invisible to others and your roles are restored when time ends.\nUsage: {prefix}adminstealth [duration]\nExample: {prefix}adminstealth 30m or {prefix}stealth 1h — duration like 20s, 5m, 2h."
 }

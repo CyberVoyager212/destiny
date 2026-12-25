@@ -9,5 +9,5 @@
   "success_channel_list": "{channel} filtreleri:\n`{filters}`",
   "error_no_server_filters": "Şu an sunucuda hiç filtre ayarlı değil~",
   "success_server_list": "Sunucu filtreleri:\n{filters}",
-  "command_guide": "Kullanım: {prefix}filter <add|remove|list> [#kanal] [filtre1,filtre2,…]. Örnek: {prefix}filter add #genel reklam,spam — bu kelimeleri içeren mesajlar engellenir."
+  "command_guide": "{prefix}filter <add|remove|list> [#kanal] [filtre1,filtre2,…] — kanal bazlı mesaj filtresi (kanal belirtilmezse komutun yazıldığı kanal). Filtreler virgülle ayrılır; içeren mesajlar filtreye takılır. Özel biçimler: #sayı# (sadece rakamlar), #kelime# (tam kelime), #url# (linkler), başına '!' ters çevirme için. Örnekler:\n{prefix}filter add #genel reklam,spam\n{prefix}filter add kötü1,kötü2 (mevcut kanala)\n{prefix}filter remove #genel reklam\n{prefix}filter list — tüm kanalların filtrelerini, {prefix}filter list #genel — sadece o kanalı gösterir."
 }

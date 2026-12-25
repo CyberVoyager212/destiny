@@ -31,5 +31,5 @@
   "list_empty": "Es gibt kein aktives Giveaway auf dem Server~",
   "winner_label": "Gewinner",
   "winners_label": "Gewinner",
-  "command_guide": "Verwaltet Verlosungen mit den Unterbefehlen start, end, cancel und list.\nBeispiel: {prefix}giveaway start 1h @Rolle Preis"
+  "command_guide": "{prefix}giveaway <start|end|cancel|list> — Giveaway-Verwaltung (MANAGE_GUILD).\n• start <dauer> <gewinner-anzahl> <preis> : Dauer im 'ms'-Format (1h, 30m, 1d…). Gewinner werden zufällig unter den 🎉-Reaktionen gewählt; endet nach Ablauf oder vorzeitig per {prefix}giveaway end <nachrichten-id>.\n• cancel <nachrichten-id> : bricht ein laufendes Giveaway ab und löscht die Ankündigung.\n• list : listet alle aktiven/beendeten Giveaways mit Preis, Endzeit und Gewinnerzahl. Beispiel: {prefix}giveaway start 1h 2 Nitro 1 Monat"
 }

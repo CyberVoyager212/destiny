@@ -15,5 +15,5 @@
   "button_prev": "◀️ 上一页",
   "button_next": "下一页▶️",
   "button_last": "最后⏩",
-  "command_guide": "查看最近删除的消息：{prefix}deletedmessages；用 {prefix}dmsgs delete <用户> [时间] 删除记录，{prefix}dmsgs download 下载记录。"
+  "command_guide": "用法：{prefix}deletedmessages（别名 {prefix}dmsgs）。\n• 不带参数 — 分页显示最近删除的消息及删除时间（每页10条，可翻页，2分钟有效）。\n• delete <编号> — 删除某条记录（仅管理员）。\n• delete <用户名> — 删除该用户所有记录。\n• download（或 indir）— 下载全部记录为 deletedMessages.txt 文件。\n示例：{prefix}deletedmessages ; {prefix}dmsgs download"
 }

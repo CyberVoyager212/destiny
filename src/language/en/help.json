@@ -40,7 +40,7 @@
   "search_results_footer": "{count} results • {user}",
   "error_loading_menu": "An error occurred while loading the help menu.",
   "error_category_not_found": "Category not found.",
-  "command_guide": "Usage: {prefix}help [command]. Example: {prefix}help or {prefix}help balance — shows the category menu or a command's details.",
+  "command_guide": "{prefix}help shows the command menu grouped by category and offers a search button.\n{prefix}help <command> shows full details: usage, cooldown, permissions and examples.\nExample: {prefix}help balance",
   "command_detail_guide": "Guide",
   "command_detail_renamed": "Also answers to"
 }

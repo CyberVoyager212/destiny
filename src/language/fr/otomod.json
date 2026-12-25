@@ -85,6 +85,6 @@
   "error_generic": "Erreur : {error}",
   "error_unknown": "Erreur inconnue",
   "panel_expired": "Panneau expiré. Relancez la commande pour le rouvrir.",
-  "command_guide": "Ouvre le panneau d'automodération : activez ou désactivez la fonction et configurez chaque fonctionnalité via les boutons.\nExemple : {prefix}automod",
+  "command_guide": "Ouvre le panneau d'automodération (expire après 5 min).\n• Boutons Activer/Désactiver pour l'ensemble du système.\n• Menu déroulant : choisissez une fonctionnalité (profanity, antispam, antiinvite, antilink, massmention, anticaps, repeated, antiattachment, emojiSpam, minAccountAge) puis Configurez pour régler seuils et sanction (delete/mute/kick).\n• Profanités : add/remove/list <mot>. Ignorés : addrole/removerole @rôle, addchan/removechan #salon.\n• Réinitialiser efface la config ; vous pouvez importer/exporter un JSON.\nExemple : {prefix}automod",
   "command_description": "Gère les paramètres d’automodération du serveur via un panneau avancé."
 }

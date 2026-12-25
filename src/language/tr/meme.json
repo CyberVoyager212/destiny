@@ -2,5 +2,5 @@
   "command_description": "Rastgele bir meme gönderir.",
   "error_no_meme": "**{user}**, meme bulamadım~ biraz sonra tekrar dener misin? :c",
   "error_fetch": "**{user}**, aaah~ meme getirirken bir şeyler ters gitti :c",
-  "command_guide": "Kullanım: {prefix}meme. Örnek: {prefix}meme — rastgele komik bir görsel gönderir."
+  "command_guide": "İnternetten rastgele bir meme gönderir.\nKullanım: {prefix}meme\nÖrnek: {prefix}meme"
 }

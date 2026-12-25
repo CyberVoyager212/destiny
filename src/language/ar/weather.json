@@ -1,5 +1,5 @@
 {
-  "command_description": "يظهر توقعات الطقس لمدة 7 أيام",
+  "command_description": "يعرض توقعات الطقس لمدة 7 أيام.",
   "error_no_city": "**{user}**، أدخل اسم المدينة ~ :c",
   "error_city_notfound": "**{user}**، المدينة \"{city}\" غير موجودة ~ :c",
   "error_fetch": "**{user}**، حدثت مشكلة في الحصول على توقعات الطقس ~ :c",
@@ -7,5 +7,5 @@
   "current_weather": "**التيار:** `{temp}°C` 💨 `{wind}كم/ساعة {dir}`",
   "forecast_title": "📅 توقعات 7 أيام",
   "embed_footer": "مطلوب من: {requester}• الأرصاد الجوية المفتوحة",
-  "command_guide": "عرض توقعات الطقس لـ 7 أيام: {prefix}weather <المدينة>، مثلاً {prefix}weather الرياض."
+  "command_guide": "يعرض توقعات الطقس لـ 7 أيام مع أيقونات واتجاه الرياح.\nالاستخدام: {prefix}weather <المدينة>\nمثال: {prefix}weather الرياض"
 }

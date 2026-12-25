@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}** 向用户 {target}做了一个可爱的拍拍！ 💖",
   "error_pat": "拍图收不到~",
   "error_invalid_sub": "子命令：`avatar`、`blur`、`drake`、`delete`、`captcha`、`changemymind`、`facepalm`、`eject`、`minecraft`、`skin`、`pat`、`rip`",
-  "command_guide": "生成趣味图片特效：{prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat>，例如 {prefix}effect drake。"
+  "command_guide": "生成趣味图片特效。\n用法 {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat>\n例如 {prefix}effect drake。"
 }

@@ -5,5 +5,5 @@
   "balance_label": "💳 **Bakiye:** `{balance}` {emoji}",
   "rank_label": "🏆 **Sıralama:** `{position}`",
   "error_generic": "Bakiye alınırken bir hata oluştu~ Lütfen biraz sabırlı ol ve tekrar dene :c",
-  "command_guide": "Kullanım: {prefix}balance [@kullanıcı]. Örnek: {prefix}balance veya {prefix}balance @Ahmet — bakiyenizi ya da belirtilen kullanıcınınkini gösterir."
+  "command_guide": "Bir kullanıcının bakiyesini ve ekonomi sıralamasını gösterir.\nKullanım: {prefix}balance [@kullanıcı]\nÖrnek: {prefix}balance @Ahmet — @kullanıcı yazılmazsa kendi bakiyenizi gösterir."
 }

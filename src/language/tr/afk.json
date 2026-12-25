@@ -8,5 +8,5 @@
   "success_afk": "AFK moduna geçtin~ 💤{reason}",
   "success_afk_reason": " Sebep: **{reason}**",
   "error_afk": "AFK moduna geçerken bir hata oluştu~ 😢",
-  "command_guide": "Kullanım: {prefix}afk [sebep] veya {prefix}afk list. Örnek: {prefix}afk yemeğe gidiyorum. Tekrar mesaj yazınca AFK'nız otomatik kaldırılır."
+  "command_guide": "İsteğe bağlı bir sebeple AFK moduna geçer veya AFK kullanıcıları listeler.\nKullanım: {prefix}afk [sebep] | {prefix}afk list\nÖrnek: {prefix}afk öğle yemeği — biri sizi etiketleyince haber verilir."
 }

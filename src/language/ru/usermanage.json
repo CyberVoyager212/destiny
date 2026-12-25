@@ -98,5 +98,5 @@
   "banned_role_name": "Забанен",
   "mute_timeout_reason": "Временный мут: {minutes} минут (Модератор: {by})",
   "warn_ban_reason": "Достигнуто 5 предупреждений.",
-  "command_guide": "Run `{prefix}usermanage @user` (or ID/name) to open the moderation menu for that user."
+  "command_guide": "Использование: {prefix}usermanage @пользователь|ID|ник.\nПанель управления пользователем (нужны права бана/кика/таймаута или админ). Кнопки:\n• botban — добавить/убрать из чёрного списка ботов.\n• VIP — выдать VIP на срок вида 5d, 12h, 1w.\n• Send DM — личное сообщение пользователю.\n• ban / softban / invisban / unban — бан, софт-бан (чистит сообщения), невидимый бан, разбан.\n• kick — кик; warn — предупреждение; mute — таймаут.\n• Change Nickname — сменить ник; Manage Roles — ответьте list / add <роль> / remove <роль>; Add Note — заметка; View Activity — активность.\n• Close — закрыть. Панель живёт 5 минут.\nПример: {prefix}usermanage @спамер → нажмите нужную кнопку"
 }

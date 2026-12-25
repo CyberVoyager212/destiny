@@ -17,5 +17,5 @@
   "type_user": "用户",
   "type_role": "角色",
   "list_total": "总计：{count}",
-  "command_guide": "打开菜单管理被禁用的标签/用户名：{prefix}tagban，可添加或移除禁止的名称。"
+  "command_guide": "用法：{prefix}tagban — 提及封禁面板（需管理消息权限，5分钟有效）。\n按钮：\n• “封禁提及” — 发送 @用户 或 @身份组 的提及（或ID），此后无法被提及/艾特。\n• “解除封禁” — 同上格式。\n• “列表” — 已封禁的提及对象（最多25个）。\n示例：{prefix}tagban → “封禁提及”→ @刷屏者"
 }

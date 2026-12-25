@@ -13,5 +13,5 @@
   "reset_user_field": "用户",
   "reset_balance_field": "新百伦",
   "error_invalid_subcommand": "有效子命令：`add`、`remove`、`set`、`reset`",
-  "command_guide": "管理员调整用户余额：{prefix}money <add|remove|set|reset> @用户 [金额]，例如 {prefix}money add @用户 1000。"
+  "command_guide": "用法（管理员）：{prefix}money <add|remove|set|reset> @用户 [金额]。\n• add @用户 <金额> — 增加；remove @用户 <金额> — 扣除；set @用户 <金额> — 直接设置余额。\n• reset @用户 — 清零某用户；reset all — 清零全服所有成员余额。\n示例：{prefix}money add @张三 1000 ; {prefix}money reset all"
 }

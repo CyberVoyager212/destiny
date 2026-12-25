@@ -7,6 +7,6 @@
   "success_changed": "¡Idioma cambiado exitosamente a **{language}**!",
   "preview_title": "Vista previa",
   "preview_message": "¡Hola! Así es como se verán los mensajes en {language}.",
-  "command_guide": "Abre el menú para cambiar y guardar tu idioma del bot.\nEjemplo: {prefix}language",
+  "command_guide": "Abre el menú de selección de idioma: elige tu idioma preferido para las respuestas del bot (los comandos siguen en inglés). La elección se guarda por usuario.\nEjemplo: {prefix}language",
   "command_description": "Cambia y guarda tu idioma preferido del bot."
 }

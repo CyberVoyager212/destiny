@@ -9,5 +9,5 @@
   "success_channel_list": "{channel} filters:\n`{filters}`",
   "error_no_server_filters": "No filters are currently set in the server~",
   "success_server_list": "Server filters:\n{filters}",
-  "command_guide": "Usage: {prefix}filter <add|remove|list> [#channel] [filter1,filter2,…]. Example: {prefix}filter add #general ads,spam — messages containing those words are blocked."
+  "command_guide": "{prefix}filter <add|remove|list> [#channel] [filter1,filter2,…] — per-channel message filter (defaults to the channel where you run it). Filters are comma-separated; matching messages get filtered. Special formats: #number# (digits only), #word# (exact word), #url# (links), prefix '!' to invert. Examples:\n{prefix}filter add #general spam,ads\n{prefix}filter add bad1,bad2 (current channel)\n{prefix}filter remove #general spam\n{prefix}filter list — all channels' filters; {prefix}filter list #general — one channel only."
 }

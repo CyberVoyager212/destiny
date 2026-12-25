@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} | Classement",
   "embed_footer": "Total de {count} utilisateurs répertoriés.",
   "unknown_user": "Utilisateur inconnu",
-  "command_guide": "Affiche le classement d'argent des membres du serveur. Exemple : {prefix}leaderboard"
+  "command_guide": "Affiche les 10 membres les plus riches du serveur par solde d'argent.\nUtilisation : {prefix}leaderboard\nExemple : {prefix}leaderboard"
 }

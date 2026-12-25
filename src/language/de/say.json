@@ -2,6 +2,6 @@
   "error_no_message": "**{user}**, bitte schreiben Sie eine Nachricht~ Sie können keine leeren Nachrichten senden :c",
   "success": "**{user}**, Ihre Nachricht wurde erfolgreich gesendet! ✨",
   "error_generic": "**{user}**, pfui! Beim Senden der Nachricht ist ein Problem aufgetreten. Versuchen Sie es erneut. :c",
-  "command_guide": "Sendet deine Nachricht als Bot an den Server.\nBeispiel: {prefix}say Willkommen auf dem Server!",
+  "command_guide": "{prefix}say <nachricht> — postet die Nachricht als der Bot (braucht ADMINISTRATOR). Die Befehlsnachricht wird gelöscht; User-/Rollen-/@everyone-Erwähnungen funktionieren. Für Custom-Emojis (emojiID) schreiben — sie werden in Server-Emojis umgewandelt. Text über 2000 Zeichen wird gekürzt. Beispiel: {prefix}say Wartung morgen um 15:00 Uhr!",
   "command_description": "Sendet die angegebene Nachricht an den Server."
 }

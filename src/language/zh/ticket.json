@@ -14,5 +14,5 @@
   "ticket_channel_ready": "**{user}**，您的购票渠道已准备就绪！ {channel} \n> 来吧，你可以在那里分享你的问题：3",
   "error_generic": "**{user}**，打开工单时出现意外错误>~< \n> 错误：`{error}`",
   "command_description": "创建并管理支持工单。",
-  "command_guide": "管理员运行 {prefix}ticket 进入设置向导配置工单系统；普通成员在工单频道点击按钮即可创建工单。"
+  "command_guide": "用法：{prefix}ticket。\n• 管理员：执行后机器人依次询问面板标题、描述和页脚（回复“geç”/“skip”使用默认值；页脚中 ?saat 或 ?time 会替换为当前时间）。面板带“开启工单”按钮。\n• 普通用户：{prefix}ticket — 机器人要求确认（onayla/confirm 确认，iptal/cancel 取消），随后创建仅自己可见的 ticket-<用户名> 频道，带“关闭”和“添加用户”按钮。\n每人同时只能有一个未关闭工单。\n示例：{prefix}ticket"
 }

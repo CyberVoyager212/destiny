@@ -11,5 +11,5 @@
   "type_fast": "**SII VELOCE! SCRIVI `{word}`!**",
   "no_winner": "**Nessuno ha vinto!**",
   "winner": "**Vincitore: {winner}!**",
-  "command_guide": "Esegui `{prefix}gunfight [@user]` per sfidare qualcuno a un duello."
+  "command_guide": "Avvia un duello di battitura con un utente. Deve rispondere 'evet/yes' per accettare; vince chi digita per primo la parola mostrata.\nUso: {prefix}gunfight [@utente]\nEsempio: {prefix}gunfight @Luca"
 }

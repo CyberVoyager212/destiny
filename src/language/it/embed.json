@@ -7,5 +7,5 @@
   "success_sent": "**{user}**, incorporamento inviato con successo al canale {channel}!",
   "error_generic": "**{user}**, si è verificato un errore o l'operazione è scaduta~ Riprova:c",
   "embed_footer": "Creato da: {user}",
-  "command_guide": "Esegui `{prefix}embed #channel` e segui le istruzioni per creare un embed in quel canale."
+  "command_guide": "Crea un embed nel canale indicato.\nUso: {prefix}embed #canale — il bot chiede poi titolo e descrizione (rispondi «annulla» per annullare). Colore casuale e piè con il tuo nickname.\nEsempio: {prefix}embed #annunci"
 }

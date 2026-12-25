@@ -4,5 +4,5 @@
   "error_no_message": "**{user}**, ich würde mich sehr freuen, wenn Du Deine Nachricht >w< schreibst",
   "success_sent": "**{user}**, Ihre Nachricht wird in {time}Sekunden wegfliegen~ 👻✨",
   "error_generic": "**{user}**, ups~ beim Geistermodus ist ein Fehler aufgetreten :c\nKönnen Sie es noch einmal versuchen? >>///<",
-  "command_guide": "Sendet eine Nachricht, die nach der angegebenen Zeit (in Sekunden) automatisch gelöscht wird.\nBeispiel: {prefix}ghostmode 10 Geheime Nachricht"
+  "command_guide": "Sendet eine Nachricht, die sich nach einer festgelegten Zeit (in Sekunden) selbst löscht; auch deine Befehlsnachricht wird entfernt.\nVerwendung: {prefix}ghostmode <Sekunden> <Nachricht>\nBeispiel: {prefix}ghostmode 10 Geheime Ankündigung — wird nach 10s gelöscht."
 }

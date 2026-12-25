@@ -6,5 +6,5 @@
   "error_dm_closed": "**{user}**, harita alınırken bir hata oluştu~ :c\n> DM kutun kapalı olabilir!",
   "dm_map_message": "**{location}** için harita 🗺️",
   "success_sent": "**{user}**, harita DM kutuna gönderildi~ 📬✨",
-  "command_guide": "Kullanım: {prefix}map <konum>. Örnek: {prefix}map İstanbul — konum haritasını özel mesaj olarak alırsınız."
+  "command_guide": "Belirtilen konumun harita ekran görüntüsünü (OpenStreetMap) doğrudan DM'lerinize gönderir.\nKullanım: {prefix}map <konum>\nÖrnek: {prefix}map Paris"
 }

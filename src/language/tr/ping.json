@@ -7,5 +7,5 @@
   "client_latency": "İstemci Gecikme",
   "footer": "İsteyen: {user}",
   "error_generic": "**{user}**, ping ölçülemiyor~ 😢 Lütfen biraz sabırlı ol!",
-  "command_guide": "Kullanım: {prefix}ping. Örnek: {prefix}ping — botun API ve istemci ping değerlerini gösterir."
+  "command_guide": "Botun API gecikmesini ve mesaj gidiş-dönüş süresini sinyal emojileriyle gösterir.\nKullanım: {prefix}ping\nÖrnek: {prefix}ping"
 }

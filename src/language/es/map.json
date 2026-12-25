@@ -6,5 +6,5 @@
   "error_dm_closed": "**{user}**, hubo un error al recuperar el mapa~ :c\n> ¡Es posible que tu casilla de DM esté cerrada!",
   "dm_map_message": "Mapa de **{location}** 🗺️",
   "success_sent": "**{user}**, mapa enviado a tu DM~ 📬✨",
-  "command_guide": "Envía por MD una imagen de mapa del lugar indicado.\nEjemplo: {prefix}map Madrid"
+  "command_guide": "Envía una captura de pantalla del mapa de una ubicación (OpenStreetMap) directamente a tus MD.\nUso: {prefix}map <ubicación>\nEjemplo: {prefix}map Madrid"
 }

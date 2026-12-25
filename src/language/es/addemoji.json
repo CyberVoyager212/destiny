@@ -6,5 +6,5 @@
   "success_title": "¡Emoji agregado!",
   "success_description": "¡El emoji se ha agregado exitosamente al servidor!\n**Nombre:** {name}[Vista previa]({link})",
   "error_failed": "¡Ocurrió un error al agregar emoji! Es posible que los espacios estén llenos, que el enlace no sea válido o que el tamaño del archivo sea demasiado grande. 😵",
-  "command_guide": "Añade un emoji personalizado al servidor. Indica el emoji o un enlace de emoji y, opcionalmente, un nombre.\nEjemplo: {prefix}addemoji 😀 party"
+  "command_guide": "Añade un emoji personalizado al servidor.\nUso: {prefix}addemoji <emoji o enlace> [nombre]\nEjemplo: {prefix}addemoji https://.../emoji.png cool_emoji"
 }

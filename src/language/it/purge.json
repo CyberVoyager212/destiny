@@ -6,5 +6,5 @@
   "error_channels": "Errore durante l'eliminazione di alcuni canali: {channels}. Per favore controllali manualmente~",
   "error_generic": "**{user}**, uff! Si è verificato un problema e non è stato possibile completare la transazione... riprova più tardi~ :c",
   "command_description": "Bulk message deletion.",
-  "command_guide": "Usa `{prefix}purge <@user|parola-chiave> ; [#channel|all]` per eliminare messaggi di un utente o contenenti una parola chiave."
+  "command_guide": "Elimina in blocco messaggi per utente o parola chiave. Aggiungi '; #canale' per un canale o '; all' per tutto il server.\nUso: {prefix}purge <@utente|parola> ; [#canale|all]\nEsempio: {prefix}purge @spammer ; all"
 }

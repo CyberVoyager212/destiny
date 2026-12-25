@@ -98,5 +98,5 @@
   "banned_role_name": "Bannato",
   "mute_timeout_reason": "Muto a tempo: {minutes} minuti (Moderatore: {by})",
   "warn_ban_reason": "Ha raggiunto 5 avvertimenti.",
-  "command_guide": "Esegui `{prefix}usermanage @user` (o ID/nome) per aprire il menu di moderazione per quell'utente."
+  "command_guide": "Menu di moderazione di un utente (scade dopo 5 min).\nUso: {prefix}usermanage @user (o ID/nome). Azioni: ban, softban, invisban, unban, kick, warn, mute, nick, ruoli, note, DM, VIP, attività.\nEsempio: {prefix}usermanage @membro"
 }

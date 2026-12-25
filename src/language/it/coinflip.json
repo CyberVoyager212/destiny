@@ -9,5 +9,5 @@
   "heads": "SCRIVERE",
   "tails": "teste",
   "command_description": "Coin flip betting.",
-  "command_guide": "Usa `{prefix}coinflip <heads|tails> [amount]`, es. `{prefix}coinflip heads 50`."
+  "command_guide": "Scommetti monete su testa o croce.\nUso: {prefix}coinflip <heads|tails|amount> [amount]\nEsempio: {prefix}coinflip heads 100 o {prefix}coinflip 50 — solo importo = lato casuale."
 }

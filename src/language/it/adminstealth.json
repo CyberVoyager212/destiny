@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "La tua durata invisibile è terminata ma il mio rango di ruolo non è sufficiente per ripristinare i tuoi ruoli (Errore di gerarchia)! 😵",
   "success_restored": "Modalità invisibile terminata~ ruoli ripristinati! >_<",
   "error_restore_failed": "La modalità invisibile è terminata ma i ruoli non hanno potuto essere ripristinati a causa di un errore sconosciuto~ uwu 😵",
-  "command_guide": "Esegui `{prefix}adminstealth [duration]` per nascondere i canali e ripristinare i ruoli automaticamente allo scadere del tempo."
+  "command_guide": "Ti mette in modalità stealth: i canali diventano invisibili per gli altri e i tuoi ruoli vengono ripristinati allo scadere.\nUso: {prefix}adminstealth [durata]\nEsempio: {prefix}adminstealth 30m o {prefix}stealth 1h — durata come 20s, 5m, 2h."
 }

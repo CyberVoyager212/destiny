@@ -6,5 +6,5 @@
   "error_channels": "Bazı kanallarda silme sırasında hata oluştu: {channels}. Bunları manuel kontrol et lütfen~",
   "error_generic": "**{user}**, uf! Bir sorun çıktı ve işlem tamamlanamadı... lütfen sonra tekrar dene~ :c",
   "command_description": "Kullanıcı veya anahtar kelimeye göre toplu mesaj siler.",
-  "command_guide": "Kullanım: {prefix}purge <@kullanıcı|kelime> [#kanal|all]. Örnek: {prefix}purge @spam all — kullanıcının tüm sunucudaki mesajlarını siler."
+  "command_guide": "Kullanıcı veya anahtar kelimeye göre toplu mesaj siler. '; #kanal' ile belirli kanalı, '; all' ile tüm sunucuyu hedefleyebilirsiniz.\nKullanım: {prefix}purge <@kullanıcı|kelime> ; [#kanal|all]\nÖrnek: {prefix}purge @spamci ; all"
 }

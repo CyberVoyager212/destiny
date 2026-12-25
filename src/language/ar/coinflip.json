@@ -9,5 +9,5 @@
   "heads": "كتابة",
   "tails": "رؤساء",
   "command_description": "الرهان على وجه العملة.",
-  "command_guide": "الرهان على رمية العملة: {prefix}coinflip <heads|tails> [المبلغ]، مثلاً {prefix}coinflip heads 100."
+  "command_guide": "يراهن بالعملات على رمية العملة (صورة أو كتابة).\nالاستخدام: {prefix}coinflip <heads|tails|amount> [amount]\nمثال: {prefix}coinflip heads 100 أو {prefix}coinflip 50 — المبلغ فقط = جانب عشوائي."
 }

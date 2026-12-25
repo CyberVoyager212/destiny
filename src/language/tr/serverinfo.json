@@ -11,5 +11,5 @@
   "error_send_embed": "{user}, bilgi mesajı gönderilemedi.",
   "error_generic": "{user}, bir hata oluştu: {error}",
   "command_description": "Sunucunun temel bilgilerini gösterir.",
-  "command_guide": "Kullanım: {prefix}serverinfo. Örnek: {prefix}serverinfo — üye sayısı, kanal sayısı gibi bilgileri gösterir."
+  "command_guide": "Sunucunun temel bilgilerini gösterir: ad, sahip, üye/kanal sayısı vb.\nKullanım: {prefix}serverinfo\nÖrnek: {prefix}serverinfo"
 }

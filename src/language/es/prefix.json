@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` ya está en la lista de prefijos activos~ :c",
   "success_add": "¡`{prefix}` agregado como prefijo! ✨\n📋 **Prefijos activos:** {all}\n> Puedes ver los comandos con `{prefix}help` o `{default}help`~",
   "error_generic": "Se produjo un error al configurar el prefijo ~ 😢",
-  "command_guide": "Gestiona los prefijos del servidor: new para añadir, remove para quitar, reset para restablecer.\nEjemplo: {prefix}prefix new !"
+  "command_guide": "Prefijos personalizados del servidor.\n• {prefix}prefix — lista los prefijos activos; {prefix}prefix ! — añade un prefijo (máx. 5 caracteres).\n• remove <!> — quita un prefijo (el prefijo por defecto está protegido); reset — vuelve al prefijo por defecto.\nEjemplo: {prefix}prefix new !"
 }

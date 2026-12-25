@@ -17,5 +17,5 @@
   "type_user": "utilisateur",
   "type_role": "rôle",
   "list_total": "Total : {count}",
-  "command_guide": "Ouvre le menu de gestion des bannissements par tag pour utilisateurs et rôles. Exemple : {prefix}tagban"
+  "command_guide": "Menu de bannissement par tag (expire après 5 min).\n• Bannir un tag — mentionnez ou entrez l'ID d'un utilisateur ou d'un rôle à empêcher d'être taggé.\n• Débannir — retire la restriction ; Liste — affiche les tags bannis.\nExemple : {prefix}tagban"
 }

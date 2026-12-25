@@ -24,5 +24,5 @@
   "success_hidden": "Chaîne cachée 🔒",
   "success_visible": "Chaîne rendue visible 🔓",
   "error_invalid_subcommand": "Sous-commandes valides : `add`, `remove`, `list`, `manage`, `lock`, `slowmode`, `hide`, `show`",
-  "command_guide": "Gère les salons : add, remove et list créent/listent/suppriment des salons, manage définit les permissions des rôles (view/send/manage ou noview/nosend/nomanage), lock/unlock bloque l'écriture, slowmode règle le délai, hide/show masque ou affiche le salon.\nExemple : {prefix}channel slowmode 10"
+  "command_guide": "Gestion des salons : {prefix}channel <sous-commande>.\n• add <noms...> / remove #salon / list — créer, supprimer, lister.\n• manage #salon <view|send|manage|noview|nosend|nomange> @rôle — permissions par rôle (no* = refuser).\n• lock|unlock [#salons] — bloquer/autoriser l'écriture ; slowmode <0-21600s> ; hide / show — visibilité du salon courant.\nExemple : {prefix}channel slowmode 10"
 }

@@ -27,5 +27,5 @@
   "system_uptime_format": "{minutes}min",
   "footer": "Angefordert von: {username}",
   "error_generic": "Beim Abrufen der Bot-Informationen ist ein Problem aufgetreten 😢 Bitte versuchen Sie es später erneut~",
-  "command_guide": "Zeigt detaillierte Informationen und den Aktivitätsstatus des Bots. Beispiel: {prefix}botinfo"
+  "command_guide": "Zeigt detaillierte Bot-Infos: Uptime, Server, Nutzer, Ping, Speicher und mehr.\nVerwendung: {prefix}botinfo"
 }

@@ -13,6 +13,6 @@
   "job_intern": "Interno",
   "job_surveyor": "Entrevistador",
   "job_translator": "Traductor",
-  "command_guide": "Trabaja para ganar dinero. Respeta el tiempo de espera entre usos. Ejemplo: {prefix}work",
+  "command_guide": "Trabaja en un empleo aleatorio para ganar dinero; espera de 60 s y los VIP ganan más.\nUso: {prefix}work\nEjemplo: {prefix}work",
   "command_description": "Trabaja para ganar dinero."
 }

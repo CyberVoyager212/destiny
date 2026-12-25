@@ -10,5 +10,5 @@
   "embed_menu_delete": "Dieses Menü schließt sich automatisch <t:{timestamp}:R>.",
   "field_next_token": "Nächster Token in",
   "field_full_capacity": "⚡ Volle Kapazität!",
-  "command_guide": "Zeigt deine verbleibenden KI-Tokenrechte und den Zeitpunkt der Auffrischung an. Beispiel: {prefix}ai"
+  "command_guide": "Zeigt deine verbleibenden KI-Token-Rechte und die Refresh-Zeit an.\nVerwendung: {prefix}ai\nBeispiel: {prefix}ai — öffnet ein Live-Statuspanel (Alias: token)."
 }

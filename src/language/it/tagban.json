@@ -17,5 +17,5 @@
   "type_user": "utente",
   "type_role": "ruolo",
   "list_total": "Totale: {count}",
-  "command_guide": "Esegui `{prefix}tagban` per aprire il menu e gestire i tag ban di utenti o ruoli."
+  "command_guide": "Menu del tag ban (scade dopo 5 min).\n• Banna tag — menziona o inserisci l'ID di un utente o ruolo che non potrà essere taggato.\n• Sban tag — rimuove la restrizione; Elenco — mostra i tag bannati.\nEsempio: {prefix}tagban"
 }

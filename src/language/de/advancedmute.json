@@ -31,5 +31,5 @@
   "check_expired": "{user}-Stummschaltung abgelaufen!",
   "check_result": "**{user}** Mute-Ende: <t:{timestamp}:R>",
   "remove_success": "Mute-System erfolgreich entfernt!",
-  "command_guide": "Öffnet für Berechtigte das erweiterte Mute-Menü; andere Nutzer sehen ihre eigene Stummschaltedauer. Beispiel: {prefix}advancedmute 30m"
+  "command_guide": "Öffnet für berechtigte Nutzer das erweiterte Mute-Menü (Stummschalten / Aufheben / Zeit prüfen / System entfernen).\nVerwendung: {prefix}advancedmute [Dauer]\nNicht berechtigt: {prefix}advancedmute <Dauer> zeigt deine eigene restliche Mute-Zeit. Alias: amute."
 }

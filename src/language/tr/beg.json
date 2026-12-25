@@ -3,5 +3,5 @@
   "success_vip": "👑 **[VIP]** | Cömert hayırseverimiz **{user}**, siz değerli VIP üyemize **{amount}** bağışladı! ✨👑\nToplam yeni bakiyeniz: **{total}** {emoji}",
   "success_normal": "**{user}** size **{amount}** bağışladı!\nŞu anda toplamda **{total}** {emoji} paranız var~",
   "error_generic": "Beg işlemi sırasında bir sorun çıktı~ Lütfen tekrar dene :c",
-  "command_guide": "Kullanım: {prefix}beg. Örnek: {prefix}beg — dileyerek rastgele miktarda para kazanırsınız."
+  "command_guide": "Para için dilenir; her başarılı dilenme bakiyenize coin ekler.\nKullanım: {prefix}beg\nNot: 300 saniye bekleme süresi; VIP kullanıcılar daha fazla kazanır."
 }

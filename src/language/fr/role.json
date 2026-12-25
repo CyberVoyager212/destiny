@@ -21,6 +21,6 @@
   "more_roles": " et {count} autres rôles...",
   "list_title": "Rôles de {user}",
   "err_invalid_sub": "Sous-commandes valides : `add`, `give`, `remove`, `create`, `edit`, `list`",
-  "command_guide": "Gestion des rôles avec les sous-commandes add, remove, delete, create, edit et list.\nExemple : {prefix}role list",
+  "command_guide": "Gestion des rôles (admin).\n• add @membre @rôle(s) / remove @membre @rôle(s) — attribuer/retirer ; delete <rôles> — supprimer des rôles du serveur.\n• create <nom> [couleur] [permissions] ; edit <rôle> [couleur] [permissions] ; list [@membre] — rôles du serveur ou d'un membre.\nExemple : {prefix}role create VIP #FF0000",
   "command_description": "Gère les rôles avec les sous-commandes add, remove, delete, create, edit et list."
 }

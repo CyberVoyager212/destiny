@@ -98,5 +98,5 @@
   "banned_role_name": "محظور",
   "mute_timeout_reason": "كتم مؤقت: {minutes} دقيقة (المشرف: {by})",
   "warn_ban_reason": "تم الوصول إلى 5 تحذيرات.",
-  "command_guide": "فتح قائمة إدارة المستخدم: {prefix}usermanage @مستخدم لتنفيذ عمليات مثل الحظر والكتم والطرد وإضافة أو إزالة الرتب."
+  "command_guide": "الاستخدام: {prefix}usermanage @مستخدم|ID|اسم.\nلوحة إدارة المستخدم (صلاحيات حظر/طرد/تقييد أو أدمن). الأزرار:\n• botban — إضافة/إزالة من القائمة السوداء للبوتات.\n• VIP — منح VIP بمدة مثل 5d أو 12h أو 1w.\n• Send DM — رسالة خاصة للمستخدم.\n• ban / softban / invisban / unban — حظر، حظر ناعم (ينظف الرسائل)، حظر خفي، رفع حظر.\n• kick طرد؛ warn تحذير؛ mute كتم.\n• Change Nickname تغيير اللقب؛ Manage Roles — اكتب list أو add <رتبة> أو remove <رتبة>؛ Add Note ملاحظة؛ View Activity النشاط.\n• Close إغلاق. صالحة 5 دقائق.\nمثال: {prefix}usermanage @مزعج ← اضغط الزر المطلوب"
 }

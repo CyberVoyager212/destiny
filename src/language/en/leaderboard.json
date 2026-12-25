@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} | Leaderboard",
   "embed_footer": "Total {count} users listed.",
   "unknown_user": "Unknown User",
-  "command_guide": "Usage: {prefix}leaderboard. Example: {prefix}leaderboard — lists the richest members' rankings."
+  "command_guide": "Lists the top 10 richest members of the server by money balance.\nUsage: {prefix}leaderboard\nExample: {prefix}leaderboard"
 }

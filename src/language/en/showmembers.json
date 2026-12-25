@@ -3,6 +3,6 @@
   "error_no_members": "No members found in the server~ :c",
   "success": "Found a total of **{count} members**!\nYou can download the server members as .txt below ✨",
   "error_generic": "**{user}**, oof! An error occurred while fetching members~ :c",
-  "command_description": "Lists all member tags and ID information.",
-  "command_guide": "Usage: {prefix}showmembers. Example: {prefix}showmembers — lists every member with their tags and IDs."
+  "command_description": "List all member tags and ID information.",
+  "command_guide": "Lists every member's tag and ID (requires audit log permission).\nUsage: {prefix}showmembers\nExample: {prefix}showmembers"
 }

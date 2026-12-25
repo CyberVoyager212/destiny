@@ -11,5 +11,5 @@
   "btn_confirm": "Onayla ✅",
   "btn_cancel": "İptal et ❌",
   "command_description": "Belirtilen kullanıcıya para transferi yapar.",
-  "command_guide": "Kullanım: {prefix}transfer <üye> <miktar>. Örnek: {prefix}transfer @Ahmet 250 — Ahmet'e 250 para gönderir."
+  "command_guide": "{prefix}transfer <üye> <miktar> — başka üyeye para gönderir. Üye olarak @bahsetme veya ID yazın. Aktif krediniz varsa transfer yapamazsınız; bakiye yetersizse hata alırsınız. Göndermeden önce onay butonu çıkar (15 sn). Örnek: {prefix}transfer @Ahmet 250"
 }

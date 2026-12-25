@@ -23,5 +23,5 @@
   "help_verify": "• \"verify\": gli utenti ricevono un codice di verifica e vengono verificati.",
   "help_setup": "Puoi configurare le impostazioni di verifica con **impostazioni di verifica**:\n• `verify set @CustomRole #Channel @Role1,@Role2,...` — Imposta un ruolo personalizzato, un canale e uno o più ruoli di verifica.\n• I ruoli devono essere separati da virgole.\nEsempio: `verifica set @Pending #verification @Member,@Authority`",
   "command_description": "User verification with captcha.",
-  "command_guide": "Gli admin lo configurano con `{prefix}verify setup <@role1,@role2,...> <#channel>`; gli utenti normali verificano tramite il pulsante captcha."
+  "command_guide": "Verifica con captcha.\n• Utenti: esegui {prefix}verify nel canale di verifica configurato per ricevere il codice CAPTCHA e ottenere l'accesso.\n• Admin: {prefix}verify setup @RuoloPersonalizzato #Canale @Ruolo1,@Ruolo2,... imposta il canale e i ruoli assegnati (ruoli separati da virgole). {prefix}verify delete rimuove la configurazione; {prefix}verify help mostra l'aiuto.\nEsempio: {prefix}verify"
 }

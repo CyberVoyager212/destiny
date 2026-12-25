@@ -23,5 +23,5 @@
   "help_verify": "• `verify` — пользователи получают код подтверждения и проходят проверку.",
   "help_setup": "Вы можете настроить параметры проверки с помощью **verify settings**:\n• `verify set @CustomRole #Channel @Role1,@Role2,...` — устанавливает пользовательскую роль, канал и одну или несколько ролей проверки.\n• Роли должны быть разделены запятыми.\nПример: `verify set @Pending #verification @Member,@Authority`",
   "command_description": "User verification with captcha.",
-  "command_guide": "Admins set it up with `{prefix}verify setup <@role1,@role2,...> <#channel>`; regular users verify via the captcha button."
+  "command_guide": "Использование: {prefix}verify.\n• Пользователь: выполните команду в настроенном канале — бот пришлёт картинку с капчей; введите код (3 попытки, 50 сек). При успехе выдаются роли верификации, а «временная» роль снимается.\n• Админ — настройка: {prefix}verify setup yap @ВременнаяРоль #канал @Роль1,@Роль2,... — первая упомянутая роль снимается после верификации, остальные выдаются. Роли можно перечислять через запятую.\n• {prefix}verify setup delete — удалить настройки; {prefix}verify help — справка.\nПример: {prefix}verify setup yap @Ожидание #verify @Участник,@Проверен"
 }

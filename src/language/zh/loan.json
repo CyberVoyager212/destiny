@@ -14,5 +14,5 @@
   "status_no_loan": "您目前没有债务〜信用：**{credit}** 💎",
   "status_info": "💸 **当前债务：** {amount}{emoji}📅 **收到时：** {time}📊 **您的信用评分：** {credit}",
   "error_invalid_subcommand": "子命令：`borrow`、`pay`、`status`",
-  "command_guide": "贷款管理：{prefix}loan borrow <金额> 借款，{prefix}loan pay <金额> 还款，{prefix}loan status 查看状态。"
+  "command_guide": "用法：{prefix}loan <borrow|pay|status> [金额]。\n• borrow <金额> — 贷款（同时只能一笔；上限=信用分×1000，VIP为×2000）。大额降低信用分。\n• pay <金额> — 还款（可部分）。按天复利：普通5%/天、VIP 2%/天；逾期降信用，快速还清可升信用。\n• status — 显示欠款、发放时间和信用分。\n示例：{prefix}loan borrow 500 ; 之后 {prefix}loan pay 200 ; {prefix}loan status"
 }

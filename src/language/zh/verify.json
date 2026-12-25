@@ -23,5 +23,5 @@
   "help_verify": "• `verify` — 用户收到验证码并通过验证。",
   "help_setup": "您可以使用**验证设置**配置验证设置：\n• `verify set @CustomRole #Channel @Role1,@Role2,...` — 设置自定义角色、通道和一个或多个验证角色。\n• 角色必须用逗号分隔。\n示例：`验证集@Pending #verification @Member，@Authority`",
   "command_description": "带验证码的用户验证，管理员可用 setup/delete 配置。",
-  "command_guide": "用户验证：普通成员运行 {prefix}verify 完成验证码验证；管理员用 {prefix}verify setup <@角色> <#频道> 配置，{prefix}verify delete 删除。"
+  "command_guide": "用法：{prefix}verify。\n• 用户：在设置好的频道中执行 — 机器人发送验证码图片，输入代码即可（3次机会、50秒）。成功后获得验证身份组，临时身份组被移除。\n• 管理员设置：{prefix}verify setup yap @临时角色 #频道 @验证角色1,@验证角色2,... — 第一个提及的角色验证后移除，其余角色发放。角色可用逗号分隔。\n• {prefix}verify setup delete 删除设置；{prefix}verify help 查看帮助。\n示例：{prefix}verify setup yap @等待 #verify @成员,@已验证"
 }

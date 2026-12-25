@@ -4,5 +4,5 @@
   "error_no_message": "**{user}**, would be so happy if you wrote your message too >w<",
   "success_sent": "**{user}**, your message will disappear in {time} seconds~ 👻✨",
   "error_generic": "**{user}**, ayy~ something went wrong in ghost mode :c\nCan you try again? >///<",
-  "command_guide": "Usage: {prefix}ghostmode <time in seconds> <message>. Example: {prefix}ghostmode 10 Hello! — the message deletes itself after 10 seconds."
+  "command_guide": "Sends a message that deletes itself after a set time (in seconds); your command message is also removed.\nUsage: {prefix}ghostmode <seconds> <message>\nExample: {prefix}ghostmode 10 Secret announcement — auto-deletes in 10s."
 }

@@ -9,6 +9,6 @@
   "success_leave": "Bot hat den Sprachkanal verlassen.",
   "error_leave": "Sprachkanal konnte nicht verlassen werden.",
   "error_generic": "Ein Fehler ist aufgetreten: {error}",
-  "command_guide": "Verwaltet den persistenten VC-Beitritt: join verbindet den Bot mit dem Sprachkanal, leave trennt, status zeigt den Zustand.\nBeispiel: {prefix}voice join",
+  "command_guide": "{prefix}voice <join|leave|status> — dauerhafte Sprachverbindung (braucht MANAGE_GUILD).\n• join : verbindet den Bot mit DEINEM aktuellen Sprachkanal und speichert die Einstellung (der Kanal bleibt nach Neustarts bestehen). Tritt zuerst einem Sprachkanal bei.\n• leave : trennt die Verbindung und löscht den gespeicherten Kanal.\n• status : zeigt, in welchem Kanal der Bot ist oder dass er aus ist. Beispiel: {prefix}voice join",
   "command_description": "Persistentes Sprachkanal-Beitrittsystem."
 }

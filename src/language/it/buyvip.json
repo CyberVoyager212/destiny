@@ -17,5 +17,5 @@
   "error_generic_title": "Si è verificato un errore",
   "error_generic": "⚠️ Si è verificato un errore durante l'invio delle informazioni VIP!\n\nPer favore riprova più tardi.",
   "command_description": "VIP purchase instructions.",
-  "command_guide": "Esegui `{prefix}buyvip` per ricevere l'invito al server di supporto e i dettagli VIP."
+  "command_guide": "Invia in DM i vantaggi VIP e le istruzioni di acquisto.\nUso: {prefix}buyvip"
 }

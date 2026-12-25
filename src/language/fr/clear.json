@@ -9,5 +9,5 @@
   "confirm_word": "confirmer",
   "cancel_word": "annuler",
   "command_description": "Supprime le nombre de messages indiqué.",
-  "command_guide": "Supprime un nombre défini de messages dans le salon.\nExemple : {prefix}clear 20"
+  "command_guide": "Supprime massivement des messages dans le salon.\nUtilisation : {prefix}clear <nombre>\nExemple : {prefix}clear 10 — supprime les 10 derniers messages ; les messages de plus de 14 jours demandent une confirmation."
 }

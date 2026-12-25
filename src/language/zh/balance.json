@@ -5,5 +5,5 @@
   "balance_label": "💳 **余额：** `{balance}` {emoji}",
   "rank_label": "🏆 **排序：** `{position}`",
   "error_generic": "获取余额时出错~请耐心重试:c",
-  "command_guide": "查看余额与等级：{prefix}balance 或 {prefix}balance @用户 查看他人。"
+  "command_guide": "显示用户的余额和经济排名。\n用法：{prefix}balance [@用户]\n示例：{prefix}balance @某人 — 不写 @用户则显示您自己的。"
 }

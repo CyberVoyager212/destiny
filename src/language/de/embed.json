@@ -7,5 +7,5 @@
   "success_sent": "**{user}**, Einbettung erfolgreich an Kanal {channel}gesendet!",
   "error_generic": "**{user}**, ein Fehler ist aufgetreten oder der Vorgang ist abgelaufen~ Bitte versuchen Sie es erneut :c",
   "embed_footer": "Erstellt von: {user}",
-  "command_guide": "Erstellt eine Embed-Nachricht im angegebenen Kanal.\nBeispiel: {prefix}embed #channel"
+  "command_guide": "{prefix}embed #kanal — sendet ein Embed in den erwähnten Kanal. Beispiel: {prefix}embed #ankündigungen. Der Bot fragt dann schrittweise: Titel → Beschreibung. Jede Antwort innerhalb von 30 s; 'iptal'/'cancel' bricht ab. Das Embed erhält eine zufällige Farbe und einen Footer mit dem Absendernamen."
 }

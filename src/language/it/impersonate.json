@@ -3,5 +3,5 @@
   "error_no_user": "**{user}**, tagga l'utente da impersonare! >>///<",
   "error_no_message": "**{user}**, sembra che tu abbia dimenticato di scrivere il messaggio~ qwq",
   "error_generic": "Uuu~ si è verificato un errore **{user}** :c Per favore riprova!",
-  "command_guide": "Admin: usa `{prefix}impersonate @user messaggio` per pubblicare un messaggio come quell'utente."
+  "command_guide": "Invia un messaggio che sembra scritto dall'utente menzionato (webhook) e cancella il tuo comando.\nUso: {prefix}impersonate @utente <messaggio>\nRichiede Amministratore. Esempio: {prefix}impersonate @Luca ciao a tutti"
 }

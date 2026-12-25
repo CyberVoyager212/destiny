@@ -27,5 +27,5 @@
   "system_uptime_format": "{minutes}мин.",
   "footer": "Запрошено: {username}",
   "error_generic": "Не удалось получить информацию о боте 😢 Повторите попытку позже~",
-  "command_guide": "Run `{prefix}botinfo` to see bot stats, activity status and uptime."
+  "command_guide": "Показывает подробную информацию о боте: аптайм, серверы, пользователи, пинг, память и др.\nИспользование: {prefix}botinfo"
 }

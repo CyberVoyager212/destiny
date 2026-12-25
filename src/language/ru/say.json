@@ -3,5 +3,5 @@
   "success": "**{user}**, ваше сообщение успешно отправлено! ✨",
   "error_generic": "**{user}**, ух! При отправке сообщения возникла проблема~ попробуйте еще раз :c",
   "command_description": "Broadcasts a message.",
-  "command_guide": "Use `{prefix}say <message>` to make the bot post your text in the channel."
+  "command_guide": "Использование: {prefix}say <текст>.\nБот отправляет сообщение от своего имени в текущий канал; ваша команда удаляется. Упоминания (@user, @role, @everyone) работают. Лимит 2000 символов. Кастомные эмодзи — как (ID_эмодзи).\nНужны права администратора.\nПример: {prefix}say Завтра в 18:00 турнир!"
 }

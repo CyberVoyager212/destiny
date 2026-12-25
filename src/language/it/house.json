@@ -29,5 +29,5 @@
   "table_field_title": "Casa #{id}",
   "table_field_body": "📍 Città: **{city}**\n📐 Dimensione: **{size} m²**\n🏗️ Anzianità: **{age} anni**\n💵 Prezzo di acquisto: **{purchase}** {purchaseEmoji}\n📊 Stato: **{status}**\n{rentLine}",
   "command_description": "Buy, rent and sell houses.",
-  "command_guide": "Usa `{prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject>` — es. `{prefix}house buy 100` o `{prefix}house list` per vedere le case."
+  "command_guide": "Gestione case: {prefix}house <azione> [param].\n• buy <mq> <città> <età> — acquistare (es. buy 120 Istanbul 5); list — tabella delle tue case.\n• rent <id> — proporre affitto; rentaccept / rentreject <id> — accettare o rifiutare l'offerta.\n• collect <id> — riscuotere l'affitto (minimo 1 giorno); sell <id> — mettere in vendita; sellaccept / sellreject <id>.\nEsempio: {prefix}house list"
 }

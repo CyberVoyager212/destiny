@@ -24,5 +24,5 @@
   "success_hidden": "频道已隐藏🔒",
   "success_visible": "频道可见🔓",
   "error_invalid_subcommand": "有效子命令：`add`、`remove`、`list`、`manage`、`lock`、`slowmode`、`hide`、`show`",
-  "command_guide": "频道管理：{prefix}channel <add|remove|list|manage|lock|slowmode|hide|show> #频道 [权限] @角色。权限值：view、noview、send、nosend、manage、nomange。"
+  "command_guide": "用法：{prefix}channel <子命令>。\n• add <名称...> — 创建文本频道（多个用空格分隔）。\n• remove <#频道|名称|ID...> — 删除频道。\n• list — 列出你可见的频道及ID。\n• manage <#频道> <view|noview|send|nosend|manage|nomange> @角色... — 角色权限：view=可见、noview=隐藏、send=可发言、nosend=禁言、manage=可管理、nomange=禁止管理。一次可对多个角色设置同一权限。\n• lock / unlock [#频道] — 禁止/允许所有非管理员发言。\n• slowmode <0-21600> — 慢速模式秒数（0=关闭）。\n• hide / show — 对 @everyone 隐藏/显示当前频道。\n示例：{prefix}channel manage #general send @VIP @管理 ; {prefix}channel slowmode #chat 10"
 }

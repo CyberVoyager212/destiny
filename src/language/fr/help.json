@@ -41,7 +41,7 @@
   "error_loading_menu": "Une erreur s'est produite lors du chargement du menu d'aide.",
   "command_description": "Découvrez les commandes ! Affiche le menu de catégorie ou les détails de la commande",
   "error_category_not_found": "Catégorie introuvable.",
-  "command_guide": "Affiche le menu d'aide avec toutes les catégories ou les détails d'une commande.\nExemple : {prefix}help ping",
+  "command_guide": "{prefix}help affiche le menu des commandes par catégorie avec un bouton de recherche.\n{prefix}help <commande> affiche les détails : utilisation, cooldown, permissions et exemples.\nExemple : {prefix}help balance",
   "command_detail_guide": "Guide",
   "command_detail_renamed": "Répond aussi à"
 }

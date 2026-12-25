@@ -6,6 +6,6 @@
   "more_members": "...und **{count}** mehr",
   "footer": "Angefordert von: {user}",
   "error_generic": "**{user}**, etwas ist schiefgegangen, qwq~\n> Fehler: `{error}`",
-  "command_guide": "Listet alle Mitglieder auf, die die angegebene Rolle besitzen.\nBeispiel: {prefix}whohasrole @VIP",
-  "command_description": "Listet die Nutzer mit der angegebenen Rolle auf."
+  "command_guide": "Listet alle Mitglieder mit der angegebenen Rolle (Erwähnung oder Rollen-ID).\nVerwendung: {prefix}whohasrole @Rolle\nBeispiel: {prefix}whohasrole @VIP\nErfordert die Berechtigung Rollen verwalten.",
+  "command_description": "Listet Benutzer mit der angegebenen Rolle auf."
 }

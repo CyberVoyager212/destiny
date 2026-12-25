@@ -10,6 +10,6 @@
   "field_boost": "Boost",
   "error_send_embed": "{user}, impossibile inviare l'embed informativo.",
   "error_generic": "{user}, si è verificato un errore: {error}",
-  "command_description": "Server information.",
-  "command_guide": "Esegui `{prefix}serverinfo` per mostrare le informazioni base del server."
+  "command_description": "Mostra le informazioni di base del server.",
+  "command_guide": "Mostra le informazioni di base del server: nome, proprietario, numero di membri/canali, ecc.\nUso: {prefix}serverinfo\nEsempio: {prefix}serverinfo"
 }

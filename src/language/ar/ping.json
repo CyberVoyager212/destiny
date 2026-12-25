@@ -7,5 +7,5 @@
   "client_latency": "زمن وصول العميل",
   "footer": "تم الطلب بواسطة: {user}",
   "error_generic": "**{user}**، لا يمكن قياس ping~ 😢 يرجى التحلي بالصبر!",
-  "command_guide": "قياس زمن استجابة API البوت والعميل: {prefix}ping."
+  "command_guide": "يقيس زمن استجابة API للبوت ووقت ذهاب الرسالة وإيابها مع رموز إشارة.\nالاستخدام: {prefix}ping\nمثال: {prefix}ping"
 }

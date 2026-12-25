@@ -4,6 +4,6 @@
   "embed_title": "Activité des messages par heure",
   "footer": "Analysé par {user}",
   "error_generic": "{user}, une erreur s'est produite : {error}",
-  "command_guide": "Analyse l'activité des messages du serveur et affiche les tendances. Exemple : {prefix}trendanalysis",
-  "command_description": "Analyse l’activité des messages sur le serveur."
+  "command_guide": "Analyse l'activité des messages du serveur sous forme de graphique horaire à partir des messages enregistrés.\nUtilisation : {prefix}trendanalysis\nExemple : {prefix}trendanalysis",
+  "command_description": "Analyse l'activité des messages dans le serveur."
 }

@@ -9,6 +9,6 @@
   "success_leave": "Le bot a quitté le salon vocal.",
   "error_leave": "Impossible de quitter le salon vocal.",
   "error_generic": "Une erreur s'est produite : {error}",
-  "command_guide": "Gère la connexion vocale persistante : join connecte le bot au salon vocal, leave déconnecte, status affiche l'état.\nExemple : {prefix}voice join",
+  "command_guide": "Connexion vocale persistante du bot.\n• {prefix}voice join — connecte le bot à votre salon vocal actuel.\n• {prefix}voice leave — déconnecte le bot.\n• {prefix}voice status — affiche l'état de la connexion.\nExemple : {prefix}voice join",
   "command_description": "Système persistant de connexion aux salons vocaux."
 }

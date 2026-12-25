@@ -20,5 +20,5 @@
   "error_outgoing_not_found": "未找到告别频道~",
   "success_setup": "欢迎与告别系统设置成功~",
   "error_save": "保存设置时出错！",
-  "command_guide": "打开菜单配置欢迎与告别系统：{prefix}welcomegoodbye，可设置频道、消息内容与开关。"
+  "command_guide": "用法：{prefix}welcomegoodbye — 打开设置菜单，含“设置系统”和“禁用”按钮（5分钟内有效）。\n设置：点击“设置系统”，然后发送一条消息，格式为：\n<#欢迎频道> ; <#离开频道> ; 进场消息 ; 离开消息 [; otorol 类型 @角色] [; otoisim 类型 名字]\notorol/otoisim 的类型为：kullanıcı（用户）和 bot，可写多个 otorol 块。\n消息占位符：$etiket=提及，$sayı=成员数，$katılım=加入日期（仅进场），$davet=邀请人（仅进场；使用后自动开启邀请追踪）。\n消息开头写 $embed;标题 可将消息转为该标题的嵌入消息。\n示例：{prefix}welcomegoodbye → 点“设置”→ #welcome ; #goodbye ; 欢迎回来 $etiket！你是第 $sayı 位 ; 再见 $etiket ; otorol kullanıcı @成员 ; otoisim bot 新人"
 }

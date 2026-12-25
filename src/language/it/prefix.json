@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` è già nell'elenco dei prefissi attivi~ :c",
   "success_add": "`{prefix}` aggiunto come prefisso! ✨\n📋 **Prefissi attivi:** {all}\n> Puoi vedere i comandi con `{prefix}help` o `{default}help`~",
   "error_generic": "Si è verificato un errore durante l'impostazione del prefisso~ 😢",
-  "command_guide": "Usa `{prefix}prefix [new|remove|reset]` per aggiungere, rimuovere o resettare i prefissi personalizzati del server."
+  "command_guide": "Prefissi personalizzati del server.\n• {prefix}prefix — elenca i prefissi attivi; {prefix}prefix ! — aggiunge un prefisso (max 5 caratteri).\n• remove <!> — rimuove un prefisso (quello predefinito è protetto); reset — torna al prefisso predefinito.\nEsempio: {prefix}prefix new !"
 }

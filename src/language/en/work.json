@@ -14,5 +14,5 @@
   "job_surveyor": "Surveyor",
   "job_translator": "Translator",
   "command_description": "Work to earn money.",
-  "command_guide": "Usage: {prefix}work. Example: {prefix}work — work to earn a random amount of money."
+  "command_guide": "Works a random job to earn money; has a 60-second cooldown and VIPs earn more.\nUsage: {prefix}work\nExample: {prefix}work"
 }

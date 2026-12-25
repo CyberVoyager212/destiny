@@ -31,5 +31,5 @@
   "err_invalid_sub": "❌ | **{user}**، أمر فرعي غير صالح! استخدم `add` أو `delete` أو `list` qwq~",
   "unknown": "غير معروف",
   "command_description": "إضافة أو حذف أو سرد الرسائل المثبتة في القنوات.",
-  "command_guide": "إدارة الرسائل المثبتة: {prefix}stickymessage <add|delete|list>؛ add للإضافة وdelete للحذف وlist للعرض."
+  "command_guide": "الاستخدام: {prefix}stickymessage <add|delete|list>.\n• add — تفاعلي: يسأل البوت عن القناة والنوع (عادي/embed/webhook) والمحتوى؛ اكتب \"geç\"/\"skip\" لتخطي الاختياري. أو بسطر واحد: {prefix}stickymessage add #قناة ; نوع ; ...\n• delete — حذف الرسالة المثبتة في القناة الحالية (تفاعلي).\n• list — قائمة الرسائل المثبتة في السيرفر.\nيعيد البوت إرسال الرسالة المثبتة عند كل رسالة جديدة في القناة.\nمثال: {prefix}stickymessage add — ثم أجب؛ أو {prefix}stickymessage list"
 }

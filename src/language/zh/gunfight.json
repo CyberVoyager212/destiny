@@ -11,5 +11,5 @@
   "type_fast": "**快点！写“{word}”！**",
   "no_winner": "**没有人获胜！**",
   "winner": "**获胜者：{winner}！**",
-  "command_guide": "与指定用户决斗：{prefix}gunfight [@用户]，不填则随机匹配。"
+  "command_guide": "与指定用户决斗。\n{prefix}gunfight [@用户]，不填则随机匹配。\n例如 {prefix}gunfight @用户。"
 }

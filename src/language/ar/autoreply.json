@@ -26,5 +26,5 @@
   "l_title_field": "العنوان",
   "err_invalid_sub": "❌ | **{user}**، أمر فرعي غير صالح! الاستخدام: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "إدارة نظام الرد التلقائي.",
-  "command_guide": "إدارة الردود التلقائية: {prefix}autoreply add <الكلمة> <الرد> للإضافة، delete للحذف، list للعرض، help للمساعدة."
+  "command_guide": "الاستخدام: {prefix}autoreply <add|delete|list|help>.\nالإضافة: {prefix}autoreply add <مُشغّل> ; <رد> ; <إمبد 0/1> ; <تطابق_تام 0/1> ; [عنوان] ; [خيارات]\n• embed=1 يجعل الرد إمبداً (العنوان إجباري حينها)؛ exact=1 للتطابق التام فقط، 0 للاحتواء.\n• الخيارات بفواصل: mention (منشن الكاتب)، delete (حذف الرسالة)، dm، webhook، typing، ephemeral، ephemeralSec=5.\n{prefix}autoreply delete <مُشغّل> للحذف؛ {prefix}autoreply list للقائمة؛ {prefix}autoreply help لمساعدة مفصلة.\nمثال: {prefix}autoreply add مرحبا ; أهلاً! ; 0 ; 1 ; mention,delete"
 }

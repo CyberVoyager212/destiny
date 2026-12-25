@@ -3,5 +3,5 @@
   "error_no_user": "**{user}**, veuillez identifier l'utilisateur pour qu'il se fasse passer pour ! >>///<",
   "error_no_message": "**{user}**, on dirait que tu as oublié d'écrire le message~ qwq",
   "error_generic": "Huuu~ une erreur s'est produite **{user}** :c Veuillez réessayer !",
-  "command_guide": "Envoie un message au nom de l'utilisateur indiqué.\nExemple : {prefix}impersonate @user Texte du message"
+  "command_guide": "Envoie un message qui semble écrit par l'utilisateur mentionné (webhook), puis supprime votre commande.\nUtilisation : {prefix}impersonate @user <message>\nNécessite Administrateur. Exemple : {prefix}impersonate @Alice bonjour tout le monde"
 }

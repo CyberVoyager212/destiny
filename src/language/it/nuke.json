@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, il canale viene cancellato... sii paziente~ >w<",
   "success_message": "# **Nunked da {username}** 🎉✨\nIl canale è stato completamente cancellato~",
   "error_generic": "**{user}**, uff! Si è verificato un problema nel bombardare il canale... riprova >.<",
-  "command_guide": "Esegui `{prefix}nuke` per eliminare tutti i messaggi e resettare il canale (solo admin)."
+  "command_guide": "Nukea il canale: lo clona, elimina l'originale (tutti i messaggi spariscono) con le stesse impostazioni.\nUso: {prefix}nuke\nRichiede Gestisci canali. Esempio: {prefix}nuke"
 }

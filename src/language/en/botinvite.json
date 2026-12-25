@@ -8,5 +8,5 @@
   "error_dm_closed_description": "**{username}**, I can't send you a DM!\n\n⚙️ **Solution:** Open DMs from server settings:\n> Server → Privacy Settings → \"Allow direct messages from server members\" ✅",
   "error_generic_title": "Error Occurred",
   "error_generic_description": "⚠️ An error occurred while sending the invite link!\n\nPlease try again later.",
-  "command_guide": "Usage: {prefix}botinvite. Example: {prefix}botinvite — get the invite link to add the bot to your server."
+  "command_guide": "Sends the bot's invite link so you can add it to your server.\nUsage: {prefix}botinvite"
 }

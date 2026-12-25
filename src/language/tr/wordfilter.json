@@ -20,5 +20,5 @@
   "list_footer": "Toplam: {count} kelime",
   "list_note": "İlk {limit} kelime gösteriliyor.",
   "error_generic": "Komut çalıştırılırken bir hata oluştu~",
-  "command_guide": "Kullanım: {prefix}wordfilter. Örnek: {prefix}wordfilter — açılan menüden filtrelenecek kelimeleri ve ayarları yönetirsiniz."
+  "command_guide": "{prefix}wordfilter yasaklı kelime filtresinin menüsünü açar (5 dk). Butonlar: Kelime Ekle, Kelime Sil, Liste.\n• Ekle: sohbete kelimeyi yazın (küçük harfe çevrilir, en fazla 200 karakter, tekrar eklenemez).\n• Sil: listeden kaldırılacak kelimeyi yazın.\n• Liste: sunucudaki tüm yasaklı kelimeleri gösterir (ephemeral, ilk 25).\nYasaklı kelimeleri içeren mesajlar otomatik olarak filtreye takılır."
 }

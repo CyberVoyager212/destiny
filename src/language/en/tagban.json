@@ -17,5 +17,5 @@
   "type_user": "user",
   "type_role": "role",
   "list_total": "Total: {count}",
-  "command_guide": "Usage: {prefix}tagban. Example: {prefix}tagban — manage tag-ban settings for users and roles from the menu."
+  "command_guide": "{prefix}tagban opens the tag-ban menu (5 min). Press 'Ban' and send @user or @role in chat — anyone posting with that tag/ID gets blocked. 'Unban' reverses it the same way. 'List' shows all banned users and roles (ephemeral). Example: {prefix}tagban → Ban → @Spambot"
 }

@@ -24,5 +24,5 @@
   "success_hidden": "Kanal ausgeblendet 🔒",
   "success_visible": "Kanal sichtbar gemacht 🔓",
   "error_invalid_subcommand": "Gültige Unterbefehle: „add“, „remove“, „list“, „manage“, „lock“, „slowmode“, „hide“, „show“.",
-  "command_guide": "Verwaltet Kanäle: add, remove und list erstellen/listen/entfernen Kanäle, manage setzt Rollenberechtigungen (view/send/manage oder noview/nosend/nomanage), lock/unlock sperrt die Schreibrechte, slowmode setzt die Wartezeit, hide/show blendet den Kanal ein oder aus.\nBeispiel: {prefix}channel slowmode 10"
+  "command_guide": "{prefix}channel <unterbefehl> — Kanalverwaltung (braucht MANAGE_CHANNELS):\n• add <name1> <name2>… : erstellt Textkanäle.\n• remove #kanal… : löscht Kanäle.\n• list : listet sichtbare Kanäle als Kategoriebaum.\n• manage #kanal <view|noview|send|nosend|manage|nomange> @rolle… : erteilt/verweigert eine Berechtigung für Rollen. Das 'no'-Präfix VERWEIGERT: noview=sichtbar nein, nosend=kein Schreiben, nomange=kein Verwalten. Beispiel: {prefix}channel manage #general nosend @NeuesMitglied\n• lock|unlock [#kanal] : sperrt/entsperrt das Schreiben für alle Nicht-Admin-Rollen (Standard: aktueller Kanal).\n• slowmode <sekunden> : Slowmode 0-21600 im AKTUELLEN Kanal (0=aus).\n• hide / show : blendet den aktuellen Kanal für @everyone ein/aus."
 }

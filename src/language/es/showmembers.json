@@ -3,6 +3,6 @@
   "error_no_members": "No se encontraron miembros en el servidor~ :c",
   "success": "¡Total **{count} miembros encontrados**!\nPuedes descargar los miembros del servidor como .txt a continuación ✨",
   "error_generic": "**{user}**, ¡uf! Ocurrió un error al reclutar miembros~ :c",
-  "command_guide": "Lista los tags e IDs de todos los miembros del servidor. Ejemplo: {prefix}showmembers",
-  "command_description": "Lista todos los nombres e IDs de los miembros."
+  "command_guide": "Lista todas las etiquetas e IDs de los miembros (requiere permiso de auditoría).\nUso: {prefix}showmembers\nEjemplo: {prefix}showmembers",
+  "command_description": "Lista las etiquetas y IDs de todos los miembros."
 }

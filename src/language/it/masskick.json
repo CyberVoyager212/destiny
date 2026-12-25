@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, se non mi dici chi buttare via, rimango a guardare... :<",
   "success_message": "**{user}**, transazione completata!\n👢 **Lanciato con successo:** {success} persone\n{error_emoji} **Quelli falliti:** {failed} persona ~ Penso che si siano rivelati un po' scontrosi :c",
   "kick_reason": "Smaltimento di massa - Autorizzato: {moderator}",
-  "command_guide": "Admin: usa `{prefix}masskick @user1 @user2 ...` per espellere più utenti contemporaneamente."
+  "command_guide": "Espelle in blocco tutti gli utenti menzionati dal server.\nUso: {prefix}masskick @utente1 @utente2 ...\nEsempio: {prefix}masskick @utente1 @utente2"
 }

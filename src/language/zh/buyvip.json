@@ -17,5 +17,5 @@
   "error_generic_title": "发生错误",
   "error_generic": "⚠️发送VIP信息时出错！\n\n请稍后重试。",
   "command_description": "提供支持服务器邀请与 VIP 购买说明。",
-  "command_guide": "查看 VIP 购买说明与支持服务器邀请：{prefix}buyvip。"
+  "command_guide": "通过私信发送 VIP 权益和购买说明。\n用法：{prefix}buyvip"
 }

@@ -9,6 +9,6 @@
   "success_leave": "El bot abandonó el canal de voz.",
   "error_leave": "No se pudo abandonar el canal de voz.",
   "error_generic": "Ocurrió un error: {error}",
-  "command_guide": "Gestiona la unión persistente a voz: join conecta el bot al canal de voz, leave desconecta, status muestra el estado.\nEjemplo: {prefix}voice join",
+  "command_guide": "Conexión de voz persistente del bot.\n• {prefix}voice join — conecta el bot a tu canal de voz actual.\n• {prefix}voice leave — desconecta el bot.\n• {prefix}voice status — muestra el estado de la conexión.\nEjemplo: {prefix}voice join",
   "command_description": "Sistema persistente de unión a canales de voz."
 }

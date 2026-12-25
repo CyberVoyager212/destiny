@@ -14,5 +14,5 @@
   "log_reason": "**📝 Причина:** {reason}",
   "reason_none": "Причина не указана",
   "embed_expires": "⏱️ Меню истекает: {timestamp}",
-  "command_guide": "Run `{prefix}auditlog` to view the last 50 server audit log actions."
+  "command_guide": "Показывает последние 50 записей журнала аудита в интерактивном меню.\nИспользование: {prefix}auditlog\nТребуется право VIEW_AUDIT_LOG."
 }

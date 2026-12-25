@@ -7,5 +7,5 @@
   "current_weather": "**Текущий:** `{temp}°C` 💨 `{wind}км/ч {dir}`",
   "forecast_title": "📅 Прогноз на 7 дней",
   "embed_footer": "Запрошено: {requester}• Open-Meteo",
-  "command_guide": "Run `{prefix}weather <city>` to see a 7-day forecast."
+  "command_guide": "Показывает прогноз погоды на 7 дней с иконками и направлением ветра.\nИспользование: {prefix}weather <город>\nПример: {prefix}weather Москва"
 }

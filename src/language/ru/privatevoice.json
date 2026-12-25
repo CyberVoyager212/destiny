@@ -15,5 +15,5 @@
   "listen_not_found": "❌ Голосовой канал с таким именем или идентификатором не найден.",
   "listen_success": "✅ Частный голосовой концентратор настроен на {channel}!",
   "command_description": "Private voice channels.",
-  "command_guide": "Use `{prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name]` — e.g. `{prefix}privatevoice setup` creates the join-to-create hub."
+  "command_guide": "Использование: {prefix}privatevoice <create|delete|listen|setup> [имя_хаба] [имя_категории].\n• setup — создать хаб-канал и категорию и привязать систему.\n• create — создать хаб в категории (если есть — ошибка).\n• listen <ID|имя канала> — привязать существующий голосовой канал как хаб.\n• delete — удалить хаб и привязку.\nИмена можно не указывать — будут стандартные. При входе в хаб бот создаёт личный голосовой канал.\nПример: {prefix}privatevoice setup Private - Voice ; или {prefix}privatevoice listen 123456789012345678"
 }

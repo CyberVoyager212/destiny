@@ -6,5 +6,5 @@
   "success_title": "Добавлены смайлики!",
   "success_description": "Эмодзи успешно добавлен на сервер!\n**Имя:** {name}[Предварительный просмотр]({link})",
   "error_failed": "Произошла ошибка при добавлении смайлов! Возможно, слоты заполнены, ссылка недействительна или размер файла слишком велик. 😵",
-  "command_guide": "Use `{prefix}addemoji <emoji/link> [name]` — paste an emoji or image link, optionally with a custom name."
+  "command_guide": "Добавляет пользовательский эмодзи на сервер.\nИспользование: {prefix}addemoji <эмодзи или ссылка> [имя]\nПример: {prefix}addemoji https://.../emoji.png cool_emoji"
 }

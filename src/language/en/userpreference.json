@@ -37,5 +37,7 @@
   "error_cancelled": "Cancelled.",
   "error_already_disabled": "`{cmd}` is already disabled for you.",
   "error_not_disabled": "`{cmd}` is not disabled — nothing to enable.",
-  "error_prefix_invalid": "Invalid prefix! Max 5 characters, no spaces. Send `reset` to restore the default."
+  "error_prefix_invalid": "Invalid prefix! Max 5 characters, no spaces. Send `reset` to restore the default.",
+  "command_description": "Personalize your command experience: rename commands, set your own prefix, or disable/enable commands for yourself.",
+  "command_guide": "Opens a personal settings menu (valid for 5 minutes) with buttons:\n🔤 Rename — pick a command and give it a new name (the old name keeps working)\n🔣 Prefix — set your own prefix (commands then run like {prefix}help) or reset it\n🚫 Disable — turn commands off for yourself only\n✅ Enable — re-enable commands for yourself\nPlus 🔄 Refresh and ❌ Close. Old command names still work after a rename."
 }

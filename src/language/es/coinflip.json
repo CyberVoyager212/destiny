@@ -9,5 +9,5 @@
   "heads": "ESCRIBIENDO",
   "tails": "cabezas",
   "command_description": "Apuesta a cara o cruz en el lanzamiento de moneda.",
-  "command_guide": "Apuesta dinero a cara o cruz en el lanzamiento de moneda.\nEjemplo: {prefix}coinflip heads 100"
+  "command_guide": "Apuesta monedas al cara o cruz.\nUso: {prefix}coinflip <heads|tails|amount> [amount]\nEjemplo: {prefix}coinflip heads 100 o {prefix}coinflip 50 — solo cantidad = lado aleatorio."
 }

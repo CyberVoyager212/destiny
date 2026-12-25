@@ -27,5 +27,5 @@
   "system_uptime_format": "{minutes} dk",
   "footer": "İsteyen: {username}",
   "error_generic": "Bot bilgileri alınırken bir sorun çıktı 😢 Lütfen daha sonra tekrar dene~",
-  "command_guide": "Kullanım: {prefix}botinfo. Örnek: {prefix}botinfo — sürüm, istatistikler ve botun çalışma durumunu gösterir."
+  "command_guide": "Bot hakkında ayrıntılı bilgi gösterir: çalışma süresi, sunucu, kullanıcı, ping, bellek ve daha fazlası.\nKullanım: {prefix}botinfo"
 }

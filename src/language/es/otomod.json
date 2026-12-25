@@ -85,6 +85,6 @@
   "error_generic": "Error: {error}",
   "error_unknown": "Error desconocido",
   "panel_expired": "Panel expirado. Vuelve a ejecutar el comando para reabrirlo.",
-  "command_guide": "Abre el panel de automoderación: activa o desactiva la función y configura cada opción mediante los botones.\nEjemplo: {prefix}automod",
+  "command_guide": "Abre el panel de automoderación (caduca a los 5 min).\n• Botones Activar/Desactivar para todo el sistema.\n• Menú desplegable: elige una función (profanity, antispam, antiinvite, antilink, massmention, anticaps, repeated, antiattachment, emojiSpam, minAccountAge) y luego Configurar para ajustar umbrales y sanción (delete/mute/kick).\n• Palabras prohibidas: add/remove/list <palabra>. Ignorados: addrole/removerole @rol, addchan/removechan #canal.\n• Restablecer borra la config; puedes importar/exportar un JSON.\nEjemplo: {prefix}automod",
   "command_description": "Gestiona la configuración de automoderación del servidor mediante un panel avanzado."
 }

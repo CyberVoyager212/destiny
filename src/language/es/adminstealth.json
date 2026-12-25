@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "¡Tu tiempo de sigilo ha terminado pero mi rango de rol no es suficiente para restaurar tus roles (Error de jerarquía)! 😵",
   "success_restored": "Modo sigilo finalizado~ ¡roles restaurados! >_<",
   "error_restore_failed": "El modo sigilo finalizó pero no se pudieron restaurar los roles debido a un error desconocido~ uwu 😵",
-  "command_guide": "Pone a los admins en modo sigilo: los canales se ocultan y los roles originales se restauran al terminar la duración. Ejemplo: {prefix}adminstealth 1h"
+  "command_guide": "Te pone en modo sigilo: los canales se vuelven invisibles para otros y tus roles se restauran al terminar.\nUso: {prefix}adminstealth [duración]\nEjemplo: {prefix}adminstealth 30m o {prefix}stealth 1h — duración como 20s, 5m, 2h."
 }

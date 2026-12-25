@@ -22,5 +22,5 @@
   "list_title": "{user} Rolleri",
   "err_invalid_sub": "Geçerli alt komutlar: `add`, `give`, `remove`, `create`, `edit`, `list`",
   "command_description": "Rol yönetimi komutları.",
-  "command_guide": "Kullanım: {prefix}role <add|remove|delete|create|edit|list> [argümanlar]. Örnek: {prefix}role add @kullanıcı @VIP — kullanıcıya rol verir."
+  "command_guide": "{prefix}role <add|remove|delete|create|edit|list> — rol yönetimi.\n• add @üye @rol… : üyeye rol verir. • remove @üye @rol… : rol alır. • delete @rol… : rol(ler)i sunucudan siler. • create <isim> [renk] [izin1,izin2] : rol oluşturur (izinler virgülle, örn: ManageMessages,KickMembers). • edit @rol [renk] [izinler] : rolü düzenler. • list [@üye] : üyenin rollerini listeler (varsayılan siz). Örnek: {prefix}role add @Ahmet @VIP"
 }

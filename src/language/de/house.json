@@ -28,6 +28,6 @@
   "table_rent": "Miete: **{amount}** {emoji}/Tag",
   "table_field_title": "Haus #{id}",
   "table_field_body": "📍 Stadt: **{city}**\n📐 Größe: **{size} m²**\n🏗️ Alter: **{age} Jahre**\n💵 Kaufpreis: **{purchase}** {purchaseEmoji}\n📊 Status: **{status}**\n{rentLine}",
-  "command_guide": "Hausverwaltung. Nutze buy zum Kaufen, list als Tabelle, rent zum Vermieten, rentaccept/rentreject für Angebote, collect für Miete, sell/sellaccept/sellreject zum Verkaufen.\nBeispiel: {prefix}house list",
+  "command_guide": "{prefix}house <aktion> [parameter] — Haus-Wirtschaft (jeder Nutzer besitzt eigene Häuser):\n• buy <m²> <stadt> <alter> : kauft ein Haus; Preis hängt von Größe × Stadt-Multiplikator − Alter ab (z. B. {prefix}house buy 120 İstanbul 5).\n• list : listet deine Häuser mit IDs (Alias: tablo).\n• rent <id> : erzeugt ein Mietangebot → rentaccept <id> nimmt an / rentreject <id> verlangt ein neues Angebot.\n• collect <id> : kassiert Mieteinnahmen (eine vereinbarte Miete pro vollem vergangenem Tag; 1×/Tag).\n• sell <id> : erzeugt ein Verkaufsangebot → sellaccept <id> verkauft das Haus (Geld rein, Haus weg) / sellreject <id> verlangt ein neues Angebot.\nTürkische Aliase funktionieren auch: kiraya, kiracikabul, kirayareddet, kiratopla, sat, satkabul, satreddet. Beispiel: {prefix}house rent 123",
   "command_description": "Kauft, vermietet, kassiert Miete oder verkauft Häuser."
 }

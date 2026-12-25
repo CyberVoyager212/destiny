@@ -17,5 +17,5 @@
   "recommend_description": "今天你的幸运动漫：**{anime}** ✨",
   "recommend_footer": "{botName}|泳池里你没看过的动漫：{remaining}",
   "error_generic": "提出建议时出现技术错误~ 😢",
-  "command_guide": "随机推荐一部动漫：{prefix}animerecommend；不喜欢时可用 {prefix}animerecommend remove 移除推荐。"
+  "command_guide": "从服务器池中推荐动漫。\n用法：{prefix}animerecommend [remove]\n示例：{prefix}animerecommend remove — 删除推荐频道/系统。"
 }

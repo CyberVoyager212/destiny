@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "Deine Stealth-Dauer ist abgelaufen, aber mein Rollenrang reicht nicht aus, um deine Rollen wiederherzustellen (Hierarchiefehler)! 😵",
   "success_restored": "Stealth-Modus beendet~ Rollen wiederhergestellt! >_<",
   "error_restore_failed": "Stealth-Modus beendet, aber die Rollen konnten aufgrund eines unbekannten Fehlers nicht wiederhergestellt werden~ uwu 😵",
-  "command_guide": "Versetzt Admins in den Stealth-Modus: Kanäle werden unsichtbar und die ursprünglichen Rollen werden nach Ablauf der Dauer wiederhergestellt. Beispiel: {prefix}adminstealth 1h"
+  "command_guide": "Versetzt dich in den Tarnmodus: Kanäle werden für andere unsichtbar und deine Rollen werden nach Ablauf wiederhergestellt.\nVerwendung: {prefix}adminstealth [Dauer]\nBeispiel: {prefix}adminstealth 30m oder {prefix}stealth 1h — Dauer wie 20s, 5m, 2h."
 }

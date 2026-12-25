@@ -4,5 +4,5 @@
   "success": "共找到 **{count} 成员**！\n您可以将服务器的成员下载为下面的.txt ✨",
   "error_generic": "**{user}**，呃！招募会员时出错~:c",
   "command_description": "列出所有成员标签与 ID 信息。",
-  "command_guide": "列出服务器所有成员的标签与 ID：{prefix}showmembers。"
+  "command_guide": "列出所有成员的标签与 ID（需要审计日志权限）。\n用法：{prefix}showmembers\n示例：{prefix}showmembers"
 }

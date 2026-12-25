@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "Время режима невидимости истекло, но мой ранг роли недостаточен для восстановления твоих ролей (Ошибка иерархии)! 😵",
   "success_restored": "Режим невидимости завершён~ роли восстановлены! >_<",
   "error_restore_failed": "Режим невидимости завершён, но роли не удалось восстановить из-за неизвестной ошибки~ uwu 😵",
-  "command_guide": "Run `{prefix}adminstealth [duration]` to hide channels and restore roles automatically when the time ends."
+  "command_guide": "Включает режим невидимости: каналы становятся скрыты для других, а роли восстанавливаются по истечении времени.\nИспользование: {prefix}adminstealth [длительность]\nПример: {prefix}adminstealth 30m или {prefix}stealth 1h — длительность вида 20s, 5m, 2h."
 }

@@ -26,5 +26,5 @@
   "l_title_field": "Titre",
   "err_invalid_sub": "❌ | **{user}**, sous-commande invalide ! Utilisation : `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Gère les réponses automatiques aux messages.",
-  "command_guide": "Gère les réponses automatiques. Utilisez les sous-commandes add, delete, list et help avec les arguments requis.\nExemple : {prefix}autoreply add bonjour Salut !"
+  "command_guide": "Réponses automatiques.\nFormat : {prefix}autoreply add <déclencheur> ; <réponse> ; <embed:0/1> ; <exact/partiel:0/1> ; [titre] ; [options]\n• delete <déclencheur> — supprimer ; list — afficher ; help — aide détaillée.\nExemple : {prefix}autoreply add bonjour Salut ! ; 0 ; 1"
 }

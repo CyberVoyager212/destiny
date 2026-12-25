@@ -6,5 +6,5 @@
   "error_dm_closed": "**{user}**, beim Abrufen der Karte ist ein Fehler aufgetreten~ :c\n> Ihre DM-Box ist möglicherweise geschlossen!",
   "dm_map_message": "Karte für **{location}** 🗺️",
   "success_sent": "**{user}**, Karte an deine DM gesendet~ 📬✨",
-  "command_guide": "Sendet per DM ein Kartenbild des angegebenen Ortes.\nBeispiel: {prefix}map Berlin"
+  "command_guide": "Sendet einen Screenshot der Karte eines Ortes (OpenStreetMap) direkt in deine DMs.\nVerwendung: {prefix}map <Ort>\nBeispiel: {prefix}map Berlin"
 }

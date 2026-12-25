@@ -14,5 +14,5 @@
   "job_surveyor": "Anketör",
   "job_translator": "Çevirmen",
   "command_description": "Para kazanmak için çalışırsınız.",
-  "command_guide": "Kullanım: {prefix}work. Örnek: {prefix}work — çalışarak rastgele miktarda para kazanırsınız."
+  "command_guide": "Rastgele bir iş yaparak para kazanırsın; 60 saniye bekleme süresi var ve VIP'ler daha çok kazanır.\nKullanım: {prefix}work\nÖrnek: {prefix}work"
 }

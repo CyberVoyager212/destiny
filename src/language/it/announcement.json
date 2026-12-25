@@ -7,5 +7,5 @@
   "embed_footer": "Annuncio pubblicato da: {sender}",
   "error_send": "**{user}**, si è verificato un errore durante l'invio del messaggio di annuncio~ Riprova :c",
   "dm_title": "📢 **ANNUNCIO**",
-  "command_guide": "Usa `{prefix}announcement <message>` per inviare un DM a tutti i membri nella loro lingua preferita."
+  "command_guide": "Invia un annuncio in DM a tutti i membri del server (tranne i bot), con intestazione nella loro lingua preferita. Solo admin.\nEsempio: {prefix}announcement Manutenzione domenica dalle 3 alle 5"
 }

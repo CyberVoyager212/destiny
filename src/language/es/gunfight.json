@@ -11,5 +11,5 @@
   "type_fast": "** ¡SEA RÁPIDO! ESCRIBE `{word}`!**",
   "no_winner": "**¡Nadie ganó!**",
   "winner": "**Ganador: ¡{winner}!**",
-  "command_guide": "Desafía al usuario indicado a un duelo. Ejemplo: {prefix}gunfight @user"
+  "command_guide": "Inicia un duelo de escritura con un usuario. Debe responder 'evet/yes' para aceptar; luego gana quien escriba primero la palabra mostrada.\nUso: {prefix}gunfight [@usuario]\nEjemplo: {prefix}gunfight @Ana"
 }

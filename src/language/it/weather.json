@@ -1,5 +1,5 @@
 {
-  "command_description": "Mostra le previsioni del tempo per 7 giorni",
+  "command_description": "Mostra le previsioni meteo a 7 giorni.",
   "error_no_city": "**{user}**, inserisci il nome di una città~ :c",
   "error_city_notfound": "**{user}**, città \"{city}\" non trovata~ :c",
   "error_fetch": "**{user}**, si è verificato un problema nel ricevere le previsioni del tempo~ :c",
@@ -7,5 +7,5 @@
   "current_weather": "**Corrente:** `{temp}°C` 💨 `{wind}km/h {dir}`",
   "forecast_title": "📅 Previsioni a 7 giorni",
   "embed_footer": "Richiesto da: {requester}• Open-Meteo",
-  "command_guide": "Esegui `{prefix}weather <città>` per vedere le previsioni di 7 giorni."
+  "command_guide": "Mostra le previsioni meteo a 7 giorni con icone e direzione del vento.\nUso: {prefix}weather <città>\nEsempio: {prefix}weather Roma"
 }

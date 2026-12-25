@@ -3,5 +3,5 @@
   "error_no_user": "**{user}**, lütfen taklit edilecek kullanıcıyı etiketle! >///<",
   "error_no_message": "**{user}**, mesajı yazmayı unutmuşsun gibi~ qwq",
   "error_generic": "Huuu~ bir hata oluştu **{user}** :c Lütfen tekrar dene!",
-  "command_guide": "Kullanım: {prefix}impersonate @kullanıcı <mesaj>. Örnek: {prefix}impersonate @Ahmet merhaba — mesaj o kullanıcı gibi görünür."
+  "command_guide": "Mesajı bahsedilen kullanıcı adına (webhook ile) gönderir, komut mesajınızı siler.\nKullanım: {prefix}impersonate @kullanıcı <mesaj>\nYönetici izni gerekir. Örnek: {prefix}impersonate @Ahmet herkese merhaba"
 }

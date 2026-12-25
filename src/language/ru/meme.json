@@ -2,5 +2,5 @@
   "command_description": "Публикует случайный мем",
   "error_no_meme": "**{user}**, я не смог найти мем~ можешь попробовать еще раз через некоторое время? :с",
   "error_fetch": "**{user}**, ааа~ что-то пошло не так, когда принес синицу :c",
-  "command_guide": "Run `{prefix}meme` to get a random meme image."
+  "command_guide": "Отправляет случайный мем из интернета.\nИспользование: {prefix}meme\nПример: {prefix}meme"
 }

@@ -29,5 +29,5 @@
   "table_field_title": "房屋 #{id}",
   "table_field_body": "📍 城市：**{city}**\n📐 面积：**{size} m²**\n🏗️ 房龄：**{age} 年**\n💵 购买价格：**{purchase}** {purchaseEmoji}\n📊 状态：**{status}**\n{rentLine}",
   "command_description": "购买、出租、收租或出售房子。",
-  "command_guide": "房产系统：{prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject> [参数]，buy 买房、rent 出租、collect 收租、sell 卖房，list 查看房产表。"
+  "command_guide": "用法：{prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject> [参数]。\n• buy <面积> <城市> <房龄> — 购买房屋。价格=面积×2000×城市系数−房龄×1000（最低5000）；已有房屋时+25%。城市为土耳其城市名（Istanbul、Ankara、Izmir等）。\n• list（别名 table/tablo）— 显示你的房屋列表及ID。\n• rent <ID> — 出租（机器人报价）；rentaccept <ID>/rentreject <ID> 接受/拒绝（拒绝重新报价）。\n• collect <ID> — 收租金（每日至多一次）。\n• sell <ID> 出售；sellaccept <ID>/sellreject <ID> 接受/拒绝售价。\n示例：{prefix}house buy 120 Istanbul 5 ; 再用 {prefix}house list 查看房屋ID"
 }

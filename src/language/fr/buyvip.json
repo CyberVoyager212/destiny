@@ -17,5 +17,5 @@
   "error_generic_title": "Une erreur s'est produite",
   "error_generic": "⚠️ Une erreur s'est produite lors de l'envoi des informations VIP !\n\nVeuillez réessayer plus tard.",
   "command_description": "Affiche l'invitation au serveur support et les instructions VIP.",
-  "command_guide": "Affiche l'invitation au serveur support et les instructions pour acheter le VIP. Exemple : {prefix}buyvip"
+  "command_guide": "Envoie les avantages VIP et les instructions d'achat en MP.\nUtilisation : {prefix}buyvip"
 }

@@ -31,5 +31,5 @@
   "list_empty": "لا توجد هبة نشطة على الخادم ~",
   "winner_label": "الفائز",
   "winners_label": "الفائزون",
-  "command_guide": "إدارة الهدايا: {prefix}giveaway <start|end|cancel|list>. لبدء هدية: {prefix}giveaway start <المدة> <عدد الفائزين> <الجائزة>، مثل {prefix}giveaway start 1h 1 VIP."
+  "command_guide": "الاستخدام: {prefix}giveaway <start|end|cancel|list>.\n• start <المدة> <عدد_الفائزين> <الجائزة...> — المدة بصيغة 30s أو 10m أو 2h أو 7d. المشاركة بتفاعل 🎉.\n• end <معرف_الرسالة> — إنهاء مبكر وسحب الفائزين.\n• cancel <معرف_الرسالة> — إلغاء وحذف السحب.\n• list — قائمة السحوبات الجارية والمنتهية.\nالمعرف يظهر في رد start والقائمة.\nمثال: {prefix}giveaway start 2h 1 رتبة VIP ; {prefix}giveaway list"
 }

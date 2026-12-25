@@ -13,5 +13,5 @@
   "reset_user_field": "Benutzer",
   "reset_balance_field": "Neue Balance",
   "error_invalid_subcommand": "Gültige Unterbefehle: „add“, „remove“, „set“, „reset“.",
-  "command_guide": "Admin-Verwaltung von Nutzer-Geld: add, remove, set oder reset mit Nutzer und Betrag.\nBeispiel: {prefix}money add @user 500"
+  "command_guide": "{prefix}money <add|remove|set|reset> @nutzer [betrag] — Admin-Geldverwaltung.\n• add @nutzer 1000 : addiert zum Guthaben. • remove @nutzer 500 : zieht ab. • set @nutzer 2500 : setzt das Guthaben direkt. • reset @nutzer : setzt es auf 0; {prefix}money reset all setzt das Guthaben aller Mitglieder auf 0. Beispiel: {prefix}money add @Max 1000"
 }

@@ -17,5 +17,5 @@
   "type_user": "kullanıcı",
   "type_role": "rol",
   "list_total": "Toplam: {count}",
-  "command_guide": "Kullanım: {prefix}tagban. Örnek: {prefix}tagban — açılan menüden etiket yasağı ayarlarını yönetirsiniz."
+  "command_guide": "{prefix}tagban etiket (tag) yasağı menüsünü açar (5 dk). 'Yasakla' butonuna basıp sohbete @kullanıcı veya @rol yazın — o kullanıcı/rolün etiketi veya ID'siyle mesaj atanlar engellenir. 'Yasağı Kaldır' aynı şekilde geri alır. 'Liste' tüm yasaklı kullanıcı ve rolleri gösterir (ephemeral). Örnek: {prefix}tagban → Yasakla → @SpamBot"
 }

@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` zaten aktif prefix listesinde~ :c",
   "success_add": "`{prefix}` prefix olarak eklendi! ✨\n📋 **Aktif prefix'ler:** {all}\n> `{prefix}help` veya `{default}help` ile komutları görebilirsin~",
   "error_generic": "Prefix ayarlanırken bir hata oluştu~ 😢",
-  "command_guide": "Kullanım: {prefix}prefix [new|remove|reset]. Örnek: {prefix}prefix new ! — yeni önek ekler; {prefix}prefix reset önekleri sıfırlar."
+  "command_guide": "{prefix}prefix [yeni-prefix | remove <prefix> | reset] — sunucuya ek prefix'ler ekler (en fazla 5 karakter; varsayılan prefix silinemez).\n• {prefix}prefix — mevcut tüm prefix'leri listeler.\n• {prefix}prefix ! — yeni bir prefix ekler (örn: {prefix}prefix .) — eski prefix'ler de çalışmaya devam eder.\n• {prefix}prefix remove ! — eklenen prefix'i kaldırır.\n• {prefix}prefix reset — tüm ek prefix'leri siler, varsayılana döner."
 }

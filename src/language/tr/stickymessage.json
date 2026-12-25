@@ -31,5 +31,5 @@
   "err_invalid_sub": "❌ | **{user}**, geçersiz alt komut! `add`, `delete` veya `list` kullanın qwq~",
   "unknown": "bilinmiyor",
   "command_description": "Kanallarda sabit mesaj ekler, siler veya listeler.",
-  "command_guide": "Kullanım: {prefix}stickymessage <add|delete|list>. Örnek: {prefix}stickymessage add Kurallarımıza uyun! — mesaj kanalda sabit olarak görünür."
+  "command_guide": "{prefix}stickymessage <add|delete|list> — kanalda sabit mesaj (yapışkan mesaj) yönetimi. Tek satırda eklemek için alanları ';' ile ayırın:\n{prefix}stickymessage add <#kanal> ; <tip> ; ... — tip: düz (metin), embed veya webhook.\n• düz: add #kanal ; düz ; <metin> [; <görsel-url>]\n• embed: add #kanal ; embed ; [başlık] ; <açıklama> [; <görsel-url>]\n• webhook: add #kanal ; webhook ; <isim> ; <düz|embed> ; ... — özel isim/avatar ve embed modu destekler.\nAlanları atlamak için 'geç' yazın. Argüman vermezseniz bot adım adım sorar (her soru 60 sn). {prefix}stickymessage delete #kanal — siler (mesaj + webhook temizlenir). {prefix}stickymessage list — tüm sabit mesajları listeler. Örnek: {prefix}stickymessage add #kurallar ; düz ; Kurallarımıza uyun!"
 }

@@ -84,5 +84,5 @@
   "label_open": "Abierto",
   "label_active": "Activo",
   "label_stopped": "Detenido",
-  "command_guide": "Abre el menú de administración del bot; usa r, s o maintenance para cada sección. Ejemplo: {prefix}botmanagement maintenance"
+  "command_guide": "Panel de control del bot solo para administradores.\nUso: {prefix}botmanagement [r|s|maintenance]\n• r — reiniciar • s — apagar (solo owner) • maintenance <status|ai|bot|command> — modo mantenimiento."
 }

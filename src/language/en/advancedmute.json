@@ -31,5 +31,5 @@
   "check_expired": "{user} mute duration has expired!",
   "check_result": "**{user}** mute ends: <t:{timestamp}:R>",
   "remove_success": "Mute system successfully removed!",
-  "command_guide": "Usage: {prefix}advancedmute [duration]. Example: {prefix}advancedmute 30m. Unauthorized users see their own mute duration; authorized users get a menu."
+  "command_guide": "Opens the advanced mute menu (mute / unmute / check time / remove system) for authorized users.\nUsage: {prefix}advancedmute [duration]\nUnauthorized: {prefix}advancedmute <duration> shows your own remaining mute time. Alias: amute."
 }

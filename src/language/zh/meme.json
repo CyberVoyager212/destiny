@@ -2,5 +2,5 @@
   "command_description": "发布一个随机表情包",
   "error_no_meme": "**{user}**，我找不到模因~你能稍后再试一次吗？ ：c",
   "error_fetch": "**{user}**，aaah~ 带来山雀时出了点问题：c",
-  "command_guide": "发送一张随机表情包：{prefix}meme。"
+  "command_guide": "发送一张随机表情包。\n例如 {prefix}meme。"
 }

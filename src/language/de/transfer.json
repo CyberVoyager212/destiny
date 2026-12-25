@@ -10,6 +10,6 @@
   "error_generic": "Es ist ein Fehler aufgetreten qwq~ Bitte versuchen Sie es erneut.",
   "btn_confirm": "Bestätigen ✅",
   "btn_cancel": "Abbrechen ❌",
-  "command_guide": "Überweist Geld an ein anderes Mitglied.\nBeispiel: {prefix}transfer @user 200",
+  "command_guide": "{prefix}transfer <mitglied> <betrag> — sendet Geld an ein anderes Mitglied. Erwähne den Nutzer oder gib die ID an. Bei aktivem Kredit ist keine Überweisung möglich; zu wenig Guthaben führt zu einem Fehler. Vor dem Senden erscheint ein Bestätigungsbutton (15 s). Beispiel: {prefix}transfer @Max 250",
   "command_description": "Überweist Geld an den angegebenen Nutzer."
 }

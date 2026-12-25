@@ -26,5 +26,5 @@
   "l_title_field": "Titolo",
   "err_invalid_sub": "❌ | **{user}**, sottocomando non valido! Utilizzo: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Auto-reply system management.",
-  "command_guide": "Usa `{prefix}autoreply <add|delete|list|help> <...>` per gestire le risposte automatiche, es. `{prefix}autoreply list`."
+  "command_guide": "Risposte automatiche.\nFormato: {prefix}autoreply add <attivatore> ; <risposta> ; <embed:0/1> ; <esatto/parziale:0/1> ; [titolo] ; [opzioni]\n• delete <attivatore> — elimina; list — mostra; help — aiuto dettagliato.\nEsempio: {prefix}autoreply add ciao Ciao! ; 0 ; 1"
 }

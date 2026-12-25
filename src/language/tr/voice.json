@@ -10,5 +10,5 @@
   "error_leave": "Ses kanalından ayrılamadı.",
   "error_generic": "Bir hata oluştu: {error}",
   "command_description": "Kalıcı sesli kanal katılım sistemi.",
-  "command_guide": "Kullanım: {prefix}voice <join|leave|status>. Örnek: {prefix}voice join — botu sesli kanala alır; {prefix}voice leave ayrılır, {prefix}voice status durumu gösterir."
+  "command_guide": "{prefix}voice <join|leave|status> — kalıcı sesli kanal bağlantısı (MANAGE_GUILD gerekir).\n• join : komutu yazan kişinin bulunduğu sesli kanala botu bağlar ve ayarı kaydeder (yeniden başlatmada da kanal korunur). Önce sesli kanala girin.\n• leave : bağlantıyı keser ve kayıtlı kanalı temizler.\n• status : botun hangi kanala bağlı olduğunu veya kapalı olduğunu gösterir. Örnek: {prefix}voice join"
 }

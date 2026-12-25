@@ -36,5 +36,5 @@
   "autoname_success": "✅ Автоматически устанавливается имя **{name}**!",
   "delete_success": "✅ Система регистрации и все созданные роли/каналы удалены.",
   "command_description": "Server registration system setup.",
-  "command_guide": "Run `{prefix}kayitsistemi` (alias `{prefix}register`) to open the registration setup menu."
+  "command_guide": "Использование: {prefix}kayitsistemi (алиасы: {prefix}registersystem, {prefix}register) — панель системы регистрации (нужны права управления сервером). Меню живёт 5 минут.\nКнопки:\n• «Настроить» — бот спросит режим: normal (обычный) или gender/cinsiyet (по полу). Создаются: роль «Незарегистрирован», скрытый канал только для неё, роль персонала; в режиме gender — ещё мужская и женская роли. Роль «Незарегистрирован» блокируется во всех каналах, кроме своего.\n• «Авто-имя» — отправьте ник/имя по умолчанию для новых участников.\n• «Удалить» — полностью удаляет созданные роли, канал и настройки.\nПример: {prefix}kayitsistemi → «Настроить» → ответьте: gender"
 }

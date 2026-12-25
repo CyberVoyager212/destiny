@@ -37,5 +37,7 @@
   "error_cancelled": "已取消。",
   "error_already_disabled": "`{cmd}` 已经为你禁用。",
   "error_not_disabled": "`{cmd}` 未被禁用——无需启用。",
-  "error_prefix_invalid": "前缀无效！最多5个字符，不可含空格。发送 `reset` 恢复默认值。"
+  "error_prefix_invalid": "前缀无效！最多5个字符，不可含空格。发送 `reset` 恢复默认值。",
+  "command_description": "个性化你的命令体验：重命名命令、设置自己的前缀，或为自己禁用/启用命令。",
+  "command_guide": "打开个人偏好菜单（有效期 5 分钟），包含以下按钮：\n🔤 重命名 — 选择命令并赋予新名字（旧名字仍可用）\n🔣 前缀 — 设置你自己的前缀（命令将变为 {prefix}帮助 形式）或重置\n🚫 禁用 — 仅为你自己关闭命令\n✅ 启用 — 为你自己重新启用命令\n另有 🔄 刷新 和 ❌ 关闭。重命名后旧命令名依然有效。"
 }

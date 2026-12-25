@@ -4,6 +4,6 @@
   "embed_title": "Почасовая активность сообщений",
   "footer": "Проанализировано: {user}",
   "error_generic": "{user}, произошла ошибка: {error}",
-  "command_description": "Message activity analysis.",
-  "command_guide": "Run `{prefix}trendanalysis` to analyze message trends in the server."
+  "command_description": "Анализирует активность сообщений на сервере.",
+  "command_guide": "Анализирует активность сообщений сервера в виде почасового графика по записанным сообщениям.\nИспользование: {prefix}trendanalysis\nПример: {prefix}trendanalysis"
 }

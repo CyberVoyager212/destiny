@@ -3,5 +3,5 @@
   "success": "**{user}**, il tuo messaggio è stato inviato con successo! ✨",
   "error_generic": "**{user}**, uff! Si è verificato un problema durante l'invio del messaggio~ riprova :c",
   "command_description": "Broadcasts a message.",
-  "command_guide": "Usa `{prefix}say <messaggio>` per far pubblicare il testo dal bot nel canale."
+  "command_guide": "Fa scrivere al bot nel canale (admin; il tuo messaggio viene eliminato dopo l'invio). Supporta emoji personalizzati con (id) e menzioni @/everyone. Testo limitato a 2000 caratteri.\nEsempio: {prefix}say Benvenuto sul server!"
 }

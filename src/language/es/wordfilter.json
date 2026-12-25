@@ -20,5 +20,5 @@
   "list_footer": "Total: palabras {count}",
   "list_note": "Se muestra la primera palabra {limit}.",
   "error_generic": "Se produjo un error al ejecutar el comando ~",
-  "command_guide": "Abre el menú avanzado de filtro de palabras para añadir o quitar palabras prohibidas. Ejemplo: {prefix}wordfilter"
+  "command_guide": "Menú del filtro de palabras (caduca a los 5 min, muestra el número de palabras bloqueadas).\n• Agregar palabra — escribe la palabra o frase a bloquear (máx. 200 caracteres).\n• Eliminar palabra — quita una entrada; Lista — muestra todas las palabras/frases bloqueadas.\nEjemplo: {prefix}wordfilter"
 }

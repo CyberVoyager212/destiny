@@ -40,7 +40,7 @@
   "search_results_footer": "{count} sonuç • {user}",
   "error_loading_menu": "Yardım menüsü yüklenirken bir hata oluştu.",
   "error_category_not_found": "Kategori bulunamadı.",
-  "command_guide": "Kullanım: {prefix}help [komut]. Örnek: {prefix}help veya {prefix}help balance — kategori menüsünü ya da komutun detaylarını gösterir.",
+  "command_guide": "{prefix}help komutları kategori menüsü halinde gösterir ve arama butonu sunar.\n{prefix}help <komut> komutun ayrıntılarını gösterir: kullanım, bekleme süresi, izinler ve örnekler.\nÖrnek: {prefix}help balance",
   "command_detail_guide": "Kılavuz",
   "command_detail_renamed": "Ayrıca şuna cevap verir"
 }

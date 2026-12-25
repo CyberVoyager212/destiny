@@ -28,6 +28,6 @@
   "table_rent": "Alquiler: **{amount}** {emoji}/día",
   "table_field_title": "Casa #{id}",
   "table_field_body": "📍 Ciudad: **{city}**\n📐 Tamaño: **{size} m²**\n🏗️ Antigüedad: **{age} años**\n💵 Precio de compra: **{purchase}** {purchaseEmoji}\n📊 Estado: **{status}**\n{rentLine}",
-  "command_guide": "Gestión de casas. Usa buy para comprar, list para la tabla, rent para alquilar, rentaccept/rentreject para ofertas, collect para la renta, sell/sellaccept/sellreject para vender.\nEjemplo: {prefix}house list",
+  "command_guide": "Gestión de casas: {prefix}house <acción> [params].\n• buy <tamaño m²> <ciudad> <antigüedad> — comprar (ej. buy 120 Istanbul 5); list — tabla de tus casas.\n• rent <id> — ofrecer alquiler; rentaccept / rentreject <id> — aceptar o rechazar la oferta.\n• collect <id> — cobrar el alquiler (mínimo 1 día); sell <id> — poner en venta; sellaccept / sellreject <id>.\nEjemplo: {prefix}house list",
   "command_description": "Compra, alquila, cobra rentas o vende casas."
 }

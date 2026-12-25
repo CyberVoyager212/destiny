@@ -37,5 +37,7 @@
   "error_cancelled": "Annullato.",
   "error_already_disabled": "`{cmd}` è già disabilitato per te.",
   "error_not_disabled": "`{cmd}` non è disabilitato — niente da abilitare.",
-  "error_prefix_invalid": "Prefisso non valido! Max 5 caratteri, niente spazi. Invia `reset` per il predefinito."
+  "error_prefix_invalid": "Prefisso non valido! Max 5 caratteri, niente spazi. Invia `reset` per il predefinito.",
+  "command_description": "Personalizza la tua esperienza: rinomina i comandi, imposta il tuo prefisso o disattiva/attiva i comandi per te.",
+  "command_guide": "Apre un menu di preferenze personali (valido 5 minuti) con pulsanti:\n🔤 Rinomina — scegli un comando e assegnagli un nuovo nome (il nome vecchio continua a funzionare)\n🔣 Prefisso — imposta il tuo prefisso (i comandi diventano {prefix}aiuto) o ripristinalo\n🚫 Disattiva — spegni i comandi solo per te\n✅ Attiva — riattiva i comandi per te\nIn più 🔄 Aggiorna e ❌ Chiudi. I vecchi nomi dei comandi continuano a funzionare dopo la rinomina."
 }

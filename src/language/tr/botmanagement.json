@@ -84,5 +84,5 @@
   "label_open": "Açık",
   "label_active": "Aktif",
   "label_stopped": "Durdu",
-  "command_guide": "Kullanım: {prefix}botmanagement [r|s|maintenance]. Örnek: {prefix}botmanagement — paneli açar; {prefix}botmanagement maintenance bakım modunu ayarlar."
+  "command_guide": "Yalnızca yöneticiler için bot kontrol paneli.\nKullanım: {prefix}botmanagement [r|s|maintenance]\n• r — yeniden başlat • s — kapat (sadece sahip) • maintenance <status|ai|bot|command> — bakım modu."
 }

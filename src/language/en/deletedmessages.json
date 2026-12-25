@@ -15,5 +15,5 @@
   "button_prev": "◀️ Previous",
   "button_next": "Next ▶️",
   "button_last": "Last ⏩",
-  "command_guide": "Usage: {prefix}deletedmessages or {prefix}dmsgs delete <user> [time] / {prefix}dmsgs download. Example: {prefix}deletedmessages — lists deleted messages with deletion times."
+  "command_guide": "{prefix}deletedmessages (short: {prefix}dmsgs) shows the log of deleted messages on the server.\n• No args: lists recent deleted messages with deletion times, paginated (use the buttons).\n• {prefix}dmsgs download (or indir): downloads all records as deletedMessages.txt.\n• {prefix}dmsgs delete <number>: removes the numbered record from the log.\n• {prefix}dmsgs delete <username>: wipes all deleted-message records of that user (bot admins only)."
 }

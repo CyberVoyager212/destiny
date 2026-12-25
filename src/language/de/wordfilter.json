@@ -20,5 +20,5 @@
   "list_footer": "Gesamt: {count}Wörter",
   "list_note": "Das erste {limit}-Wort wird angezeigt.",
   "error_generic": "Beim Ausführen des Befehls ~ ist ein Fehler aufgetreten",
-  "command_guide": "Öffnet das erweiterte Wortfilter-Menü zum Hinzufügen oder Entfernen von gesperrten Wörtern. Beispiel: {prefix}wordfilter"
+  "command_guide": "{prefix}wordfilter öffnet das Menü für den Wortfilter (5 Min.). Buttons: Wort hinzufügen, Wort entfernen, Liste.\n• Hinzufügen: Wort im Chat eingeben (wird kleingeschrieben, max. 200 Zeichen, Duplikate werden abgelehnt).\n• Entfernen: das zu löschende Wort eingeben.\n• Liste: zeigt alle verbotenen Wörter des Servers (ephemeral, erste 25).\nNachrichten mit verbotenen Wörtern werden automatisch gefiltert."
 }

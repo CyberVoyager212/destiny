@@ -10,5 +10,5 @@
   "streak_weekly": "\n🔥 **Haftalık Seri:** `{streak}`. hafta! (Bonus: +{bonus})",
   "streak_daily": "🔥 **Seri devam:** `{streak}` gün!",
   "streak_new": "✨ Yeni bir seriye başladın!",
-  "command_guide": "Kullanım: {prefix}reward <daily|weekly>. Örnek: {prefix}reward daily — günlük ödülünüzü talep edersiniz."
+  "command_guide": "Para ödülünüzü alır. Günlük her 24 saatte, haftalık her 7 günde yenilenir; seri (streak) bonusu verir ve VIP'ler daha fazla kazanır.\nKullanım: {prefix}reward <daily|weekly>\nÖrnek: {prefix}reward daily"
 }

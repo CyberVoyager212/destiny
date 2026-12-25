@@ -15,5 +15,5 @@
   "menu_description": "Aşağıdaki butonlara basarak istediğiniz rolleri alabilirsiniz.\n\n{pairs}",
   "success_setup": "Buton rol sistemi kuruldu!",
   "success_removed": "Buton rol mesajı silindi.",
-  "command_guide": "Kullanım: {prefix}buttonrole setup @rol ; 😀 ; @rol2 ; 🔥 veya {prefix}buttonrole remove. Örnek: {prefix}buttonrole setup @VIP ; 👑 ; @Üye ; 🎮 — emojiye eşleşen roller buton olarak eklenir."
+  "command_guide": "{prefix}buttonrole setup @Rol ; emoji ; @Rol2 ; emoji2 — emoji butonlu rol menüsü oluşturur. Rol ve emoji çiftleri ';' ile sırayla yazılır; her çift bir rol + bir emoji. Birden fazla çift ekleyebilirsiniz. Butona basan üye rolü alır, tekrar basınca kaldırır. {prefix}buttonrole remove (ya da 'sil') kurulu menüyü ve kaydı siler. Örnek: {prefix}buttonrole setup @Üye ; 😀 ; @VIP ; 🔥"
 }

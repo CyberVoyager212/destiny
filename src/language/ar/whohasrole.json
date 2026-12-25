@@ -6,6 +6,6 @@
   "more_members": "...و **{count}** المزيد",
   "footer": "تم الطلب بواسطة: {user}",
   "error_generic": "**{user}**، حدث خطأ ما qwq~\n> خطأ: `{error}`",
-  "command_description": "سرد المستخدمين الذين لديهم الرتبة المحددة.",
-  "command_guide": "سرد الأعضاء الذين لديهم رتبة معينة: {prefix}whohasrole @رتبة."
+  "command_description": "يسرد المستخدمين الذين لديهم الرتبة المحددة.",
+  "command_guide": "يسرد جميع الأعضاء الذين لديهم الرتبة المحددة (منشن أو معرف الرتبة).\nالاستخدام: {prefix}whohasrole @رتبة\nمثال: {prefix}whohasrole @VIP\nيتطلب صلاحية إدارة الرتب."
 }

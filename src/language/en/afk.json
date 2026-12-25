@@ -8,5 +8,5 @@
   "success_afk": "You're now AFK~ 💤{reason}",
   "success_afk_reason": " Reason: **{reason}**",
   "error_afk": "An error occurred while entering AFK mode~ 😢",
-  "command_guide": "Usage: {prefix}afk [reason] or {prefix}afk list. Example: {prefix}afk grabbing food. Your AFK status clears automatically when you chat again."
+  "command_guide": "Sets you AFK with an optional reason, or lists all AFK users.\nUsage: {prefix}afk [reason] | {prefix}afk list\nExample: {prefix}afk lunch break — you'll be notified when someone mentions you."
 }

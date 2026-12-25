@@ -10,6 +10,6 @@
   "field_boost": "التعزيزات",
   "error_send_embed": "{user}، تعذر إرسال بطاقة المعلومات.",
   "error_generic": "{user}، حدث خطأ: {error}",
-  "command_description": "عرض المعلومات الأساسية للسيرفر.",
-  "command_guide": "عرض المعلومات الأساسية للسيرفر: {prefix}serverinfo."
+  "command_description": "يعرض المعلومات الأساسية للسيرفر.",
+  "command_guide": "يعرض المعلومات الأساسية للسيرفر: الاسم، المالك، عدد الأعضاء/القنوات وغيرها.\nالاستخدام: {prefix}serverinfo\nمثال: {prefix}serverinfo"
 }

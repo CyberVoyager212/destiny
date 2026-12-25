@@ -14,5 +14,5 @@
   "log_reason": "**📝 原因：** {reason}",
   "reason_none": "未说明原因",
   "embed_expires": "⏱️ 菜单到期时间：{timestamp}",
-  "command_guide": "查看服务器最近 50 条审计日志：{prefix}auditlog。"
+  "command_guide": "在交互式菜单中显示服务器最近 50 条审计日志。\n用法：{prefix}auditlog\n需要 VIEW_AUDIT_LOG 权限。"
 }

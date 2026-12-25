@@ -10,6 +10,6 @@
   "error_generic": "发生错误qwq~请重试。",
   "btn_confirm": "确认 ✅",
   "btn_cancel": "取消 ❌",
-  "command_guide": "向指定用户转账：{prefix}transfer @成员 <金额>，例如 {prefix}transfer @好友 500。",
+  "command_guide": "用法：{prefix}transfer @成员 <金额>。\n机器人会弹出确认按钮，你需要在15秒内点击“确认”才会真正转账，超时或点击“取消”则不执行任何操作。\n限制条件：如果你有未还清的贷款则无法转账；转账金额不能超过你当前拥有的余额，否则会提示余额不足。\n示例：{prefix}transfer @小美 250",
   "command_description": "向指定用户转账。"
 }

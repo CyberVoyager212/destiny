@@ -98,5 +98,5 @@
   "banned_role_name": "Banni",
   "mute_timeout_reason": "Muet temporaire : {minutes} minutes (Modérateur : {by})",
   "warn_ban_reason": "5 avertissements atteints.",
-  "command_guide": "Ouvre le menu de gestion de l'utilisateur indiqué avec des actions de modération comme expulsion, bannissement ou timeout.\nExemple : {prefix}usermanage @user"
+  "command_guide": "Menu de modération d'un utilisateur (expire après 5 min).\nUsage : {prefix}usermanage @user (ou ID/nom). Actions : ban, softban, invisban, unban, kick, warn, mute, nick, rôles, notes, DM, VIP, activité.\nExemple : {prefix}usermanage @membre"
 }

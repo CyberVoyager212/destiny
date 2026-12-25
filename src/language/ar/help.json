@@ -41,7 +41,7 @@
   "error_loading_menu": "حدث خطأ أثناء تحميل قائمة المساعدة.",
   "command_description": "اكتشف الأوامر! يعرض قائمة الفئة أو تفاصيل الأمر",
   "error_category_not_found": "لم يتم العثور على الفئة.",
-  "command_guide": "عرض جميع الأوامر: {prefix}help يعرض قائمة الفئات؛ و{prefix}help <اسم الأمر> يعرض تفاصيل أمر واحد.",
+  "command_guide": "{prefix}help يعرض قائمة الأوامر مصنفة مع زر بحث.\n{prefix}help <الأمر> يعرض التفاصيل: الاستخدام ووقت الانتظار والصلاحيات والأمثلة.\nمثال: {prefix}help balance",
   "command_detail_guide": "دليل",
   "command_detail_renamed": "يستجيب أيضاً إلى"
 }

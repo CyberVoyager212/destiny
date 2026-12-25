@@ -9,5 +9,5 @@
   "confirm_word": "confirm",
   "cancel_word": "cancel",
   "command_description": "Deletes a specified number of messages.",
-  "command_guide": "Usage: {prefix}clear <amount>. Example: {prefix}clear 10 — deletes the last 10 messages."
+  "command_guide": "Bulk-deletes messages in the channel.\nUsage: {prefix}clear <amount>\nExample: {prefix}clear 10 — deletes the last 10 messages; messages older than 14 days need a 'confirm'."
 }

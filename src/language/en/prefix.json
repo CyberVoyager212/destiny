@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` already in active prefix list~ :c",
   "success_add": "`{prefix}` added as prefix! ✨\n📋 **Active prefixes:** {all}\n> Use `{prefix}help` or `{default}help` to see commands~",
   "error_generic": "Error setting prefix~ 😢",
-  "command_guide": "Usage: {prefix}prefix [new|remove|reset]. Example: {prefix}prefix new ! — adds a new prefix; {prefix}prefix reset restores defaults."
+  "command_guide": "{prefix}prefix [new-prefix | remove <prefix> | reset] — adds extra prefixes to the server (max 5 chars; the default prefix can't be removed).\n• {prefix}prefix — lists all current prefixes.\n• {prefix}prefix ! — adds a new prefix (e.g. {prefix}prefix .) — old prefixes keep working.\n• {prefix}prefix remove ! — removes an added prefix.\n• {prefix}prefix reset — deletes all extra prefixes and returns to default."
 }

@@ -11,5 +11,5 @@
   "type_fast": "** SOYEZ RAPIDE ! ÉCRIVEZ `{word}` !**",
   "no_winner": "**Personne n'a gagné !**",
   "winner": "**Gagnant : {winner}!**",
-  "command_guide": "Défie l'utilisateur indiqué à un duel. Exemple : {prefix}gunfight @user"
+  "command_guide": "Lance un duel de frappe avec un utilisateur. Il doit répondre 'evet/yes' pour accepter, puis le premier à taper le mot affiché gagne.\nUtilisation : {prefix}gunfight [@user]\nExemple : {prefix}gunfight @Bob"
 }

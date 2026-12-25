@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}**, {target} kullanıcısına sevimli bir pat yaptı! 💖",
   "error_pat": "Pat resmi alınamadı~",
   "error_invalid_sub": "Alt komutlar: `avatar`, `blur`, `drake`, `delete`, `captcha`, `changemymind`, `facepalm`, `eject`, `minecraft`, `skin`, `pat`, `rip`",
-  "command_guide": "Kullanım: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@kullanıcı]. Örnek: {prefix}effect drake @Ahmet."
+  "command_guide": "Kullanıcılar veya metinler için eğlenceli görsel efektler üretir.\nKullanım: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@kullanıcı]\nÖrnekler:\n{prefix}effect drake pizza severim, hamburger severim\n{prefix}effect blur @Ahmet\n{prefix}effect pat @Ahmet"
 }

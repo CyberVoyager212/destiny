@@ -15,5 +15,5 @@
   "listen_not_found": "❌ 未找到该名称或 ID 的语音频道。",
   "listen_success": "✅ 私人语音中心频道已设置为 {channel}！",
   "command_description": "私人语音频道系统管理。",
-  "command_guide": "私人语音频道管理：{prefix}privatevoice <create|delete|listen|setup> [枢纽名] [分组名]，setup 配置系统，listen 监听频道。"
+  "command_guide": "用法：{prefix}privatevoice <create|delete|listen|setup> [hub名] [分类名]。\n• setup — 创建hub语音频道和分类并绑定系统。\n• create — 在分类中创建hub（已存在则报错）。\n• listen <频道ID|名称> — 绑定现有语音频道为hub。\n• delete — 删除hub并解除绑定。\n名称可省略则用默认名。用户进入hub后机器人会为其创建专属语音频道。\n示例：{prefix}privatevoice setup 私人语音 - 分类 ; 或 {prefix}privatevoice listen 123456789012345678"
 }

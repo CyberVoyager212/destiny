@@ -28,6 +28,6 @@
   "table_rent": "Loyer : **{amount}** {emoji}/jour",
   "table_field_title": "Maison n°{id}",
   "table_field_body": "📍 Ville : **{city}**\n📐 Surface : **{size} m²**\n🏗️ Âge : **{age} ans**\n💵 Prix d'achat : **{purchase}** {purchaseEmoji}\n📊 Statut : **{status}**\n{rentLine}",
-  "command_guide": "Gestion des maisons. Utilisez buy pour acheter, list pour le tableau, rent pour louer, rentaccept/rentreject pour les offres, collect pour le loyer, sell/sellaccept/sellreject pour vendre.\nExemple : {prefix}house list",
+  "command_guide": "Gestion immobilière : {prefix}house <action> [params].\n• buy <surface m²> <ville> <âge> — acheter (ex. buy 120 Istanbul 5) ; list — tableau de vos maisons.\n• rent <id> — proposer une location ; rentaccept / rentreject <id> — accepter ou refuser l'offre.\n• collect <id> — encaisser le loyer (1 jour minimum écoulé) ; sell <id> — mettre en vente ; sellaccept / sellreject <id>.\nExemple : {prefix}house list",
   "command_description": "Achète, loue, encaisse les loyers ou vend des maisons."
 }

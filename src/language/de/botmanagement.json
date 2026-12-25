@@ -84,5 +84,5 @@
   "label_open": "Offen",
   "label_active": "Aktiv",
   "label_stopped": "Gestoppt",
-  "command_guide": "Öffnet das Bot-Verwaltungsmenü; nutze r, s oder maintenance für die einzelnen Bereiche. Beispiel: {prefix}botmanagement maintenance"
+  "command_guide": "Admin-only Bot-Kontrollpanel.\nVerwendung: {prefix}botmanagement [r|s|maintenance]\n• r — Neustart • s — Herunterfahren (nur Owner) • maintenance <status|ai|bot|command> — Wartungsmodus."
 }

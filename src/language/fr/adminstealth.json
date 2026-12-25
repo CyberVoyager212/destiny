@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "Ta durée furtive est terminée mais mon rang de rôle n'est pas suffisant pour restaurer tes rôles (Erreur de hiérarchie)! 😵",
   "success_restored": "Mode furtif terminé~ rôles restaurés! >_<",
   "error_restore_failed": "Le mode furtif est terminé mais les rôles n'ont pas pu être restaurés en raison d'une erreur inconnue~ uwu 😵",
-  "command_guide": "Passe les admins en mode furtif : les salons deviennent invisibles et les rôles d'origine sont restaurés après la durée. Exemple : {prefix}adminstealth 1h"
+  "command_guide": "Vous place en mode furtif : les salons deviennent invisibles pour les autres et vos rôles sont restaurés à la fin.\nUtilisation : {prefix}adminstealth [durée]\nExemple : {prefix}adminstealth 30m ou {prefix}stealth 1h — durée comme 20s, 5m, 2h."
 }

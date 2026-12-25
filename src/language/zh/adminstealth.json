@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "你的隐身时间已结束，但我的身份组等级不足以恢复你的身份组（层级错误）！ 😵",
   "success_restored": "隐身模式已结束~ 身份组已恢复！ >_<",
   "error_restore_failed": "隐身模式已结束，但由于未知错误无法恢复身份组~ uwu 😵",
-  "command_guide": "将管理员设为隐身模式：{prefix}adminstealth [时长]，频道将不可见，时长结束后自动恢复原身份组。"
+  "command_guide": "将您置于隐身模式：频道对他人不可见，时间结束后角色会恢复。\n用法：{prefix}adminstealth [时长]\n示例：{prefix}adminstealth 30m 或 {prefix}stealth 1h — 时长如 20s、5m、2h。"
 }

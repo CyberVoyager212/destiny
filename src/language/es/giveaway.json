@@ -31,5 +31,5 @@
   "list_empty": "No hay ningún sorteo activo en el servidor~",
   "winner_label": "Ganador",
   "winners_label": "Ganadores",
-  "command_guide": "Gestiona sorteos con los subcomandos start, end, cancel y list.\nEjemplo: {prefix}giveaway start 1h @Rol Premio"
+  "command_guide": "Sorteos (reacción 🎉 para participar).\n• start <duración> <ganadores> <premio> — ej. start 1h 2 Nitro (duraciones: 10s, 5m, 2h, 1d...).\n• end / cancel <id-mensaje> — terminar o cancelar; list — sorteos activos.\nEjemplo: {prefix}giveaway start 1h 1 Un Nitro"
 }

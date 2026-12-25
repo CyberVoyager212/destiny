@@ -4,5 +4,5 @@
   "error_no_message": "**{user}**, mesajını da yazsan çok mutlu olurdum >w<",
   "success_sent": "**{user}**, mesajın {time} saniye sonra uçup gidecek~ 👻✨",
   "error_generic": "**{user}**, ayy~ hayalet modda bir sorun çıktı :c\nTekrar denemeyi dener misin? >///<",
-  "command_guide": "Kullanım: {prefix}ghostmode <süre saniye> <mesaj>. Örnek: {prefix}ghostmode 10 Selam! — mesaj 10 saniye sonra kendiliğinden silinir."
+  "command_guide": "Gönderdiğiniz mesajı belirtilen saniye sonunda kendiliğinden siler; komut mesajınız da silinir.\nKullanım: {prefix}ghostmode <saniye> <mesaj>\nÖrnek: {prefix}ghostmode 10 Gizli duyuru — 10 saniye sonra otomatik silinir."
 }

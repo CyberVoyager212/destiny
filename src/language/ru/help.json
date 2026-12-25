@@ -41,7 +41,7 @@
   "error_loading_menu": "Произошла ошибка при загрузке меню справки.",
   "command_description": "Откройте для себя команды! Показывает меню категорий или подробную информацию о команде.",
   "error_category_not_found": "Категория не найдена.",
-  "command_guide": "Run `{prefix}help` for the category menu or `{prefix}help <command>` for details about a command.",
+  "command_guide": "{prefix}help показывает меню команд по категориям с кнопкой поиска.\n{prefix}help <команда> показывает подробную информацию: использование, время ожидания, разрешения и примеры.\nПример: {prefix}help balance",
   "command_detail_guide": "Руководство",
   "command_detail_renamed": "Также отвечает на"
 }

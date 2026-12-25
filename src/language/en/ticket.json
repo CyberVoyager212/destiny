@@ -14,5 +14,5 @@
   "ticket_channel_ready": "**{user}**, your ticket channel is ready! {channel} \n> Go ahead, share your questions there :3",
   "error_generic": "**{user}**, unexpected error occurred while opening ticket >~< \n> Error: `{error}`",
   "command_description": "Create and manage support tickets.",
-  "command_guide": "Usage: {prefix}ticket. Example: {prefix}ticket — opens the ticket panel where buttons let you create tickets or manage existing ones."
+  "command_guide": "{prefix}ticket works two ways:\n• Member: run the command and reply 'onayla' to the prompt ('iptal' cancels). A private channel named ticket-<yourname> is created; one ticket at a time.\n• Admin (ADMINISTRATOR): running it starts panel setup — title, description and footer are asked; reply 'geç'/'skip' for defaults; ?saat/?time in the footer is replaced with the current time. The sent embed + 'Open Ticket' button is the panel members use.\nButtons inside a ticket: Close archives the channel under 'ticket-arsiv', Add User invites another member."
 }

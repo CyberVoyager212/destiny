@@ -10,5 +10,5 @@
   "city_sydney": "🇦🇺 Sydney",
   "city_berlin": "🇩🇪 Berlin",
   "city_saopaulo": "🇧🇷 Sao Paulo",
-  "command_guide": "Kullanım: {prefix}worldtime. Örnek: {prefix}worldtime — çeşitli şehirlerin güncel saatlerini listeler."
+  "command_guide": "İstanbul, New York, Londra, Tokyo, Sidney, Berlin ve São Paulo gibi şehirlerin gerçek zamanlı saatlerini gösterir.\nKullanım: {prefix}worldtime\nÖrnek: {prefix}worldtime"
 }

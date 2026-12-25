@@ -13,5 +13,5 @@
   "reset_user_field": "User",
   "reset_balance_field": "New Balance",
   "error_invalid_subcommand": "Valid subcommands: `add`, `remove`, `set`, `reset`",
-  "command_guide": "Usage: {prefix}money <add|remove|set|reset> @user [amount]. Example: {prefix}money add @Alice 1000 — gives the user 1000 money."
+  "command_guide": "{prefix}money <add|remove|set|reset> @user [amount] — admin money management.\n• add @user 1000 : adds to the balance. • remove @user 500 : subtracts from it. • set @user 2500 : sets the balance directly. • reset @user : zeroes the balance; {prefix}money reset all zeroes every member's balance. Example: {prefix}money add @John 1000"
 }

@@ -9,5 +9,5 @@
   "confirm_word": "onaylıyorum",
   "cancel_word": "onaylamıyorum",
   "command_description": "Belirtilen sayıda mesajı siler.",
-  "command_guide": "Kullanım: {prefix}clear <adet>. Örnek: {prefix}clear 10 — son 10 mesajı siler."
+  "command_guide": "Kanalda toplu mesaj siler.\nKullanım: {prefix}clear <miktar>\nÖrnek: {prefix}clear 10 — son 10 mesajı siler; 14 günden eski mesajlar için 'confirm' gerekir."
 }

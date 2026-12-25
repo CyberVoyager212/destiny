@@ -31,5 +31,5 @@
   "check_expired": "{user}静音已过期！",
   "check_result": "**{user}** 静音结束：<t:{timestamp}:R>",
   "remove_success": "静音系统删除成功！",
-  "command_guide": "已授权用户：{prefix}advancedmute [时长] 打开高级静音菜单；未授权用户运行可查看自己的静音剩余时长。"
+  "command_guide": "为有权限的用户打开高级禁言菜单（禁言/解除禁言/查看时长/移除系统）。\n用法：{prefix}advancedmute [时长]\n无权限时：{prefix}advancedmute <时长> 显示您剩余的禁言时间。别名：amute。"
 }

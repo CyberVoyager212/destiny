@@ -3,5 +3,5 @@
   "success_vip": "👑 **[VIP]** | Наш щедрый филантроп **{user}** пожертвовал **{amount}** нашему уважаемому VIP-участнику! ✨👑\nВаш новый общий баланс: **{total}** {emoji}.",
   "success_normal": "**{user}** пожертвовал вам **{amount}**!\nВсего у вас сейчас **{total}** {emoji}~",
   "error_generic": "Во время процесса запроса возникла проблема~ Пожалуйста, попробуйте еще раз :c",
-  "command_guide": "Run `{prefix}beg` to ask for money and receive a small random reward."
+  "command_guide": "Просите денег; каждая успешная попытка добавляет монеты к балансу.\nИспользование: {prefix}beg\nПримечание: перезарядка 300 секунд; VIP получают больше."
 }

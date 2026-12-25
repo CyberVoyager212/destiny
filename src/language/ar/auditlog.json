@@ -14,5 +14,5 @@
   "log_reason": "**📝 السبب:** {reason}",
   "reason_none": "لم يذكر السبب",
   "embed_expires": "⏱️ ينتهي القائمة: {timestamp}",
-  "command_guide": "عرض آخر 50 سجل تدقيق في السيرفر: {prefix}auditlog."
+  "command_guide": "يعرض آخر 50 إدخالًا من سجل التدقيق في قائمة تفاعلية.\nالاستخدام: {prefix}auditlog\nيتطلب صلاحية VIEW_AUDIT_LOG."
 }

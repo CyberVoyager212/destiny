@@ -15,5 +15,5 @@
   "usage_emoji": "emoji",
   "usage_role2": "@role2",
   "usage_emoji2": "emoji",
-  "command_guide": "Set up `{prefix}buttonrole setup @role ; emoji ; @role2 ; emoji2`; use `{prefix}buttonrole remove` to delete it."
+  "command_guide": "Использование: {prefix}buttonrole setup @роль ; эмодзи ; @роль2 ; эмодзи2 [; ...] — пары «роль ; эмодзи» через точку с запятой (минимум одна пара, до 5 кнопок в ряд).\nБот отправит панель с эмодзи-кнопками: нажатие выдаёт роль, повторное — снимает.\nУдаление панели: {prefix}buttonrole remove.\nПример: {prefix}buttonrole setup @VIP ; 👑 ; @Игры ; 🎮 ; @Музыка ; 🎧"
 }

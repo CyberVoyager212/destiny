@@ -31,5 +31,5 @@
   "list_empty": "Sunucuda aktif çekiliş yok~",
   "winner_label": "Kazanan",
   "winners_label": "Kazananlar",
-  "command_guide": "Kullanım: {prefix}giveaway <start|end|cancel|list> [argümanlar]. Örnek: {prefix}giveaway start 1h @rol Ödül — 1 saatlik çekiliş başlatır."
+  "command_guide": "{prefix}giveaway <start|end|cancel|list> — çekiliş yönetimi (MANAGE_GUILD).\n• start <süre> <kazanan-sayısı> <ödül> : süre 'ms' formatında (1h, 30m, 1d gibi). 🎉 tepkisi verenler arasından rastgele kazanan seçilir; süre bitince veya {prefix}giveaway end <mesaj-id> ile erken bitirilir.\n• cancel <mesaj-id> : devam eden çekilişi iptal edip duyuru mesajını siler.\n• list : tüm aktif/bitmiş çekilişleri ödül, süre ve kazanan sayısıyla listeler. Örnek: {prefix}giveaway start 1h 2 Nitro 1 Ay"
 }

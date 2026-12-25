@@ -13,5 +13,5 @@
   "reset_user_field": "Utente",
   "reset_balance_field": "Nuovo equilibrio",
   "error_invalid_subcommand": "Sottocomandi validi: `add`, `remove`, `set`, `reset`",
-  "command_guide": "Usa `{prefix}money <add|remove|set|reset> @user [importo]` per gestire i saldi, es. `{prefix}money add @user 100`."
+  "command_guide": "Gestione admin dei saldi (solo admin).\n• {prefix}money add @user <importo> / remove @user <importo> — aggiungi/rimuovi.\n• set @user <importo> — imposta il saldo; reset @user o reset all — azzera.\nEsempio: {prefix}money add @user 500"
 }

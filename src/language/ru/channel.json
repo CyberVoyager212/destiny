@@ -24,5 +24,5 @@
   "success_hidden": "Канал скрыт 🔒",
   "success_visible": "Канал стал видимым 🔓",
   "error_invalid_subcommand": "Допустимые подкоманды: `add`, `remove`, `list`, `manage`, `lock`, `slowmode`, `hide`, `show`.",
-  "command_guide": "Use `{prefix}channel <add|remove|list|manage|lock|slowmode|hide|show> #channel` — e.g. `{prefix}channel lock #general` or `{prefix}channel list`."
+  "command_guide": "Использование: {prefix}channel <подкоманда>.\n• add <имена...> — создать текстовые каналы (несколько через пробел).\n• remove <#канал|имя|id...> — удалить каналы.\n• list — список видимых вам каналов с ID.\n• manage <#канал> <view|noview|send|nosend|manage|nomange> @роли... — права для ролей: view=видеть, noview=скрыть, send=писать, nosend=запретить писать, manage=управлять, nomange=запретить управлять. За раз одна настройка на несколько ролей.\n• lock|unlock [#каналы] — запретить/разрешить отправку всем не-админам.\n• slowmode <0-21600> — медленный режим в секундах (0=выкл).\n• hide / show — скрыть/открыть текущий канал для @everyone.\nПример: {prefix}channel manage #general send @VIP @Модератор ; {prefix}channel slowmode #chat 10"
 }

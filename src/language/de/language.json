@@ -7,6 +7,6 @@
   "success_changed": "Sprache erfolgreich auf **{language}** geändert!",
   "preview_title": "Vorschau",
   "preview_message": "Hallo! So werden Nachrichten auf {language} aussehen.",
-  "command_guide": "Öffnet das Menü, um deine Bot-Sprache zu ändern und zu speichern.\nBeispiel: {prefix}language",
+  "command_guide": "{prefix}language — öffnet das Sprachauswahl-Menü. Wähle deine Sprache im Dropdown; die Wahl wird dauerhaft gespeichert und Bot-Antworten kommen in deiner Sprache. Die aktuelle Sprache ist im Menü markiert. Unterstützt: Türkisch, Englisch, Deutsch, Französisch, Spanisch, Russisch, Italienisch, Chinesisch, Arabisch.",
   "command_description": "Ändert und speichert deine bevorzugte Bot-Sprache."
 }

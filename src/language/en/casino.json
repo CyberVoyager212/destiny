@@ -26,5 +26,5 @@
   "game_loading_soon": "The game will start shortly.",
   "error_game_failed": "{user}, the game failed to start. Please try again.",
   "command_description": "Opens the casino main menu.",
-  "command_guide": "Usage: {prefix}casino. Example: {prefix}casino — opens the games menu so you can pick a game to play."
+  "command_guide": "Opens the casino. First you buy a time ticket (10 min / 30 min / 1 hour), then pick a game from the buttons: Slot, Color Bet, Poker, Roulette, Craps, Blackjack, Baccarat, Keno, Sic Bo or Big Six.\nUsage: {prefix}casino\nExample: {prefix}casino"
 }

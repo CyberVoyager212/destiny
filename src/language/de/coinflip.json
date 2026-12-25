@@ -9,5 +9,5 @@
   "heads": "SCHREIBEN",
   "tails": "Köpfe",
   "command_description": "Setzt auf Kopf oder Zahl beim Münzwurf.",
-  "command_guide": "Setzt Geld auf Kopf oder Zahl beim Münzwurf.\nBeispiel: {prefix}coinflip heads 100"
+  "command_guide": "Setzt Coins auf einen Münzwurf (Kopf oder Zahl).\nVerwendung: {prefix}coinflip <heads|tails|amount> [amount]\nBeispiel: {prefix}coinflip heads 100 oder {prefix}coinflip 50 — nur Betrag = zufällige Seite."
 }

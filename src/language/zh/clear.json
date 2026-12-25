@@ -9,5 +9,5 @@
   "confirm_word": "确认",
   "cancel_word": "取消",
   "command_description": "删除指定数量的消息。",
-  "command_guide": "删除指定数量的消息：{prefix}clear <数量>，例如 {prefix}clear 20。"
+  "command_guide": "批量删除频道中的消息。\n用法：{prefix}clear <数量>\n示例：{prefix}clear 10 — 删除最近 10 条消息；超过 14 天的消息需要输入 'confirm' 确认。"
 }

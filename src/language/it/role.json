@@ -22,5 +22,5 @@
   "list_title": "Ruoli di {user}",
   "err_invalid_sub": "Sottocomandi validi: `add`, `give`, `remove`, `create`, `edit`, `list`",
   "command_description": "Role management.",
-  "command_guide": "Usa `{prefix}role <add|remove|delete|create|edit|list> [args]`, es. `{prefix}role list` o `{prefix}role add @user @role`."
+  "command_guide": "Gestione ruoli (admin).\n• add @membro @ruolo/i / remove @membro @ruolo/i — assegna/rimuovi; delete <ruoli> — elimina ruoli dal server.\n• create <nome> [colore] [permessi]; edit <ruolo> [colore] [permessi]; list [@membro] — ruoli del server o di un membro.\nEsempio: {prefix}role create VIP #FF0000"
 }

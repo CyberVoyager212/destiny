@@ -10,5 +10,5 @@
   "streak_weekly": "🔥 **Serie Semanal:** `{streak}`. ¡semana! (Bonificación: +{bonus})",
   "streak_daily": "🔥 **Continuación de la serie:** ¡Día `{streak}`!",
   "streak_new": "✨ ¡Comenzaste una nueva serie!",
-  "command_guide": "Reclama tu recompensa de dinero diaria o semanal.\nEjemplo: {prefix}reward daily"
+  "command_guide": "Reclama tu recompensa de dinero. Diaria cada 24 h, semanal cada 7 días; las rachas dan bonificaciones y los VIP ganan más.\nUso: {prefix}reward <daily|weekly>\nEjemplo: {prefix}reward daily"
 }

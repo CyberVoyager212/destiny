@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` est déjà dans la liste des préfixes actifs~ :c",
   "success_add": "`{prefix}` ajouté comme préfixe ! ✨\n📋 **Préfixes actifs :** {all}\n> Vous pouvez voir les commandes avec `{prefix}help` ou `{default}help`~",
   "error_generic": "Une erreur s'est produite lors de la définition du préfixe ~ 😢",
-  "command_guide": "Gère les préfixes du serveur : new pour ajouter, remove pour supprimer, reset pour réinitialiser.\nExemple : {prefix}prefix new !"
+  "command_guide": "Préfixes personnalisés du serveur.\n• {prefix}prefix — liste les préfixes actifs ; {prefix}prefix ! — ajoute un préfixe (max 5 caractères).\n• remove <!> — retire un préfixe (le préfixe par défaut est protégé) ; reset — revient au préfixe par défaut.\nExemple : {prefix}prefix new !"
 }

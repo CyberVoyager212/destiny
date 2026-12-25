@@ -9,5 +9,5 @@
   "heads": "写作",
   "tails": "头",
   "command_description": "押注猜硬币正反面。",
-  "command_guide": "押注猜硬币：{prefix}coinflip <heads|tails> [金额]，例如 {prefix}coinflip heads 100。"
+  "command_guide": "押注抛硬币（正面或反面）。\n用法：{prefix}coinflip <heads|tails|amount> [amount]\n示例：{prefix}coinflip heads 100 或 {prefix}coinflip 50 — 仅填金额则随机选边。"
 }

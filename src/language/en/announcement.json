@@ -7,5 +7,5 @@
   "embed_footer": "Announcement sent by {sender}",
   "error_send": "**{user}**, an error occurred while sending the announcement~ Please try again :c",
   "dm_title": "📢 **ANNOUNCEMENT**",
-  "command_guide": "Usage: {prefix}announcement <message>. Example: {prefix}announcement Maintenance tomorrow at 3 PM! Delivered as a DM in each member's preferred language."
+  "command_guide": "{prefix}announcement <message> — sends a DM announcement to EVERY member of the server (except bots). The header is shown in each member's own language. DMs are sent 500 ms apart; members with DMs closed count as failed. A summary embed reports how many were reached. Example: {prefix}announcement Maintenance tomorrow at 15:00!"
 }

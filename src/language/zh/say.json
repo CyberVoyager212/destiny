@@ -3,5 +3,5 @@
   "success": "**{user}**，您的消息已成功发送！ ✨",
   "error_generic": "**{user}**，呃！发送消息时出现问题~重试:c",
   "command_description": "向服务器广播指定消息。",
-  "command_guide": "让机器人代发消息：{prefix}say <消息>，例如 {prefix}say 服务器十分钟后维护。"
+  "command_guide": "用法：{prefix}say <要广播的文本>。\n机器人会以自己的身份在当前频道发送这条消息，你的命令消息随后会被删除。消息中可以使用 @提及（用户、身份组、@everyone/@here 都会生效）。\n自定义表情可用 (表情ID) 形式插入；文本上限2000字符。此命令需要管理员权限。\n示例：{prefix}say 明晚18:00锦标赛开始，请准时参加！"
 }

@@ -17,5 +17,5 @@
   "recommend_description": "الأنمي المحظوظ اليوم: **{anime}** ✨",
   "recommend_footer": "{botName}| أنمي لم تشاهده في المسبح: {remaining}",
   "error_generic": "حدث خطأ فني أثناء تقديم الاقتراح~ 😢",
-  "command_guide": "اقتراح أنمي عشوائي: {prefix}animerecommend؛ ولإزالة اقتراح لا يعجبك استخدم {prefix}animerecommend remove."
+  "command_guide": "يوصي بأنمي من مجموعة الخادم.\nالاستخدام: {prefix}animerecommend [remove]\nمثال: {prefix}animerecommend remove — يحذف قناة/نظام التوصيات."
 }

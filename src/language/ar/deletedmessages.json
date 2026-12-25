@@ -15,5 +15,5 @@
   "button_prev": "◀️ السابقة",
   "button_next": "التالي ◀️",
   "button_last": "آخر ⏩",
-  "command_guide": "عرض الرسائل المحذوفة مؤخرًا: {prefix}deletedmessages؛ ولحذف سجل استخدم {prefix}dmsgs delete <مستخدم> [وقت]، وللتنزيل {prefix}dmsgs download."
+  "command_guide": "الاستخدام: {prefix}deletedmessages (اختصار {prefix}dmsgs).\n• بدون معاملات — قائمة مرقّمة بالرسائل المحذوفة مع وقت الحذف (10 لكل صفحة، أزرار تنقل، دقيقتان).\n• delete <رقم> — حذف سجل واحد (للأدمن فقط).\n• delete <اسم> — حذف كل سجلات المستخدم.\n• download (أو indir) — تنزيل القائمة كملف deletedMessages.txt.\nمثال: {prefix}deletedmessages ; {prefix}dmsgs download"
 }

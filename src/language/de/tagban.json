@@ -17,5 +17,5 @@
   "type_user": "Benutzer",
   "type_role": "Rolle",
   "list_total": "Gesamt: {count}",
-  "command_guide": "Öffnet das Menü zur Verwaltung von Tag-Sperren für Nutzer und Rollen. Beispiel: {prefix}tagban"
+  "command_guide": "{prefix}tagban öffnet das Tag-Ban-Menü (5 Min.). Drücke 'Bannen' und sende @Nutzer oder @Rolle im Chat — wer mit diesem Tag/der ID postet, wird blockiert. 'Entbannen' macht das Gleiche rückgängig. 'Liste' zeigt alle gebannten Nutzer und Rollen (ephemeral). Beispiel: {prefix}tagban → Bannen → @Spambot"
 }

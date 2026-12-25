@@ -10,5 +10,5 @@
   "error_leave": "تعذر مغادرة القناة الصوتية.",
   "error_generic": "حدث خطأ: {error}",
   "command_description": "نظام الانضمام المستمر إلى القناة الصوتية.",
-  "command_guide": "إدارة القناة الصوتية: {prefix}voice <join|leave|status> لجعل البوت ينضم أو يغادر القناة الصوتية أو عرض حالة الاتصال."
+  "command_guide": "الاستخدام: {prefix}voice <join|leave|status>.\n• join — ينضم البوت إلى قناة الصوت التي أنت فيها ويبقى متصلاً (يُحفظ الربط).\n• leave — يقطع الاتصال ويمسح الربط.\n• status — يعرض القناة التي يتصل بها البوت.\nيجب أن تكون داخل قناة صوتية عند استخدام join. أسماء بديلة: katıl/ayrıl/durum.\nمثال: ادخل قناة صوتية ثم اكتب {prefix}voice join"
 }

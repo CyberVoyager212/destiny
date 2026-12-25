@@ -20,5 +20,5 @@
   "list_footer": "总计：{count}字",
   "list_note": "显示第一个 {limit}字。",
   "error_generic": "运行命令时出错~",
-  "command_guide": "打开高级违禁词过滤菜单：{prefix}wordfilter，可添加、删除过滤词并设置处罚方式。"
+  "command_guide": "用法：{prefix}wordfilter — 违禁词面板（需管理消息权限，5分钟有效）。\n按钮：\n• “添加词语” — 发送要屏蔽的词/短语（最长200字符，不区分大小写），含该词的消息会被删除。\n• “删除词语” — 发送要移除的词。\n• “列表” — 显示最多25个词及总数。\n示例：{prefix}wordfilter → 点“添加词语”→ 输入词语"
 }

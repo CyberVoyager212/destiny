@@ -7,5 +7,5 @@
   "embed_footer": "Ankündigung gepostet von: {sender}",
   "error_send": "**{user}**, beim Senden der Ankündigungsnachricht ist ein Fehler aufgetreten~ Bitte versuchen Sie es erneut :c",
   "dm_title": "📢 **ANKÜNDIGUNG**",
-  "command_guide": "Sendet eine Ankündigung per DM an alle Mitglieder mit Header in ihrer bevorzugten Sprache. Beispiel: {prefix}announcement Wartungsarbeiten am Sonntag"
+  "command_guide": "{prefix}announcement <nachricht> — sendet eine DM-Ankündigung an ALLE Servermitglieder (außer Bots). Die Überschrift erscheint in der Sprache des jeweiligen Mitglieds. DMs werden im 500-ms-Takt gesendet; wer DMs deaktiviert hat, zählt als fehlgeschlagen. Ein Zusammenfassungs-Embed zeigt, wie viele erreicht wurden. Beispiel: {prefix}announcement Morgen um 15:00 Uhr Wartung!"
 }

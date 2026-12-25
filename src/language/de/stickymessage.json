@@ -30,6 +30,6 @@
   "err_list_error": "❌ | Beim Auflisten ist ein Fehler aufgetreten: {error}",
   "err_invalid_sub": "❌ | **{user}**, ungültiger Unterbefehl! Verwende `add`, `delete` oder `list` qwq~",
   "unknown": "unbekannt",
-  "command_guide": "Verwaltet Klebemeldungen: add zum Hinzufügen, delete zum Entfernen, list zum Auflisten.\nBeispiel: {prefix}stickymessage add #rules Regeln lesen",
+  "command_guide": "{prefix}stickymessage <add|delete|list> — Sticky-Nachrichten in Kanälen. Zum Hinzufügen Felder mit ';' trennen:\n{prefix}stickymessage add <#kanal> ; <typ> ; ... — Typ: plain (düz), embed oder webhook.\n• plain: add #kanal ; düz ; <text> [; <bild-url>]\n• embed: add #kanal ; embed ; [titel] ; <beschreibung> [; <bild-url>]\n• webhook: add #kanal ; webhook ; <name> ; <plain|embed> ; ... — eigener Name/Avatar und Embed-Modus werden unterstützt.\nZum Überspringen eines Felds 'geç'/'skip' schreiben. Ohne Argumente fragt der Bot schrittweise (je 60 s). {prefix}stickymessage delete #kanal entfernt es (Nachricht + Webhook werden aufgeräumt). {prefix}stickymessage list listet alle Sticky-Nachrichten. Beispiel: {prefix}stickymessage add #regeln ; düz ; Bitte befolgt unsere Regeln!",
   "command_description": "Fügt, entfernt oder listet klebrige Nachrichten in Kanälen."
 }

@@ -24,5 +24,5 @@
   "success_hidden": "Canale nascosto 🔒",
   "success_visible": "Canale reso visibile 🔓",
   "error_invalid_subcommand": "Sottocomandi validi: `add`, `remove`, `list`, `manage`, `lock`, `slowmode`, `hide`, `show`",
-  "command_guide": "Usa `{prefix}channel <add|remove|list|manage|lock|slowmode|hide|show> #channel` — es. `{prefix}channel lock #general` o `{prefix}channel list`."
+  "command_guide": "Gestione canali: {prefix}channel <sottocomando>.\n• add <nomi...> / remove #canale / list — crea, elimina, elenca.\n• manage #canale <view|send|manage|noview|nosend|nomange> @ruolo — permessi per ruolo (no* = nega).\n• lock|unlock [#canali] — blocca/consenti la scrittura; slowmode <0-21600s>; hide / show — visibilità del canale corrente.\nEsempio: {prefix}channel slowmode 10"
 }

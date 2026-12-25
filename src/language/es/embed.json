@@ -7,5 +7,5 @@
   "success_sent": "**{user}**, ¡la inserción se envió correctamente al canal {channel}!",
   "error_generic": "**{user}**, se produjo un error o se agotó el tiempo de espera de la operación~ Inténtelo de nuevo :c",
   "embed_footer": "Creado por: {user}",
-  "command_guide": "Crea un mensaje embed en el canal indicado.\nEjemplo: {prefix}embed #channel"
+  "command_guide": "Crea un embed en el canal indicado.\nUso: {prefix}embed #canal — el bot pide luego el título y la descripción (responde «cancel» para cancelar). Color aleatorio y pie con tu apodo.\nEjemplo: {prefix}embed #anuncios"
 }

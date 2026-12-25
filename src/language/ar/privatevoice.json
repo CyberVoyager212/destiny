@@ -15,5 +15,5 @@
   "listen_not_found": "❌ No voice channel found with that name or ID.",
   "listen_success": "✅ Private voice hub set to {channel}!",
   "command_description": "إدارة نظام القنوات الصوتية الخاصة.",
-  "command_guide": "إدارة القنوات الصوتية الخاصة: {prefix}privatevoice <create|delete|listen|setup> [اسم المركز] [اسم الفئة]؛ setup للإعداد وlisten للاستماع."
+  "command_guide": "الاستخدام: {prefix}privatevoice <create|delete|listen|setup> [اسم_المحور] [اسم_الفئة].\n• setup — إنشاء قناة صوتية hub وفئة وربط النظام.\n• create — إنشاء الـ hub داخل الفئة (خطأ إن وُجد).\n• listen <ID القناة|الاسم> — ربط قناة صوتية موجودة كمحور.\n• delete — حذف الـ hub وإلغاء الربط.\nالأسماء اختيارية (تُستخدم الافتراضية). عند دخول المستخدم للـ hub ينشئ له البوت قناة خاصة.\nمثال: {prefix}privatevoice setup خاص - فئة ; أو {prefix}privatevoice listen 123456789012345678"
 }

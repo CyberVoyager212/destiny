@@ -29,5 +29,5 @@
   "table_field_title": "Ev #{id}",
   "table_field_body": "📍 Şehir: **{city}**\n📐 Büyüklük: **{size} m²**\n🏗️ Yaş: **{age} yıl**\n💵 Alış fiyatı: **{purchase}** {purchaseEmoji}\n📊 Durum: **{status}**\n{rentLine}",
   "command_description": "Ev alır, kiraya verir, kira toplar veya satar.",
-  "command_guide": "Kullanım: {prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject>. Örnek: {prefix}house buy 120 İstanbul 5 — ev satın alır; {prefix}house kiraya veya {prefix}house sat ile işlem yaparsınız."
+  "command_guide": "{prefix}house <eylem> [parametreler] — ev ekonomisi (her kullanıcının kendi evleri var):\n• buy <metrekare> <şehir> <yaş> : ev satın alır; fiyat boyut × şehir çarpanı − yaş etkisine göre hesaplanır (örn: {prefix}house buy 120 İstanbul 5).\n• list : evlerinizi ve her evin id'sini listeler (tablo da olur).\n• kiraya <ev-id> : eve otomatik kira teklifi üretir → kiracikabul <ev-id> kabul eder / kirayareddet <ev-id> yeni teklif ister.\n• kiratopla <ev-id> : kira gelirini toplar (son tahsilattan bu yana geçen tam gün başına kira; günde 1 kez).\n• sat <ev-id> : satış teklifi üretir → satkabul <ev-id> evi satar (para gelir, ev gider) / satreddet <ev-id> yeni teklif ister.\nİngilizce takma adlar: buy,list,rent,rentaccept,rentreject,collect,sell,sellaccept,sellreject (örn: {prefix}house rent 123)."
 }

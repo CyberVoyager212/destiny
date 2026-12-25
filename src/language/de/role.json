@@ -21,6 +21,6 @@
   "more_roles": " und {count} weitere Rollen...",
   "list_title": "{user} Rollen",
   "err_invalid_sub": "Gültige Unterbefehle: `add`, `give`, `remove`, `create`, `edit`, `list`",
-  "command_guide": "Rollenverwaltung mit den Unterbefehlen add, remove, delete, create, edit und list.\nBeispiel: {prefix}role list",
+  "command_guide": "{prefix}role <add|remove|delete|create|edit|list> — Rollenverwaltung.\n• add @mitglied @rolle… : vergibt Rollen. • remove @mitglied @rolle… : entzieht Rollen. • delete @rolle… : löscht Rollen vom Server. • create <name> [farbe] [perm1,perm2] : erstellt eine Rolle (Berechtigungen kommagetrennt, z. B. ManageMessages,KickMembers). • edit @rolle [farbe] [perms] : bearbeitet eine Rolle. • list [@mitglied] : listet die Rollen eines Mitglieds (Standard: du). Beispiel: {prefix}role add @Max @VIP",
   "command_description": "Verwaltet Rollen mit Unterbefehlen add, remove, delete, create, edit und list."
 }

@@ -9,5 +9,5 @@
   "confirm_word": "conferma",
   "cancel_word": "annulla",
   "command_description": "Deletes messages.",
-  "command_guide": "Esegui `{prefix}clear <amount>` per eliminare messaggi in blocco, es. `{prefix}clear 20`."
+  "command_guide": "Elimina in blocco i messaggi nel canale.\nUso: {prefix}clear <quantità>\nEsempio: {prefix}clear 10 — elimina gli ultimi 10 messaggi; quelli più vecchi di 14 giorni richiedono 'confirm'."
 }

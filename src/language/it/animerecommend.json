@@ -17,5 +17,5 @@
   "recommend_description": "Il tuo anime fortunato di oggi: **{anime}** ✨",
   "recommend_footer": "{botName}| Anime che non hai guardato in piscina: {remaining}",
   "error_generic": "Si è verificato un errore tecnico durante il suggerimento~ 😢",
-  "command_guide": "Usa `{prefix}animerecommend [remove]` per ricevere un'anime casuale dal pool del server o rimuoverne uno."
+  "command_guide": "Consiglia un anime dal pool del server.\nUso: {prefix}animerecommend [remove]\nEsempio: {prefix}animerecommend remove — elimina il canale/sistema di raccomandazione."
 }

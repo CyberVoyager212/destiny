@@ -10,5 +10,5 @@
   "embed_menu_delete": "Ce menu se fermera automatiquement <t:{timestamp}:R>.",
   "field_next_token": "Prochain Jeton dans",
   "field_full_capacity": "⚡ Capacité Maximale !",
-  "command_guide": "Affiche vos droits de jetons IA restants et le moment du renouvellement. Exemple : {prefix}ai"
+  "command_guide": "Affiche vos droits de jetons IA restants et le délai de rechargement.\nUtilisation : {prefix}ai\nExemple : {prefix}ai — ouvre un panneau de statut en direct (alias : token)."
 }

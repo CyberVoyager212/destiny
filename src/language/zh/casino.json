@@ -26,5 +26,5 @@
   "game_loading_soon": "游戏即将开始。",
   "error_game_failed": "{user}，游戏启动失败。请重试。",
   "command_description": "打开赌场主菜单。",
-  "command_guide": "打开赌场主菜单游玩游戏：{prefix}casino，可能需要先购买门票进入。"
+  "command_guide": "打开赌场主菜单游玩游戏。\n例如 {prefix}casino。\n可能需要先购买门票进入。"
 }

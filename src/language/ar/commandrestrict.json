@@ -20,5 +20,5 @@
   "success_reset": "تم حذف كافة تكوينات قيود الأوامر للخادم!",
   "scope_guild": "على الخادم",
   "scope_channel": "على هذه القناة",
-  "command_guide": "فتح قائمة لتقييد الأوامر في قناة أو السيرفر كله: {prefix}commandrestrict، مع سلوكيات مثل الحذف أو التحذير أو التحذير ثم الحذف."
+  "command_guide": "الاستخدام: {prefix}commandrestrict — لوحة تقييد الأوامر (للأدمن، صالحة 5 دقائق).\nالأزرار:\n• \"تقييد\" — أرسل: <channel|server> <أمر|#hepsi#>. server/sunucu/guild تعني السيرفر كله، غير ذلك القناة الحالية؛ و#hepsi#/hepsi/all يحظر كل الأوامر.\n• \"سماح\" — نفس الصيغة لإزالة القاعدة.\n• \"السلوك\" — <channel|server> <delete|warn|warn_then_delete> (أو sil/uyar/uyar_sonra_sil) — الإجراء عند المخالفة.\n• \"إعادة تعيين\" — يحذف كل القواعد والاستثناءات المرتبطة.\nمثال: {prefix}commandrestrict ← \"تقييد\" ← server hepsi"
 }

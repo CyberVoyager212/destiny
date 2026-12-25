@@ -14,5 +14,5 @@
   "status_no_loan": "В настоящее время у вас нет долгов~ Кредит: **{credit}** 💎",
   "status_info": "💸 **Текущий долг:** {amount}{emoji}📅 **При получении:** {time}📊 **Ваш кредитный рейтинг:** {credit}",
   "error_invalid_subcommand": "Подкоманды: `borrow`, `pay`, `status`.",
-  "command_guide": "Use `{prefix}loan borrow <amount>`, `{prefix}loan pay <amount>` or `{prefix}loan status` to manage your loan."
+  "command_guide": "Использование: {prefix}loan <borrow|pay|status> [сумма].\n• borrow <сумма> — взять кредит (один активный; лимит=рейтинг×1000, VIP ×2000). Крупные суммы снижают рейтинг.\n• pay <сумма> — погасить (частично/полностью). Проценты: 5% в день (2% VIP), сложные; просрочка снижает рейтинг, быстрое погашение повышает.\n• status — сумма долга, дата выдачи, рейтинг.\nПример: {prefix}loan borrow 500 ; позже {prefix}loan pay 200 ; {prefix}loan status"
 }

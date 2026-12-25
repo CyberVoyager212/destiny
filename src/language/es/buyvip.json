@@ -17,5 +17,5 @@
   "error_generic_title": "Se produjo un error",
   "error_generic": "⚠️ ¡Ocurrió un error al enviar información VIP!\n\nInténtelo de nuevo más tarde.",
   "command_description": "Muestra la invitación al servidor de soporte e instrucciones de VIP.",
-  "command_guide": "Muestra la invitación al servidor de soporte y las instrucciones para comprar VIP. Ejemplo: {prefix}buyvip"
+  "command_guide": "Envía por MD las ventajas VIP y las instrucciones de compra.\nUso: {prefix}buyvip"
 }

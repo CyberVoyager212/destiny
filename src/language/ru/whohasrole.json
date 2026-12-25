@@ -6,6 +6,6 @@
   "more_members": "...и **{count}** ещё",
   "footer": "Запросил: {user}",
   "error_generic": "**{user}**, что-то пошло не так qwq~\n> Ошибка: `{error}`",
-  "command_description": "Lists users with a role.",
-  "command_guide": "Run `{prefix}whohasrole @Role` to see everyone who has that role."
+  "command_description": "Список пользователей с указанной ролью.",
+  "command_guide": "Список всех участников с указанной ролью (упоминание или ID роли).\nИспользование: {prefix}whohasrole @Роль\nПример: {prefix}whohasrole @VIP\nТребуется право «Управление ролями»."
 }

@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, la chaîne est en train d'être libérée... soyez juste patient~ >w<",
   "success_message": "# ** Nuqué par {username}** 🎉✨\nLa chaîne a été complètement effacée~",
   "error_generic": "**{user}**, pouah ! Un problème est survenu lors de la suppression de la chaîne... réessayez >.<",
-  "command_guide": "Supprime tous les messages du salon et le réinitialise. Exemple : {prefix}nuke"
+  "command_guide": "Nuke le salon : il est cloné, l'original est supprimé (tous les messages effacés) avec les mêmes réglages.\nUtilisation : {prefix}nuke\nNécessite Gérer les salons. Exemple : {prefix}nuke"
 }

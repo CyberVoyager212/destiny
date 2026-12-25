@@ -6,5 +6,5 @@
   "success_title": "Emoji Eklendi!",
   "success_description": "Emoji başarıyla sunucuya eklendi!\n**Adı:** {name}\n[Önizleme]({link})",
   "error_failed": "Emoji eklenirken bir hata oluştu! Slotlar dolu olabilir, link geçersiz olabilir ya da dosya boyutu çok büyüktür. 😵",
-  "command_guide": "Kullanım: {prefix}addemoji <emoji veya bağlantı> [isim]. Örnek: {prefix}addemoji 😀 emoji_adı. Emoji doğrudan veya görsel bağlantısıyla verilebilir."
+  "command_guide": "Sunucuya özel emoji ekler.\nKullanım: {prefix}addemoji <emoji veya link> [isim]\nÖrnek: {prefix}addemoji https://.../emoji.png cool_emoji"
 }

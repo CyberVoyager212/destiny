@@ -13,5 +13,5 @@
   "reset_user_field": "Пользователь",
   "reset_balance_field": "Новый Баланс",
   "error_invalid_subcommand": "Допустимые подкоманды: «добавить», «удалить», «установить», «сбросить».",
-  "command_guide": "Use `{prefix}money <add|remove|set|reset> @user [amount]` to manage user balances, e.g. `{prefix}money add @user 100`."
+  "command_guide": "Использование (админ): {prefix}money <add|remove|set|reset> @пользователь [сумма].\n• add @user <сумма> — начислить; remove @user <сумма> — списать; set @user <сумма> — установить баланс.\n• reset @user — обнулить баланс; reset all — обнулить балансы ВСЕХ участников.\nПример: {prefix}money add @Иван 1000 ; {prefix}money reset all"
 }

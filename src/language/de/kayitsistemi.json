@@ -35,6 +35,6 @@
   "error_invalid_name": "❌ Ungültiger Name!Sie können es nicht leer lassen.",
   "autoname_success": "✅ Automatischer Name auf **{name}** gesetzt!",
   "delete_success": "✅ Registrierungssystem und alle erstellten Rollen/Kanäle gelöscht.",
-  "command_guide": "Öffnet das Menü zum Einrichten der Registrierung: wähle Setup für Rollen und Kanal, Autoname für automatische Namen und Delete zum Entfernen.\nBeispiel: {prefix}registersystem",
+  "command_guide": "{prefix}kayitsistemi (Alias: registersystem) öffnet das Registrierungs-Systemmenü (5 Min. gültig).\n• 'Einrichten'-Button: fragt den Modus ab — antworte 'normal' oder 'cinsiyet' (gender). Der Bot erstellt automatisch: die Unregistriert-Rolle (in allen anderen Kanälen verborgen), eine Staff-Rolle und einen #kayıtsız-Kanal, den nur Registrierte sehen. Im Geschlechter-Modus kommen zusätzlich Männer-/Frauen-Rollen dazu.\n• 'Auto-Name'-Button: legt den Standard-Spitznamen nach der Registrierung fest.\n• 'Löschen'-Button: entfernt das gesamte System samt Rollen/Kanälen/Einstellungen.",
   "command_description": "Öffnet das Einrichtungsmenü für das Server-Registrierungssystem."
 }

@@ -27,5 +27,5 @@
   "system_uptime_format": "{minutes}min",
   "footer": "Solicitado por: {username}",
   "error_generic": "Hubo un problema al recuperar la información del bot 😢 Vuelve a intentarlo más tarde~",
-  "command_guide": "Muestra información detallada y el estado de actividad del bot. Ejemplo: {prefix}botinfo"
+  "command_guide": "Muestra información detallada del bot: uptime, servidores, usuarios, ping, memoria y más.\nUso: {prefix}botinfo"
 }

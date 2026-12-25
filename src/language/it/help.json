@@ -41,7 +41,7 @@
   "error_loading_menu": "Si è verificato un errore durante il caricamento del menu Guida.",
   "command_description": "Scopri i comandi! Mostra il menu delle categorie o i dettagli del comando",
   "error_category_not_found": "Categoria non trovata.",
-  "command_guide": "Esegui `{prefix}help` per il menu delle categorie o `{prefix}help <comando>` per i dettagli di un comando.",
+  "command_guide": "{prefix}help mostra il menu dei comandi per categorie con un pulsante di ricerca.\n{prefix}help <comando> mostra i dettagli: uso, cooldown, permessi ed esempi.\nEsempio: {prefix}help balance",
   "command_detail_guide": "Guida",
   "command_detail_renamed": "Risponde anche a"
 }

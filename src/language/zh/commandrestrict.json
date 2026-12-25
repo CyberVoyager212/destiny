@@ -20,5 +20,5 @@
   "success_reset": "服务器所有命令限制配置均已删除！",
   "scope_guild": "在服务器上",
   "scope_channel": "在这个频道上",
-  "command_guide": "打开菜单限制频道或整个服务器可用的命令：{prefix}commandrestrict，可设置删除、警告或警告后删除等行为。"
+  "command_guide": "用法：{prefix}commandrestrict — 命令限制面板（管理员，5分钟有效）。\n按钮：\n• “限制” — 发送：<channel|server> <命令|#hepsi#>。server/sunucu/guild 表示全服，否则为当前频道；#hepsi#/hepsi/all 禁止所有命令。\n• “允许” — 相同格式，用于解除规则。\n• “行为” — <channel|server> <delete|warn|warn_then_delete>（或 sil/uyar/uyar_sonra_sil）— 违规处理方式。\n• “重置” — 清除所有规则及相关豁免。\n示例：{prefix}commandrestrict → “限制”→ 输入：server hepsi"
 }

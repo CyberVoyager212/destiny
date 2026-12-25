@@ -3,5 +3,5 @@
   "success_vip": "👑 **[VIP]** | Notre généreux philanthrope **{user}** a fait don de **{amount}** à notre précieux membre VIP ! ✨👑\nVotre nouveau solde total : **{total}** {emoji}",
   "success_normal": "**{user}** vous a fait don de **{amount}** !\nVous possédez actuellement **{total}** {emoji}au total~",
   "error_generic": "Il y a eu un problème pendant le processus de demande ~ Veuillez réessayer :c",
-  "command_guide": "Mendie de l'argent pour gagner des récompenses. Exemple : {prefix}beg"
+  "command_guide": "Mendie de l'argent ; chaque réussite ajoute des pièces à votre solde.\nUtilisation : {prefix}beg\nNote : délai de 300 secondes ; les VIP gagnent plus."
 }

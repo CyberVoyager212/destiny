@@ -6,5 +6,5 @@
   "error_dm_closed": "**{user}**, si è verificato un errore durante il recupero della mappa~ :c\n> Your DM box may be closed!",
   "dm_map_message": "Mappa per **{location}** 🗺️",
   "success_sent": "**{user}**, mappa inviata al tuo DM~ 📬✨",
-  "command_guide": "Usa `{prefix}map <luogo>` per ricevere una mappa di un posto via DM."
+  "command_guide": "Invia uno screenshot della mappa di una località (OpenStreetMap) direttamente nei tuoi DM.\nUso: {prefix}map <località>\nEsempio: {prefix}map Roma"
 }

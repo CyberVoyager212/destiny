@@ -86,5 +86,5 @@
   "error_unknown": "Unknown error",
   "panel_expired": "Panel expired. Re-run the command to reopen it.",
   "command_description": "Manages server auto-moderation settings from an advanced panel.",
-  "command_guide": "Usage: {prefix}otomod. Example: {prefix}otomod — configure profanity filter, ignored roles/channels and command restrictions."
+  "command_guide": "{prefix}otomod opens the interactive auto-moderation panel (5 min).\nFrom the panel you can: toggle the whole system, pick a feature from the menu, export/import settings as JSON, or reset everything.\nFeatures: profanity (bad words), antispam, antiinvite, antilink, massmention, anticaps, repeated (message spam), antiattachment, emojiSpam, minAccountAge.\nFor each feature press 'Configure' and send key=value pairs (e.g. action=delete, threshold=5) or JSON; action values: delete, warn, mute, kick, ban. Profanity: add <word> / remove <word> / list. Exemptions: addrole @role, removerole @role, addchan #channel, removechan #channel."
 }

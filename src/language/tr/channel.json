@@ -24,5 +24,5 @@
   "success_hidden": "Kanal gizlendi 🔒",
   "success_visible": "Kanal görünür hale getirildi 🔓",
   "error_invalid_subcommand": "Geçerli alt komutlar: `add`, `remove`, `list`, `manage`, `lock`, `slowmode`, `hide`, `show`",
-  "command_guide": "Kullanım: {prefix}channel <add|remove|list|manage|lock|slowmode|hide|show> #kanal [izin] [@rol]. Örnek: {prefix}channel add oyun veya {prefix}channel slowmode #genel 5."
+  "command_guide": "{prefix}channel <altkomut> — kanal yönetimi (MANAGE_CHANNELS gerekir):\n• add <isim1> <isim2>… : metin kanalları oluşturur.\n• remove #kanal… : kanalları siler.\n• list : görebildiğin kanalları kategori ağacıyla listeler.\n• manage #kanal <view|noview|send|nosend|manage|nomange> @rol… : izni rol(ler)e açar/kapatır. 'no' öneki izni KAPATIR: noview=göremez, nosend=mesaj atamaz, nomange=kanalı yönetemez. Örnek: {prefix}channel manage #genel nosend @YeniÜye\n• lock|unlock [#kanal] : mesaj yazmayı admin olmayan tüm rollere kapatır/açar (kanal yoksa mevcut kanal).\n• slowmode <saniye> : mevcut kanalda 0-21600 sn yavaş mod (0=kapalı).\n• hide / show : mevcut kanalı @everyone'ya gizler/gösterir."
 }

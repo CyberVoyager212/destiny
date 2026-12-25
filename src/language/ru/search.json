@@ -1,5 +1,5 @@
 {
-  "command_description": "Он выполняет поиск в Google и показывает результаты.",
+  "command_description": "Ищет в Google и показывает результаты.",
   "error_no_query": "Введите слово, которое хотите найти~ :c",
   "searching": "Поиск `{query}`...",
   "error_no_results": "По запросу `{query}`~ результатов не найдено 😢",
@@ -11,5 +11,5 @@
   "button_close": "✕ Закрыть",
   "button_next": "Далее ▶",
   "error_generic": "При поиске произошла ошибка~ :c",
-  "command_guide": "Run `{prefix}search <query>` to search Google and view results."
+  "command_guide": "Ищет в Google и показывает по 5 результатов на страницу с кнопками ◀/▶.\nИспользование: {prefix}search <запрос>\nПример: {prefix}search discord bot\nПсевдоним: {prefix}websearch"
 }

@@ -17,5 +17,5 @@
   "recommend_description": "Dein Glücks-Anime heute: **{anime}** ✨",
   "recommend_footer": "{botName}| Anime, den Sie im Pool noch nicht gesehen haben: {remaining}",
   "error_generic": "Beim Erstellen des Vorschlags ist ein technischer Fehler aufgetreten~ 😢",
-  "command_guide": "Empfiehlt einen Anime aus dem Server-Pool; mit \"remove\" kannst du einen Eintrag entfernen. Beispiel: {prefix}animerecommend remove"
+  "command_guide": "Empfiehlt einen Anime aus dem Server-Pool.\nVerwendung: {prefix}animerecommend [remove]\nBeispiel: {prefix}animerecommend remove — löscht den Empfehlungs-Kanal/das System."
 }

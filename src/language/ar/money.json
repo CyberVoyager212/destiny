@@ -13,5 +13,5 @@
   "reset_user_field": "مستخدم",
   "reset_balance_field": "توازن جديد",
   "error_invalid_subcommand": "الأوامر الفرعية الصالحة: `add`، `remove`، `set`، `reset`",
-  "command_guide": "ضبط رصيد المستخدم (للمسؤولين): {prefix}money <add|remove|set|reset> @مستخدم [المبلغ]، مثلاً {prefix}money add @مستخدم 1000."
+  "command_guide": "الاستخدام (للأدمن): {prefix}money <add|remove|set|reset> @مستخدم [مبلغ].\n• add @مستخدم <مبلغ> — إضافة؛ remove @مستخدم <مبلغ> — خصم؛ set @مستخدم <مبلغ> — تعيين الرصيد.\n• reset @مستخدم — تصفير رصيد مستخدم؛ reset all — تصفير أرصدة كل الأعضاء.\nمثال: {prefix}money add @أحمد 1000 ; {prefix}money reset all"
 }

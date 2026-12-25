@@ -36,5 +36,5 @@
   "autoname_success": "✅ 自动名称已设置为 **{name}**！",
   "delete_success": "✅ 注册系统及所有已创建的角色/频道已删除。",
   "command_description": "打开服务器注册系统设置菜单。",
-  "command_guide": "打开注册系统设置菜单：{prefix}registersystem（别名 {prefix}kayitsistemi），可配置注册频道、未注册角色、性别角色与自动命名等。"
+  "command_guide": "用法：{prefix}kayitsistemi（别名：{prefix}registersystem、{prefix}register）— 服务器注册系统面板（需管理服务器权限），面板5分钟有效。\n按钮：\n• “设置” — 机器人询问模式：normal（普通）或 gender/cinsiyet（按性别）。将创建“未注册”身份组、仅该组可见的频道、工作人员身份组；性别模式下还会创建男/女身份组。“未注册”组被禁止查看其他所有频道。\n• “自动昵称” — 发送给新成员的默认昵称。\n• “删除” — 删除所有已创建的身份组、频道和设置。\n示例：{prefix}kayitsistemi → 点“设置”→ 回复：gender"
 }

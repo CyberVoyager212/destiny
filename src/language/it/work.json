@@ -13,6 +13,6 @@
   "job_intern": "Stagista",
   "job_surveyor": "Sondaggista",
   "job_translator": "Traduttore",
-  "command_description": "Work to earn money.",
-  "command_guide": "Esegui `{prefix}work` per lavorare e guadagnare soldi (ha cooldown)."
+  "command_description": "Lavora per guadagnare denaro.",
+  "command_guide": "Lavora a un lavoro casuale per guadagnare denaro; cooldown di 60 s e i VIP guadagnano di più.\nUso: {prefix}work\nEsempio: {prefix}work"
 }

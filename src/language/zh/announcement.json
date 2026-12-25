@@ -7,5 +7,5 @@
   "embed_footer": "公告发布者：{sender}",
   "error_send": "**{user}**，发送公告消息时出错~请重试:c",
   "dm_title": "📢 **公告**",
-  "command_guide": "向所有成员发送公告私信：{prefix}announcement <消息>，标题会自动使用每位成员偏好的语言。"
+  "command_guide": "用法：{prefix}announcement <公告内容>。\n机器人会把这条消息以私信方式发送给服务器里的每一位成员，顶部标题会自动使用收件人自己设置的语言；全部发完后会报告成功与失败的数量。机器人账号会被自动跳过。\n注意：此命令需要管理员权限，且发送量大时需要一些时间。\n示例：{prefix}announcement 明天15:00服务器维护，请提前保存！"
 }

@@ -11,5 +11,5 @@
   "btn_confirm": "Conferma ✅",
   "btn_cancel": "Annulla ❌",
   "command_description": "Transfer money.",
-  "command_guide": "Usa `{prefix}transfer <membro> <importo>` per inviare soldi a un altro utente."
+  "command_guide": "Trasferisce denaro a un membro (richiede conferma tramite pulsante; non disponibile se hai un prestito attivo).\nUso: {prefix}transfer @membro <importo>\nEsempio: {prefix}transfer @amico 200"
 }

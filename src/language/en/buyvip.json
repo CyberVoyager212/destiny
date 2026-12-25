@@ -17,5 +17,5 @@
   "error_generic_title": "Error Occurred",
   "error_generic": "⚠️ An error occurred while sending VIP information!\n\nPlease try again later.",
   "command_description": "Shows VIP purchase instructions and the support server invite.",
-  "command_guide": "Usage: {prefix}buyvip. Example: {prefix}buyvip — displays VIP purchase steps and the support server link."
+  "command_guide": "Sends VIP benefits and purchase instructions to your DMs.\nUsage: {prefix}buyvip"
 }

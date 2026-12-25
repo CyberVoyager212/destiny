@@ -24,5 +24,5 @@
   "error_invalid_usage": "حسنًا، يبدو أن الأمر لم يتم استخدامه بشكل صحيح. يمكنك كتابة \"تقرير المساعدة\" للحصول على المساعدة~",
   "error_generic": "عفوًا، حدث خطأ غير متوقع ~ هل يمكنك المحاولة مرة أخرى؟",
   "extra_photo_title": "📎 صورة إضافية #{number}",
-  "command_guide": "إرسال بلاغ: {prefix}report <النص> [صورة]؛ للرد على بلاغ: {prefix}report reply <ID> <الرسالة>؛ وللمسؤولين حذف بلاغ: {prefix}report delete <ID>."
+  "command_guide": "الاستخدام: {prefix}report <النص> [مرفق].\nيعرض البوت معاينة مع معرف البلاغ — أجب \"evet\"/\"yes\" للإرسال للأدمن خاصاً (مع الصور) أو \"hayır\"/\"no\" للإلغاء.\nللأدمن: {prefix}report reply <id> <رد> — يصل الرد لصاحب البلاغ خاصاً؛ {prefix}report delete <id> — حذف البلاغ.\nمثال: {prefix}report أمر الرصيد لا يعمل"
 }

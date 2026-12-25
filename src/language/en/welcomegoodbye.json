@@ -20,5 +20,5 @@
   "error_outgoing_not_found": "Goodbye channel not found~",
   "success_setup": "Welcome-Goodbye system successfully configured~",
   "error_save": "An error occurred while saving settings!",
-  "command_guide": "Usage: {prefix}welcomegoodbye. Example: {prefix}welcomegoodbye — configure welcome/goodbye settings and auto-role from the menu."
+  "command_guide": "Sets up the welcome/goodbye system. Run {prefix}welcomegoodbye, press 'Setup System' in the menu and send ONE message in this format:\n<#join-channel> ; <#leave-channel> ; join message ; leave message [; autorole type @roles] [; autoname type name]\nPlaceholders: $etiket = member mention, $sayı = member count, $katılım = join date (join message only), $davet = inviter (join message only), $embed;Title = turns the message into an embed (the rest becomes the description).\nAutorole/autoname types: user or bot. Example:\n#welcome ; #goodbye ; Welcome $etiket! ; Bye $etiket ; autorole user @Member @VIP ; autoname user Welcome-$etiket\nThe Disable button turns the system off; the menu expires after 5 minutes."
 }

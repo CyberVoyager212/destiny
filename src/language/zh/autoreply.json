@@ -26,5 +26,5 @@
   "l_title_field": "标题",
   "err_invalid_sub": "❌ | **{user}**，无效的子命令！用法：`{prefix}autoreply add/delete/list/help`。",
   "command_description": "管理自动回复系统。",
-  "command_guide": "自动回复管理：{prefix}autoreply add <触发词> <回复> 添加，delete 删除，list 列出全部，help 查看帮助。"
+  "command_guide": "用法：{prefix}autoreply <add|delete|list|help>。\n添加：{prefix}autoreply add <触发词> ; <回复> ; <embed 0/1> ; <精确匹配 0/1> ; [标题] ; [选项]\n• embed=1 时回复为嵌入消息（此时标题必填）；exact=1 仅完全匹配，0 包含即触发。\n• 选项用逗号分隔：mention（提及作者）、delete（删除触发消息）、dm、webhook、typing、ephemeral、ephemeralSec=5。\n{prefix}autoreply delete <触发词> 删除；{prefix}autoreply list 列表；{prefix}autoreply help 详细帮助。\n示例：{prefix}autoreply add 你好 ; 你好！ ; 0 ; 1 ; mention,delete"
 }

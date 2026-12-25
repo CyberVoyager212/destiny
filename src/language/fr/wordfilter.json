@@ -20,5 +20,5 @@
   "list_footer": "Total : {count}mots",
   "list_note": "Le premier mot {limit}s'affiche.",
   "error_generic": "Une erreur s'est produite lors de l'exécution de la commande ~",
-  "command_guide": "Ouvre le menu avancé de filtrage de mots pour ajouter ou retirer des mots interdits. Exemple : {prefix}wordfilter"
+  "command_guide": "Menu du filtre de mots (expire après 5 min, affiche le nombre de mots bloqués).\n• Ajouter un mot — tapez le mot ou la phrase à bloquer (max 200 caractères).\n• Supprimer le mot — retire une entrée ; Liste — affiche tous les mots/expressions bloqués.\nExemple : {prefix}wordfilter"
 }

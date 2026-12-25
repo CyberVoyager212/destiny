@@ -8,5 +8,5 @@
   "preview_title": "Preview",
   "preview_message": "Hello! This is how messages will look in {language}.",
   "command_description": "Change and save your preferred bot language.",
-  "command_guide": "Usage: {prefix}language. Example: {prefix}language — pick Turkish or English from the language menu."
+  "command_guide": "{prefix}language — opens the language selection menu. Pick your language from the dropdown; the choice is saved permanently and bot replies come in your selected language. Your current language is marked in the menu. Supported: Turkish, English, German, French, Spanish, Russian, Italian, Chinese, Arabic."
 }

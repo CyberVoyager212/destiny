@@ -8,5 +8,5 @@
   "preview_title": "Önizleme",
   "preview_message": "Merhaba! Mesajlar {language} dilinde böyle görünecek.",
   "command_description": "Bot dil tercihinizi değiştirir ve kaydeder.",
-  "command_guide": "Kullanım: {prefix}language. Örnek: {prefix}language — dil menüsünden Türkçe veya İngilizce seçersiniz."
+  "command_guide": "{prefix}language — dil seçim menüsünü açar. Açılır menüden dilinizi seçin; tercih kalıcı olarak kaydedilir ve bot yanıtları seçtiğiniz dilde gelir. Mevcut dil menüde işaretlidir. Desteklenen diller: Türkçe, İngilizce, Almanca, Fransızca, İspanyolca, Rusça, İtalyanca, Çince, Arapça."
 }

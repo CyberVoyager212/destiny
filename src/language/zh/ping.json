@@ -7,5 +7,5 @@
   "client_latency": "客户端延迟",
   "footer": "请求者：{user}",
   "error_generic": "**{user}**，无法测量ping值~😢请耐心等待！",
-  "command_guide": "测量机器人 API 与客户端延迟：{prefix}ping。"
+  "command_guide": "测量机器人 API 与客户端延迟。\n例如 {prefix}ping。"
 }

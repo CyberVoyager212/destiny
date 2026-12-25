@@ -3,5 +3,5 @@
   "success_vip": "👑 **[VIP]** | Our generous benefactor **{user}** donated **{amount}** to you, valued VIP member! ✨👑\nYour new total balance: **{total}** {emoji}",
   "success_normal": "**{user}** donated **{amount}** to you!\nYou now have **{total}** {emoji} in total~",
   "error_generic": "A problem occurred during beg~ Please try again :c",
-  "command_guide": "Usage: {prefix}beg. Example: {prefix}beg — you beg and receive a random amount of money."
+  "command_guide": "Beg for money; each successful beg adds coins to your balance.\nUsage: {prefix}beg\nNote: 300 second cooldown; VIP users earn more."
 }

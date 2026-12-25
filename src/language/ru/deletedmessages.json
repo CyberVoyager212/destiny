@@ -15,5 +15,5 @@
   "button_prev": "◀️ Предыдущий",
   "button_next": "Дальше ▶️",
   "button_last": "Последний ⏩",
-  "command_guide": "Use `{prefix}deletedmessages` to list recent deletions, `delete <user> [time]` to remove records, or `download` to export."
+  "command_guide": "Использование: {prefix}deletedmessages (алиас {prefix}dmsgs).\n• Без аргументов — постраничный список недавно удалённых сообщений с временем удаления (по 10, кнопки, 2 минуты).\n• delete <номер> — удалить одну запись (только админ-боты).\n• delete <имя> — удалить все записи пользователя.\n• download (или indir) — скачать список файлом deletedMessages.txt.\nПример: {prefix}deletedmessages ; {prefix}dmsgs download"
 }

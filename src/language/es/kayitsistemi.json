@@ -35,6 +35,6 @@
   "error_invalid_name": "❌ ¡Nombre inválido! No puedes dejarlo vacío.",
   "autoname_success": "✅ ¡Nombre automático establecido en **{name}**!",
   "delete_success": "✅ Sistema de registro y todos los roles/canal creados eliminados.",
-  "command_guide": "Abre el menú de configuración del registro: elige Setup para roles y canal, Autoname para nombres automáticos y Delete para eliminar.\nEjemplo: {prefix}registersystem",
+  "command_guide": "Abre el menú del sistema de registro (caduca a los 5 min).\n• Setup: crea automáticamente el rol «no registrado», el canal y los roles de género (modo `gender` o `normal`).\n• Autoname: define el prefijo del apodo de los nuevos miembros (ej. `Usuario` → `Usuario#1234`).\n• Delete: elimina el sistema y los roles/canales creados.\nEjemplo: {prefix}registersystem y luego el botón Setup, modo gender.",
   "command_description": "Abre el menú de configuración del sistema de registro del servidor."
 }

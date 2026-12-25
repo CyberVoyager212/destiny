@@ -31,5 +31,5 @@
   "check_expired": "La sourdine {user}a expiré !",
   "check_result": "**{user}** fin de sourdine : <t:{timestamp}:R>",
   "remove_success": "Système muet supprimé avec succès !",
-  "command_guide": "Ouvre le menu de sourdine avancé pour les autorisés ; les autres voient leur propre durée de sourdine. Exemple : {prefix}advancedmute 30m"
+  "command_guide": "Ouvre le menu de sourdine avancé pour les utilisateurs autorisés (sourdine / retirer / vérifier le temps / supprimer le système).\nUtilisation : {prefix}advancedmute [durée]\nNon autorisé : {prefix}advancedmute <durée> affiche votre temps de sourdine restant. Alias : amute."
 }

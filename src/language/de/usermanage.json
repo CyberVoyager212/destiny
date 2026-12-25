@@ -98,5 +98,5 @@
   "banned_role_name": "Gebannt",
   "mute_timeout_reason": "Zeitlich begrenzte Stummschaltung: {minutes} Minuten (Moderator: {by})",
   "warn_ban_reason": "5 Verwarnungen erreicht.",
-  "command_guide": "Öffnet das Verwaltungsmenü für den angegebenen Nutzer mit Moderationsaktionen wie Kick, Ban oder Timeout.\nBeispiel: {prefix}usermanage @user"
+  "command_guide": "{prefix}usermanage @nutzer (oder ID/Benutzername) — öffnet ein Moderationsmenü für das Zielmitglied (5 Min.). Aktionen: ban, invisban, softban, unban, kick, warn, mute, DM senden, Botban-Liste, VIP geben, Spitznamen ändern, Rollen verwalten, Mod-Notizen. Buttons erscheinen je nach Berechtigung; Infos zum Ziel (Status, Rollen, Kontoalter, letzte Notizen) stehen im Embed. Beispiel: {prefix}usermanage @Spammer"
 }

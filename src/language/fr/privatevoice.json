@@ -14,6 +14,6 @@
   "delete_success": "✅ Système de vocal privé et salon hub supprimés.",
   "listen_not_found": "❌ Aucun salon vocal trouvé avec ce nom ou cet ID.",
   "listen_success": "✅ Hub de vocal privé défini sur {channel} !",
-  "command_guide": "Gère les salons vocaux privés : create/setup configurent le hub et la catégorie, delete les supprime, listen active l'écoute.\nExemple : {prefix}privatevoice setup Lobby Général",
+  "command_guide": "Salons vocaux privés (join-to-create).\n• setup [nom-hub] [nom-catégorie] ou create — crée la catégorie et le salon hub ; les membres qui rejoignent le hub obtiennent un salon privé.\n• listen [nom-ou-id] — utilise un salon vocal existant comme hub.\n• delete — supprime le hub et la config.\nExemple : {prefix}privatevoice setup Lobby Général",
   "command_description": "Gère le système de salons vocaux privés."
 }

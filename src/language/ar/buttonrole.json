@@ -15,5 +15,5 @@
   "usage_emoji": "emoji",
   "usage_role2": "@role2",
   "usage_emoji2": "emoji",
-  "command_guide": "إنشاء نظام رتب بأزرار إيموجي: {prefix}buttonrole setup @رتبة ; 😀 ; @رتبة2 ; 🔥؛ وللحذف استخدم {prefix}buttonrole remove."
+  "command_guide": "الاستخدام: {prefix}buttonrole setup @رتبة ; إيموجي ; @رتبة2 ; إيموجي2 [; ...] — أزواج \"رتبة ; إيموجي\" تفصلها الفاصلة المنقوطة (زوج واحد على الأقل، 5 أزرار في الصف).\nيرسل البوت لوحة بأزرار إيموجي: الضغط الأول يمنح الرتبة والثاني يسحبها.\nحذف اللوحة: {prefix}buttonrole remove.\nمثال: {prefix}buttonrole setup @VIP ; 👑 ; @ألعاب ; 🎮 ; @موسيقى ; 🎧"
 }

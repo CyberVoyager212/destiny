@@ -14,5 +14,5 @@
   "status_no_loan": "Sie sind derzeit schuldenfrei~ Gutschrift: **{credit}** 💎",
   "status_info": "💸 **Aktuelle Schulden:** {amount}{emoji}📅 **Bei Erhalt:** {time}📊 **Ihre Kreditwürdigkeit:** {credit}",
   "error_invalid_subcommand": "Unterbefehle: „borrow“, „pay“, „status“.",
-  "command_guide": "Verwaltet Kredite: borrow zum Aufnehmen, pay zum Zurückzahlen, status für den aktuellen Stand.\nBeispiel: {prefix}loan borrow 500"
+  "command_guide": "{prefix}loan <borrow|pay|status> <betrag> — Kredit-System.\n• borrow <betrag> : nimmt einen Kredit auf (nur ein aktiver Kredit gleichzeitig; Limit = Bonität ×1000, ×2000 für VIP). Große Beträge senken die Bonität.\n• pay <betrag> : tilgt Schulden; pro Tag fallen 5 % Zinsen an (2 % VIP), frühe Volltilgung erhöht die Bonität.\n• status : zeigt Schuldenbetrag, Startzeit und Bonität. Beispiel: {prefix}loan borrow 500"
 }

@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} |排行榜",
   "embed_footer": "列出的用户总数为 {count}。",
   "unknown_user": "未知用户",
-  "command_guide": "查看金钱排行榜：{prefix}leaderboard。"
+  "command_guide": "查看金钱排行榜。\n例如 {prefix}leaderboard。"
 }

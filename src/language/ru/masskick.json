@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**, если ты не скажешь мне, кого мне выбросить, я просто буду смотреть... :<",
   "success_message": "**{user}**, транзакция завершена!\n👢 **Успешно отправлено:** {success} человек.\n{error_emoji} **Неудавшиеся:** {failed} человек ~ Думаю, они оказались немного сварливыми :c",
   "kick_reason": "Массовая утилизация – авторизовано: {moderator}",
-  "command_guide": "Admins: use `{prefix}masskick @user1 @user2 ...` to kick multiple users at once."
+  "command_guide": "Исключает из сервера всех упомянутых пользователей одним действием.\nИспользование: {prefix}masskick @пользователь1 @пользователь2 ...\nПример: {prefix}masskick @пользователь1 @пользователь2"
 }

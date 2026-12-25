@@ -31,5 +31,5 @@
   "err_invalid_sub": "❌ | **{user}**, invalid subcommand! Use `add`, `delete` or `list` qwq~",
   "unknown": "unknown",
   "command_description": "Adds, removes, or lists sticky messages in channels.",
-  "command_guide": "Usage: {prefix}stickymessage <add|delete|list>. Example: {prefix}stickymessage add Follow our rules! — the message stays pinned in the channel."
+  "command_guide": "{prefix}stickymessage <add|delete|list> — sticky messages in channels. To add inline, separate fields with ';':\n{prefix}stickymessage add <#channel> ; <type> ; ... — type: plain (düz), embed, or webhook.\n• plain: add #chan ; düz ; <text> [; <image-url>]\n• embed: add #chan ; embed ; [title] ; <description> [; <image-url>]\n• webhook: add #chan ; webhook ; <name> ; <plain|embed> ; ... — custom name/avatar and embed mode supported.\nType 'geç'/'skip' to skip a field. Without args the bot asks step by step (60 s each). {prefix}stickymessage delete #channel removes it (message + webhook cleaned). {prefix}stickymessage list lists all sticky messages. Example: {prefix}stickymessage add #rules ; düz ; Please follow our rules!"
 }

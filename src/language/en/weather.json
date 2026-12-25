@@ -1,5 +1,5 @@
 {
-  "command_description": "Shows the 7-day weather forecast.",
+  "command_description": "Shows 7-day weather forecast.",
   "error_no_city": "**{user}**, enter a city name~ :c",
   "error_city_notfound": "**{user}**, city \"{city}\" not found~ :c",
   "error_fetch": "**{user}**, a problem occurred while fetching weather~ :c",
@@ -7,5 +7,5 @@
   "current_weather": "**Now:** `{temp}°C`  💨 `{wind} km/h {dir}`",
   "forecast_title": "📅 7-Day Forecast",
   "embed_footer": "Requested by {requester} • Open-Meteo",
-  "command_guide": "Usage: {prefix}weather <city>. Example: {prefix}weather London — lists the 7-day forecast."
+  "command_guide": "Shows a 7-day weather forecast with icons and wind direction.\nUsage: {prefix}weather <city>\nExample: {prefix}weather London"
 }

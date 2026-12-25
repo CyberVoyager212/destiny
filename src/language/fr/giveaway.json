@@ -31,5 +31,5 @@
   "list_empty": "Il n'y a pas de cadeau actif sur le serveur ~",
   "winner_label": "Gagnant",
   "winners_label": "Gagnants",
-  "command_guide": "Gère les giveaways avec les sous-commandes start, end, cancel et list.\nExemple : {prefix}giveaway start 1h @Rôle Prix"
+  "command_guide": "Sorteos (réaction 🎉 pour participer).\n• start <durée> <gagnants> <prix> — ex. start 1h 2 Nitro (durées : 10s, 5m, 2h, 1d...).\n• end / cancel <id-du-message> — terminer ou annuler ; list — giveaways actifs.\nExemple : {prefix}giveaway start 1h 1 Un Nitro"
 }

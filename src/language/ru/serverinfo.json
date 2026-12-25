@@ -10,6 +10,6 @@
   "field_boost": "Бусты",
   "error_send_embed": "{user}, не удалось отправить карточку информации.",
   "error_generic": "{user}, произошла ошибка: {error}",
-  "command_description": "Server information.",
-  "command_guide": "Run `{prefix}serverinfo` to display basic info about the server."
+  "command_description": "Показывает основную информацию о сервере.",
+  "command_guide": "Показывает основную информацию о сервере: название, владелец, число участников/каналов и т.д.\nИспользование: {prefix}serverinfo\nПример: {prefix}serverinfo"
 }

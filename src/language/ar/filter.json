@@ -9,5 +9,5 @@
   "success_channel_list": "مرشحات {channel}:\n\"{filters}\".",
   "error_no_server_filters": "لا يوجد حاليًا أي مرشحات محددة على الخادم~",
   "success_server_list": "مرشحات الخادم:\n{filters}",
-  "command_guide": "فلترة رسائل القناة: {prefix}filter <add|remove|list> [#قناة] [كلمة1,كلمة2]، مثلاً {prefix}filter add #دردشة إعلان,سبام."
+  "command_guide": "الاستخدام: {prefix}filter <add|remove|list> [#قناة] [كلمة1,كلمة2,...].\nالكلمات بفواصل وتُطبق على القناة المحددة (أو الحالية).\nالأنواع: كلمة عادية، #number# (أرقام)، #word# (كلمات)، #url# (روابط)؛ البادئة ! تعكس (حظر الكل عدا التطابق).\n• add إضافة؛ remove إزالة (بدون كلمات يمسح القناة)؛ list عرض (بدون قناة يعرض الكل).\nمثال: {prefix}filter add #عام إعلان,spam,#url# ; {prefix}filter list"
 }

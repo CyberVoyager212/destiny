@@ -29,5 +29,5 @@
   "table_field_title": "Дом #{id}",
   "table_field_body": "📍 Город: **{city}**\n📐 Площадь: **{size} m²**\n🏗️ Возраст: **{age} лет**\n💵 Цена покупки: **{purchase}** {purchaseEmoji}\n📊 Статус: **{status}**\n{rentLine}",
   "command_description": "Buy, rent and sell houses.",
-  "command_guide": "Use `{prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject>` — e.g. `{prefix}house buy 100` or `{prefix}house list` to view houses."
+  "command_guide": "Использование: {prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject> [параметры].\n• buy <размер> <город> <возраст> — купить дом. Цена=размер×2000×коэф.города−возраст×1000 (мин. 5000); при наличии дома +25%. Города — турецкие (Istanbul, Ankara, Izmir...).\n• list (алиасы table/tablo) — таблица ваших домов с ID.\n• rent <id> — выставить в аренду (бот даёт предложение); rentaccept <id>/rentreject <id> — принять/отклонить (отказ = новое предложение).\n• collect <id> — забрать аренду (не чаще раза в сутки).\n• sell <id> — продать; sellaccept <id>/sellreject <id> — принять/отклонить цену.\nПример: {prefix}house buy 120 Istanbul 5 ; затем {prefix}house list чтобы узнать ID"
 }

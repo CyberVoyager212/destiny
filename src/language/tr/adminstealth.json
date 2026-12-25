@@ -8,5 +8,5 @@
   "error_restore_hierarchy": "Gizli mod süren bitti fakat rol sıralamam senin rollerini geri yüklemeye yetmiyor (Hiyerarşi hatası)! 😵",
   "success_restored": "Gizli mod sona erdi~ roller geri yüklendi! >_<",
   "error_restore_failed": "Gizli mod sona erdi fakat bilinmeyen bir hata yüzünden roller geri yüklenemedi~ uwu 😵",
-  "command_guide": "Kullanım: {prefix}adminstealth [süre]. Örnek: {prefix}adminstealth 10m. Kanallarınız süre boyunca görünmez olur ve bitince eski görünüm geri yüklenir."
+  "command_guide": "Sizi gizli moda alır: kanallar diğerlerine görünmez olur, süre bitince rolleriniz geri verilir.\nKullanım: {prefix}adminstealth [süre]\nÖrnek: {prefix}adminstealth 30m veya {prefix}stealth 1h — süre: 20s, 5m, 2h gibi."
 }

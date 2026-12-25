@@ -2,6 +2,6 @@
   "error_no_message": "**{user}**, veuillez écrire un message~ vous ne pouvez pas envoyer de messages vides :c",
   "success": "**{user}**, votre message a été envoyé avec succès ! ✨",
   "error_generic": "**{user}**, pouah ! Un problème est survenu lors de l'envoi du message ~ réessayez :c",
-  "command_guide": "Envoie votre message en tant que bot sur le serveur.\nExemple : {prefix}say Bienvenue sur le serveur !",
+  "command_guide": "Fait parler le bot dans le salon (admin ; votre message est supprimé après envoi). Supporte les émojis personnalisés via (id) et les mentions @/everyone. Texte limité à 2000 caractères.\nExemple : {prefix}say Bienvenue sur le serveur !",
   "command_description": "Envoie le message indiqué sur le serveur."
 }

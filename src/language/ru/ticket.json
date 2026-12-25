@@ -14,5 +14,5 @@
   "ticket_channel_ready": "**{user}**, ваш канал заявок готов! {channel} \n> Да ладно, вы можете поделиться своими вопросами там :3",
   "error_generic": "**{user}**, при открытии заявки произошла непредвиденная ошибка >~< \n> Ошибка: `{error}`",
   "command_description": "Support tickets.",
-  "command_guide": "Users: run `{prefix}ticket` to open a ticket. Admins: run `{prefix}ticket` for the setup/management menu."
+  "command_guide": "Использование: {prefix}ticket.\n• Администратор: команда создаёт панель тикетов — бот по очереди спросит заголовок, описание и подвал (ответьте «geç»/«skip» для значений по умолчанию; в подвале ?saat или ?time заменится текущим временем). Панель содержит кнопку «Открыть тикет».\n• Пользователь: {prefix}ticket — бот спросит подтверждение (onayla/confirm — да, iptal/cancel — нет), затем создаст личный канал ticket-<имя> с кнопками «Закрыть» и «Добавить пользователя».\nОдновременно у пользователя только один открытый тикет.\nПример: {prefix}ticket"
 }

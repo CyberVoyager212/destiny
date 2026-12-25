@@ -31,5 +31,5 @@
   "check_expired": "¡El silencio {user}expiró!",
   "check_result": "**{user}** final silenciado: <t:{timestamp}:R>",
   "remove_success": "¡El sistema de silencio se eliminó correctamente!",
-  "command_guide": "Abre el menú de silencio avanzado para usuarios autorizados; los demás ven su propia duración de silencio. Ejemplo: {prefix}advancedmute 30m"
+  "command_guide": "Abre el menú de muteo avanzado para usuarios autorizados (mute / desmute / ver tiempo / eliminar sistema).\nUso: {prefix}advancedmute [duración]\nNo autorizado: {prefix}advancedmute <duración> muestra tu tiempo de muteo restante. Alias: amute."
 }

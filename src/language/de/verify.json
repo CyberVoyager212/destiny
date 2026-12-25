@@ -22,6 +22,6 @@
   "help_delete": "• „Verifizierungseinstellungen löschen“ – Löscht Verifizierungseinstellungen.",
   "help_verify": "• „Verifizieren“ – Benutzer erhalten einen Bestätigungscode und werden verifiziert.",
   "help_setup": "Sie können die Verifizierungseinstellungen mit **Einstellungen überprüfen** konfigurieren:\n• „verify set @CustomRole #Channel @Role1,@Role2,...“ – Legt eine benutzerdefinierte Rolle, einen Kanal und eine oder mehrere Verifizierungsrollen fest.\n• Rollen müssen durch Kommas getrennt werden.\nBeispiel: „Verify set @Pending #verification @Member,@Authority“.",
-  "command_guide": "Nutzer lösen die Verifizierung per Captcha. Admins: setup für Rollen und Kanal, delete zum Entfernen, help für Hilfe.\nBeispiel: {prefix}verify",
+  "command_guide": "{prefix}verify ist ein Captcha-Verifizierungssystem (3 Versuche, 50 s pro Nutzer).\n• Einrichtung (Admin): {prefix}verify setup yap @SonderRolle @VerifiziertRolle #verify-kanal — die ERSTE erwähnte Rolle ist die Sonderrolle, die nach der Verifizierung ENTFERNT wird; die übrigen Rollen werden vergeben. Mehrere Verifizierungsrollen sind möglich. Beispiele: {prefix}verify setup yap help\n• Löschen (Admin): {prefix}verify setup delete\n• Nutzer: {prefix}verify im konfigurierten Kanal ausführen, Captcha lösen; bei Erfolg gibt es die Rollen.",
   "command_description": "Benutzerverifizierung mit Captcha; Admins konfigurieren sie mit setup/delete."
 }

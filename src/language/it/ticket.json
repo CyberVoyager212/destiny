@@ -14,5 +14,5 @@
   "ticket_channel_ready": "**{user}**, il tuo canale ticket è pronto! {channel} \n> Dai, puoi condividere le tue domande lì :3",
   "error_generic": "**{user}**, si è verificato un errore imprevisto durante l'apertura del ticket >~< \n> Errore: `{error}`",
   "command_description": "Support tickets.",
-  "command_guide": "Utenti: esegui `{prefix}ticket` per aprire un ticket. Admin: esegui `{prefix}ticket` per il menu di configurazione/gestione."
+  "command_guide": "Sistema di ticket di supporto.\n• Utenti: {prefix}ticket poi conferma con «confirm» (o «cancel») per aprire un ticket personale.\n• Admin: {prefix}ticket mostra il pannello; rispondi alle domande (titolo, descrizione, piè di pagina — «skip» mantiene il predefinito) per pubblicare il pannello di apertura.\n• I ticket si gestiscono poi con i pulsanti del canale creato.\nEsempio: {prefix}ticket"
 }

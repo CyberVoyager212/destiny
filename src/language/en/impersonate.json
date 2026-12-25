@@ -3,5 +3,5 @@
   "error_no_user": "**{user}**, please mention the user to impersonate! >///<",
   "error_no_message": "**{user}**, you seem to have forgotten to write the message~ qwq",
   "error_generic": "Huuu~ an error occurred **{user}** :c Please try again!",
-  "command_guide": "Usage: {prefix}impersonate @user <message>. Example: {prefix}impersonate @Alice hello — the message appears as if sent by that user."
+  "command_guide": "Sends a message that appears as if written by the mentioned user (webhook), then deletes your command message.\nUsage: {prefix}impersonate @user <message>\nRequires Administrator. Example: {prefix}impersonate @Alice hello everyone"
 }

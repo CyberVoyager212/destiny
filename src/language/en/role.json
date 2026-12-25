@@ -22,5 +22,5 @@
   "list_title": "{user} Roles",
   "err_invalid_sub": "Valid subcommands: `add`, `give`, `remove`, `create`, `edit`, `list`",
   "command_description": "Role management commands.",
-  "command_guide": "Usage: {prefix}role <add|remove|delete|create|edit|list> [args]. Example: {prefix}role add @user @VIP — grants the role to the user."
+  "command_guide": "{prefix}role <add|remove|delete|create|edit|list> — role management.\n• add @member @role… : gives roles. • remove @member @role… : takes roles. • delete @role… : deletes roles from the server. • create <name> [color] [perm1,perm2] : creates a role (permissions comma-separated, e.g. ManageMessages,KickMembers). • edit @role [color] [perms] : edits a role. • list [@member] : lists a member's roles (default: you). Example: {prefix}role add @John @VIP"
 }

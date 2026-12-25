@@ -30,6 +30,6 @@
   "err_list_error": "❌ | Ocurrió un error al listar: {error}",
   "err_invalid_sub": "❌ | **{user}**, ¡subcomando inválido! Usa `add`, `delete` o `list` qwq~",
   "unknown": "desconocido",
-  "command_guide": "Gestiona mensajes fijos: add para añadir, delete para quitar, list para listar.\nEjemplo: {prefix}stickymessage add #rules Lee las reglas",
+  "command_guide": "Mensajes fijados automáticos.\n• {prefix}stickymessage add — modo guiado (preguntas sucesivas) o formato en línea: add #canal ; tipo ; ... donde tipo = düz (texto), embed o webhook (usa «geç»/skip para saltar un campo).\n• delete — elimina el mensaje fijado de un canal; list — lista los canales afectados.\nEjemplo: {prefix}stickymessage add #reglas Lee las reglas",
   "command_description": "Añade, elimina o lista mensajes fijos en los canales."
 }

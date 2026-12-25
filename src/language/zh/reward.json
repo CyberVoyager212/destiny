@@ -10,5 +10,5 @@
   "streak_weekly": "🔥 **每周系列：** `{streak}`。星期！ （奖励：+{bonus}）",
   "streak_daily": "🔥 **系列继续：** `{streak}` 天！",
   "streak_new": "✨ 你开始了一个新系列！",
-  "command_guide": "领取奖励：{prefix}reward <daily|weekly>，分别为每日和每周奖励。"
+  "command_guide": "领取奖励。\n用法 {prefix}reward <daily|weekly>，分别为每日和每周奖励。\n例如 {prefix}reward daily。"
 }

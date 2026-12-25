@@ -3,5 +3,5 @@
   "error_no_user": "**{user}**, bitte markieren Sie den Benutzer, damit er sich ausgibt! >>///<",
   "error_no_message": "**{user}**, anscheinend hast du vergessen, die Nachricht zu schreiben~ qwq",
   "error_generic": "Huuu~ ein Fehler ist aufgetreten **{user}** :c Bitte versuchen Sie es erneut!",
-  "command_guide": "Sendet eine Nachricht im Namen des angegebenen Nutzers.\nBeispiel: {prefix}impersonate @user Nachrichtstext"
+  "command_guide": "Sendet eine Nachricht, die so aussieht, als käme sie vom erwähnten Nutzer (Webhook), und löscht danach deine Befehlsnachricht.\nVerwendung: {prefix}impersonate @Nutzer <Nachricht>\nErfordert Administrator. Beispiel: {prefix}impersonate @Max hallo zusammen"
 }

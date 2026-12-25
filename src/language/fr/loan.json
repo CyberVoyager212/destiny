@@ -14,5 +14,5 @@
   "status_no_loan": "Vous n'avez actuellement aucune dette~ Crédit : **{credit}** 💎",
   "status_info": "💸 **Dette actuelle :** {amount}{emoji}📅 **Une fois reçu :** {time}📊 **Votre pointage de crédit :** {credit}",
   "error_invalid_subcommand": "Sous-commandes : `borrow`, `pay`, `status`",
-  "command_guide": "Gère les prêts : borrow pour emprunter, pay pour rembourser, status pour l'état actuel.\nExemple : {prefix}loan borrow 500"
+  "command_guide": "Emprunts.\n• {prefix}loan borrow <montant> — emprunter (limite selon votre crédit ; VIP = limite doublée).\n• {prefix}loan pay <montant> — rembourser ; {prefix}loan status — dette, date et score de crédit.\nExemple : {prefix}loan borrow 500"
 }

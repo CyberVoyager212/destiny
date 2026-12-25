@@ -31,5 +31,5 @@
   "list_empty": "服务器上没有活动赠品~",
   "winner_label": "获胜者",
   "winners_label": "获胜者",
-  "command_guide": "抽奖管理：{prefix}giveaway <start|end|cancel|list>。开始抽奖：{prefix}giveaway start <时长> <中奖人数> <奖品>，如 {prefix}giveaway start 1h 1 VIP。"
+  "command_guide": "用法：{prefix}giveaway <start|end|cancel|list>。\n• start <时长> <中奖人数> <奖品...> — 时长格式如 30s、10m、2h、7d。参与方式：对抽奖消息添加 🎉 反应。\n• end <消息ID> — 立即结束并抽取中奖者。\n• cancel <消息ID> — 取消并删除抽奖。\n• list — 列出进行中和已结束的抽奖。\n消息ID在 start 回复和列表中可见。\n示例：{prefix}giveaway start 2h 1 VIP身份组 ; {prefix}giveaway list"
 }

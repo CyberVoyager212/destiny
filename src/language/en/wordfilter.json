@@ -20,5 +20,5 @@
   "list_footer": "Total: {count} words",
   "list_note": "Showing first {limit} words.",
   "error_generic": "An error occurred while running the command~",
-  "command_guide": "Usage: {prefix}wordfilter. Example: {prefix}wordfilter — manage filtered words and settings from the menu."
+  "command_guide": "{prefix}wordfilter opens the banned-word filter menu (5 min). Buttons: Add Word, Remove Word, List.\n• Add: type the word in chat (lowercased, max 200 chars, duplicates rejected).\n• Remove: type the word to delete from the list.\n• List: shows all banned words on the server (ephemeral, first 25).\nMessages containing banned words are automatically filtered."
 }

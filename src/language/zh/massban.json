@@ -4,5 +4,5 @@
   "error_no_users": "**{user}**，你得告诉我该ban谁~我不能就这么傻傻的看着你:<",
   "success_message": "**{user}**，大规模禁令完成！\n🔨 **成功被：** {success} 人禁止\n{error_emoji} **失败者：** {failed} 者 ~ 抱歉，出现了一些问题 :c",
   "ban_reason": "大规模禁令 - 主持人：{moderator}",
-  "command_guide": "批量封禁用户：{prefix}massban @用户1 @用户2 …。"
+  "command_guide": "批量封禁用户。\n例如 {prefix}massban @用户1 @用户2 …。\n例如 {prefix}massban @用户1 @用户2 …。"
 }

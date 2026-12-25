@@ -84,5 +84,5 @@
   "label_open": "Открыто",
   "label_active": "Активен",
   "label_stopped": "Остановлен",
-  "command_guide": "Use `{prefix}botmanagement [r|s|maintenance]` to open the admin panel or restart/shutdown the bot."
+  "command_guide": "Панель управления ботом только для админов.\nИспользование: {prefix}botmanagement [r|s|maintenance]\n• r — перезапуск • s — выключение (только владелец) • maintenance <status|ai|bot|command> — режим обслуживания."
 }

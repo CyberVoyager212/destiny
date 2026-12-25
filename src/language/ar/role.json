@@ -22,5 +22,5 @@
   "list_title": "رتب {user}",
   "err_invalid_sub": "الأوامر الفرعية الصالحة: `add`، `give`، `remove`، `create`، `edit`، `list`",
   "command_description": "أوامر إدارة الرتب.",
-  "command_guide": "إدارة الرتب: {prefix}role <add|remove|delete|create|edit|list>. لإعطاء رتبة لعضو: {prefix}role add @عضو @رتبة؛ وللعرض: {prefix}role list."
+  "command_guide": "الاستخدام: {prefix}role <add|remove|delete|create|edit|list> [معاملات].\n• add @مستخدم @رتبة1 @رتبة2 — منح؛ remove @مستخدم @رتبة — سحب.\n• delete <رتبة|id|اسم...> — حذف رتب من السيرفر.\n• create <اسم> [لون] [صلاحيات بفواصل] — إنشاء مثل {prefix}role create مشرف #FF0000 ban_members,kick_members.\n• edit <رتبة> [لون] [صلاحيات] — تعديل اللون/الصلاحيات.\n• list [@مستخدم] — رتب المستخدم (افتراضياً أنت).\nمثال: {prefix}role add @خالد @VIP @داعم"
 }

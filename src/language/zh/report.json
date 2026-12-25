@@ -24,5 +24,5 @@
   "error_invalid_usage": "嗯，看起来命令使用不正确。你可以写‘帮助报告’来获得帮助~",
   "error_generic": "糟糕，出现意外错误~您可以重试吗？",
   "extra_photo_title": "📎 附加照片#{number}",
-  "command_guide": "提交反馈：{prefix}report <内容> [图片]；回复报告用 {prefix}report reply <ID> <消息>；管理员可用 {prefix}report delete <ID> 删除。"
+  "command_guide": "用法：{prefix}report <内容> [附件]。\n机器人显示预览及投诉ID — 回复“evet”/“yes”发送给管理员私信（含图片），或“hayır”/“no”取消。\n管理员：{prefix}report reply <id> <回复> — 回复发送给投诉人私信；{prefix}report delete <id> — 删除投诉。\n示例：{prefix}report 余额命令失效了"
 }

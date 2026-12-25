@@ -8,5 +8,5 @@
   "error_dm_closed_description": "**{username}**，我不能给你发私信！\n\n⚙️ **解决方案：** 从服务器设置中打开 DM：\n> 服务器→隐私设置→“允许来自服务器成员的直接消息”✅",
   "error_generic_title": "发生错误",
   "error_generic_description": "⚠️发送邀请链接时出错！\n\n请稍后重试。",
-  "command_guide": "获取机器人邀请链接：{prefix}botinvite。"
+  "command_guide": "发送机器人邀请链接，以便将其添加到您的服务器。\n用法：{prefix}botinvite"
 }

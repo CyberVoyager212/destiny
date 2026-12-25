@@ -85,6 +85,6 @@
   "error_generic": "Fehler: {error}",
   "error_unknown": "Unbekannter Fehler",
   "panel_expired": "Panel abgelaufen.Führen Sie den Befehl erneut aus, um ihn erneut zu öffnen.",
-  "command_guide": "Öffnet das Auto-Mod-Panel: schalte die Funktion ein oder aus und konfiguriere jede Funktion über die Buttons.\nBeispiel: {prefix}automod",
+  "command_guide": "{prefix}otomod öffnet das interaktive Auto-Mod-Panel (5 Min.).\nDort kannst du: das Gesamtsystem ein-/ausschalten, eine Funktion aus dem Menü wählen, Einstellungen als JSON exportieren/importieren oder alles zurücksetzen.\nFunktionen: profanity (Schimpfwörter), antispam, antiinvite, antilink, massmention, anticaps, repeated, antiattachment, emojiSpam, minAccountAge.\nBei jeder Funktion 'Konfigurieren' drücken und key=value (z. B. action=delete, threshold=5) oder JSON senden; action-Werte: delete, warn, mute, kick, ban. Profanity: add <wort> / remove <wort> / list. Ausnahmen: addrole @rolle, removerole @rolle, addchan #kanal, removechan #kanal.",
   "command_description": "Verwaltet die Auto-Moderations-Einstellungen des Servers über ein erweitertes Panel."
 }

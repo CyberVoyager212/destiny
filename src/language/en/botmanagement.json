@@ -84,5 +84,5 @@
   "label_open": "Open",
   "label_active": "Active",
   "label_stopped": "Stopped",
-  "command_guide": "Usage: {prefix}botmanagement [r|s|maintenance]. Example: {prefix}botmanagement — opens the panel; {prefix}botmanagement maintenance toggles maintenance mode."
+  "command_guide": "Admin-only bot control panel.\nUsage: {prefix}botmanagement [r|s|maintenance]\n• r — restart • s — shutdown (owner only) • maintenance <status|ai|bot|command> — maintenance mode."
 }

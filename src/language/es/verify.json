@@ -22,6 +22,6 @@
   "help_delete": "• `borrar configuración de verificación`: elimina la configuración de verificación.",
   "help_verify": "• `verify`: los usuarios reciben un código de verificación y son verificados.",
   "help_setup": "Puede configurar los ajustes de verificación con **verificar configuración**:\n• `verify set @CustomRole #Channel @Role1,@Role2,...`: establece una función personalizada, un canal y una o más funciones de verificación.\n• Los roles deben estar separados por comas.\nEjemplo: `verificar conjunto @Pendiente #verificación @Miembro,@Autoridad`",
-  "command_guide": "Los usuarios completan la verificación con captcha. Admins: setup para roles y canal, delete para eliminar, help para ayuda.\nEjemplo: {prefix}verify",
+  "command_guide": "Verificación con captcha.\n• Usuarios: ejecuta {prefix}verify en el canal de verificación configurado para recibir el código CAPTCHA y validar tu acceso.\n• Admins: {prefix}verify setup @RolPersonalizado #Canal @Rol1,@Rol2,... define el canal y los roles asignados (roles separados por comas). {prefix}verify delete elimina la configuración; {prefix}verify help muestra la ayuda.\nEjemplo: {prefix}verify",
   "command_description": "Verificación de usuarios con captcha; los admins la configuran con setup/delete."
 }

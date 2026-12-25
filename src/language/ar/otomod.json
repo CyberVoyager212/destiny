@@ -86,5 +86,5 @@
   "error_unknown": "Unknown error",
   "panel_expired": "Panel expired. Re-run the command to reopen it.",
   "command_description": "إدارة إعدادات الإشراف التلقائي من اللوحة المتقدمة.",
-  "command_guide": "فتح لوحة الإشراف التلقائي: {prefix}automod لتكوين الحماية من السبام والكلمات المحظورة وفلترة الروابط."
+  "command_guide": "الاستخدام: {prefix}automod (أو {prefix}otomod) — لوحة الإشراف الآلي التفاعلية.\nالميزات (من القائمة): profanity (شتائم)، antispam (رسائل خلال فترة)، antiinvite و antilink (دعوات/روابط)، massmention (منشن جماعي)، anticaps (أحرف كبيرة)، repeated (تكرار)، antiattachment (مرفقات)، emojiSpam (سبام إيموجي)، minAccountAge (أقل عمر للحساب).\nلكل ميزة زر تفعيل/تعطيل و\"إعداد\" — أرسل JSON مثل {\"action\":\"mute\"} أو أزواج مفتاح=قيمة مثل action=mute messages=5 interval=7؛ الإجراءات: delete، warn، mute، kick، ban.\n\"تجاهل\" يدير الاستثناءات: addrole <@&id>، removerole <id>، addchan <#id>، removechan <id>.\n\"Profanity\" لإدارة الكلمات: add/remove/list. أسفل اللوحة تصدير/استيراد JSON وإعادة تعيين.\nمثال: {prefix}otomod"
 }

@@ -30,6 +30,6 @@
   "err_list_error": "❌ | Une erreur s'est produite lors de la liste : {error}",
   "err_invalid_sub": "❌ | **{user}**, sous-commande invalide ! Utilisez `add`, `delete` ou `list` qwq~",
   "unknown": "inconnu",
-  "command_guide": "Gère les messages collants : add pour ajouter, delete pour supprimer, list pour lister.\nExemple : {prefix}stickymessage add #rules Lisez les règles",
+  "command_guide": "Messages épinglés automatiques.\n• {prefix}stickymessage add — mode guidé (questions successives) ou format en ligne : add #salon ; type ; ... où type = düz (texte), embed ou webhook (utilisez « geç »/skip pour sauter un champ).\n• delete — supprime le message épinglé d'un salon ; list — liste les salons concernés.\nExemple : {prefix}stickymessage add #règles Lisez les règles",
   "command_description": "Ajoute, supprime ou liste les messages épinglés automatiques dans les salons."
 }

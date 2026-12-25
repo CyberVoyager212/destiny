@@ -8,5 +8,5 @@
   "error_dm_closed_description": "**{username}**, ¡no puedo enviarte un mensaje de texto!\n\n⚙️ **Solución:** Active los mensajes directos desde la configuración del servidor:\n> Servidor → Configuración de privacidad → \"Permitir mensajes directos de miembros del servidor\" ✅",
   "error_generic_title": "Se produjo un error",
   "error_generic_description": "⚠️ ¡Ocurrió un error al enviar el enlace de invitación!\n\nInténtelo de nuevo más tarde.",
-  "command_guide": "Envía el enlace de invitación del bot. Ejemplo: {prefix}botinvite"
+  "command_guide": "Envía el enlace de invitación del bot para añadirlo a tu servidor.\nUso: {prefix}botinvite"
 }

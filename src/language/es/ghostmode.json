@@ -4,5 +4,5 @@
   "error_no_message": "**{user}**, Estaría muy feliz si escribieras tu mensaje >w<",
   "success_sent": "**{user}**, tu mensaje desaparecerá en {time}segundos~ 👻✨",
   "error_generic": "**{user}**, Ups~ algo salió mal con el modo fantasma :c\n¿Puedes intentarlo de nuevo? >>///<",
-  "command_guide": "Envía un mensaje que se eliminará automáticamente tras el tiempo indicado (en segundos).\nEjemplo: {prefix}ghostmode 10 Mensaje secreto"
+  "command_guide": "Envía un mensaje que se elimina solo tras un tiempo (en segundos); tu mensaje de comando también se borra.\nUso: {prefix}ghostmode <segundos> <mensaje>\nEjemplo: {prefix}ghostmode 10 Anuncio secreto — se borra en 10 s."
 }

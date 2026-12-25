@@ -7,5 +7,5 @@
   "client_latency": "Client-Latenz",
   "footer": "Angefordert von: {user}",
   "error_generic": "**{user}**, Ping kann nicht gemessen werden~ 😢 Bitte haben Sie etwas Geduld!",
-  "command_guide": "Misst die API- und Client-Latenz des Bots. Beispiel: {prefix}ping"
+  "command_guide": "Misst die API-Latenz des Bots und die Round-Trip-Zeit mit Signal-Emojis.\nVerwendung: {prefix}ping\nBeispiel: {prefix}ping"
 }

@@ -36,5 +36,5 @@
   "autoname_success": "✅ Otomatik isim **{name}** olarak ayarlandı!",
   "delete_success": "✅ Kayıt sistemi ve tüm oluşturulan roller/kanal silindi.",
   "command_description": "Sunucu kayıt sistemini kurar ve yönetir.",
-  "command_guide": "Kullanım: {prefix}kayitsistemi. Örnek: {prefix}kayitsistemi — açılan menüden kurulum, otomatik isim ve silme seçeneklerini yönetirsiniz."
+  "command_guide": "{prefix}kayitsistemi (alias: registersystem) sunucu kayıt sisteminin kurulum menüsünü açar. Menü 5 dk geçerlidir.\n• 'Kur' butonu: önce modu sorar — 'normal' veya 'cinsiyet' (gender) yazın. Bot şunları otomatik oluşturur: Kayıtsız rolü (diğer kanallarda görünmez), Yetkili rolü ve sadece kayıtlıların görebildiği #kayıtsız kanalı. Cinsiyet modunda ayrıca Erkek/Kadın rolleri eklenir.\n• 'Otoİsim' butonu: kayıt sonrası verilecek varsayılan kullanıcı adını sorar ve kaydeder.\n• 'Sil' butonu: sistemi ve oluşturduğu tüm rol/kanal/ayarları kaldırır."
 }

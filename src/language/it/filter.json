@@ -9,5 +9,5 @@
   "success_channel_list": "Filtri {channel}:\n\"{filters}\".",
   "error_no_server_filters": "Al momento non ci sono filtri impostati sul server~",
   "success_server_list": "Filtri del server:\nXPX0X {filters}",
-  "command_guide": "Usa `{prefix}filter <add|remove|list> [#channel] [parole]` per gestire i filtri automatici."
+  "command_guide": "Filtri messaggi per canale.\n• {prefix}filter add #canale parola1,parola2,... — aggiunge filtri (senza #canale = canale attuale).\n• remove #canale parola1,parola2 — rimuove filtri (senza lista = rimuovi tutto); list [#canale] — mostra i filtri.\nEsempio: {prefix}filter add #chat spam,password"
 }

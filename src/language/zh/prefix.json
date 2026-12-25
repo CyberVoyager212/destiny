@@ -10,5 +10,5 @@
   "error_already_exists": "`{prefix}` 已经在活动前缀列表中了~ :c",
   "success_add": "添加“{prefix}”作为前缀！ ✨\n📋 **有效前缀：** {all}\n> 可以通过`{prefix}help`或者`{default}help`查看命令~",
   "error_generic": "设置前缀时出错~😢",
-  "command_guide": "查看服务器前缀：{prefix}prefix；添加用 new、删除用 remove、恢复默认用 reset。"
+  "command_guide": "用法：{prefix}prefix [操作]。\n• 不带参数 — 显示服务器当前所有前缀。\n• {prefix}prefix <新前缀> — 添加前缀（最多5字符），如 {prefix}prefix . 之后 .命令 也能触发。\n• {prefix}prefix remove <前缀> — 移除前缀（默认前缀不可删）。\n• {prefix}prefix reset — 恢复为默认前缀。\n示例：{prefix}prefix . ; {prefix}prefix ; {prefix}prefix reset"
 }

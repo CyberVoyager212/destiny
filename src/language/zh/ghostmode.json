@@ -4,5 +4,5 @@
   "error_no_message": "**{user}**，如果您写下您的消息，我会非常高兴>w<",
   "success_sent": "**{user}**，您的消息将在{time}秒后飞走~ 👻✨",
   "error_generic": "**{user}**，哎呀~幽灵模式出了点问题：c\n你可以再尝试一下吗？ >>///<",
-  "command_guide": "发送一条延时自动删除的消息：{prefix}ghostmode <秒数> <消息>，例如 {prefix}ghostmode 10 这是临时消息。"
+  "command_guide": "发送一条延时自动删除的消息。\n用法 {prefix}ghostmode <秒数> <消息>\n例如 {prefix}ghostmode 10 这是临时消息。"
 }

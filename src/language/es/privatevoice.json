@@ -14,6 +14,6 @@
   "delete_success": "✅ Sistema de voz privada y canal hub eliminados.",
   "listen_not_found": "❌ No se encontró ningún canal de voz con ese nombre o ID.",
   "listen_success": "✅ Hub de voz privada configurado en {channel}!",
-  "command_guide": "Gestiona canales de voz privados: create/setup configuran el hub y la categoría, delete los elimina, listen activa la escucha.\nEjemplo: {prefix}privatevoice setup Lobby General",
+  "command_guide": "Canales de voz privados (join-to-create).\n• setup [nombre-hub] [nombre-categoría] o create — crea la categoría y el canal hub; quien se une al hub obtiene un canal privado.\n• listen [nombre-o-id] — usa un canal de voz existente como hub.\n• delete — elimina el hub y la config.\nEjemplo: {prefix}privatevoice setup Lobby General",
   "command_description": "Gestiona el sistema de canales de voz privados."
 }

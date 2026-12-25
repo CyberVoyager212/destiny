@@ -26,5 +26,5 @@
   "game_loading_soon": "Il gioco inizierà a breve.",
   "error_game_failed": "{user}, il gioco non è riuscito ad avviarsi. Riprova.",
   "command_description": "Casino main menu.",
-  "command_guide": "Esegui `{prefix}casino` per aprire il menu del casinò e giocare con i soldi."
+  "command_guide": "Apre il casinò. Prima compri un biglietto a tempo (10 min / 30 min / 1 ora), poi scegli un gioco dai pulsanti: Slot, Color Bet, Poker, Roulette, Craps, Blackjack, Baccarat, Keno, Sic Bo o Big Six.\nUso: {prefix}casino\nEsempio: {prefix}casino"
 }

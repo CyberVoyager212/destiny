@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} | Bestenliste",
   "embed_footer": "Insgesamt {count} Benutzer aufgelistet.",
   "unknown_user": "Unbekannter Benutzer",
-  "command_guide": "Zeigt die Geld-Rangliste der Servermitglieder. Beispiel: {prefix}leaderboard"
+  "command_guide": "Listet die 10 reichsten Servermitglieder nach Geldguthaben auf.\nVerwendung: {prefix}leaderboard\nBeispiel: {prefix}leaderboard"
 }

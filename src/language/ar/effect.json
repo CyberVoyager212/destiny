@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}** قام بتربيتة لطيفة للمستخدم {target}! 💖",
   "error_pat": "لا يمكن استلام الصورة بات~",
   "error_invalid_sub": "الأوامر الفرعية: `avatar`، `blur`، `drake`، `delete`، `captcha`، `changemymind`، `facepalm`، `eject`، `minecraft`، `skin`، `pat`، `rip`",
-  "command_guide": "إنشاء مؤثرات صور ممتعة: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat>، مثلاً {prefix}effect drake."
+  "command_guide": "ينشئ تأثيرات بصرية ممتعة للمستخدمين أو النصوص.\nالاستخدام: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@مستخدم]\nأمثلة:\n{prefix}effect drake أحب البيتزا، أحب البيتزا كثيراً\n{prefix}effect blur @أحمد\n{prefix}effect pat @أحمد"
 }

@@ -15,5 +15,5 @@
   "listen_not_found": "❌ No voice channel found with that name or ID.",
   "listen_success": "✅ Private voice hub set to {channel}!",
   "command_description": "Private voice channel system management.",
-  "command_guide": "Usage: {prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name]. Example: {prefix}privatevoice setup Voice - Category — creates the hub and category."
+  "command_guide": "{prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name] — private voice system (joining the hub voice channel spawns a temp channel for each user).\n• setup : creates/registers the hub voice channel and its category. The hub name must be ONE word; the category name is the rest of the args. Defaults: 'Private Voice' / 'Private Voice Channels'. Example: {prefix}privatevoice setup PrivateVoice Private Voice Channels\n• create : creates the hub; errors if it already exists.\n• listen <hub-name or channel-id> : registers an existing voice channel as the hub.\n• delete : deletes the registered hub channel and clears the setting."
 }

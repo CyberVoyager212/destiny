@@ -1,5 +1,5 @@
 {
-  "command_description": "它在 Google 上搜索并显示结果。",
+  "command_description": "在 Google 上搜索并显示结果。",
   "error_no_query": "输入你要搜索的词~ :c",
   "searching": "正在搜索“{query}”...",
   "error_no_results": "没有找到“{query}”的结果~ 😢",
@@ -11,5 +11,5 @@
   "button_close": "✕ 关闭",
   "button_next": "下一页 ▶",
   "error_generic": "搜索时出错~:c",
-  "command_guide": "在 Google 搜索并显示结果：{prefix}search <关键词>，例如 {prefix}search 天气预报。"
+  "command_guide": "在 Google 搜索并分页显示结果，每页 5 条，带有 ◀/▶ 翻页按钮。\n用法：{prefix}search <关键词>\n示例：{prefix}search discord bot\n别名：{prefix}websearch"
 }

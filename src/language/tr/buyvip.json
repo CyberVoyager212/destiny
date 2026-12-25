@@ -17,5 +17,5 @@
   "error_generic_title": "Hata Oluştu",
   "error_generic": "⚠️ VIP bilgileri gönderilirken hata oluştu!\n\nLütfen daha sonra tekrar dene.",
   "command_description": "VIP satın alma talimatlarını ve destek sunucusu davetini gösterir.",
-  "command_guide": "Kullanım: {prefix}buyvip. Örnek: {prefix}buyvip — VIP satın alma adımlarını ve destek sunucusu bağlantısını gösterir."
+  "command_guide": "VIP avantajlarını ve satın alma talimatlarını DM olarak gönderir.\nKullanım: {prefix}buyvip"
 }

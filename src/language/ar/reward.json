@@ -10,5 +10,5 @@
   "streak_weekly": "🔥 **المسلسل الأسبوعي:** `{streak}`. أسبوع! (المكافأة: +{bonus})",
   "streak_daily": "🔥 **تابع المسلسل:** يوم `{streak}`!",
   "streak_new": "✨ لقد بدأت سلسلة جديدة!",
-  "command_guide": "المطالبة بالمكافأة: {prefix}reward <daily|weekly> للمكافأة اليومية أو الأسبوعية."
+  "command_guide": "يستلم مكافأتك المالية. اليومية تتجدد كل 24 ساعة والأسبوعية كل 7 أيام؛ السلاسل تضيف مكافآت والـ VIP يكسب أكثر.\nالاستخدام: {prefix}reward <daily|weekly>\nمثال: {prefix}reward daily"
 }

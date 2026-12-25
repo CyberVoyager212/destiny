@@ -1,5 +1,5 @@
 {
-  "command_description": "Muestra los tiempos actuales de diferentes ciudades.",
+  "command_description": "Muestra relojes en tiempo real de diferentes ciudades del mundo.",
   "embed_title": "Hora mundial 🌍",
   "embed_footer": "Solicitado por: {requester}",
   "error_fetch": "Ups~ **{user}**, hubo un error al recuperar la hora mundial :c ¡Inténtalo de nuevo!",
@@ -10,5 +10,5 @@
   "city_sydney": "🇦🇺 Sídney",
   "city_berlin": "🇩🇪 Berlín",
   "city_saopaulo": "🇧🇷São Paulo",
-  "command_guide": "Muestra los relojes en tiempo real de distintas ciudades del mundo. Ejemplo: {prefix}worldtime"
+  "command_guide": "Muestra relojes en tiempo real de ciudades como Estambul, Nueva York, Londres, Tokio, Sídney, Berlín y São Paulo.\nUso: {prefix}worldtime\nEjemplo: {prefix}worldtime"
 }

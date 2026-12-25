@@ -3,5 +3,5 @@
   "success_vip": "👑 **[VIP]** | Unser großzügiger Philanthrop **{user}** spendete **{amount}** an unser geschätztes VIP-Mitglied! ✨👑\nIhr neues Gesamtguthaben: **{total}** {emoji}",
   "success_normal": "**{user}** hat **{amount}** an Sie gespendet!\nSie haben derzeit insgesamt **{total}** {emoji}~",
   "error_generic": "Während des Bettelvorgangs ist ein Problem aufgetreten ~ Bitte versuchen Sie es erneut :c",
-  "command_guide": "Bettle um Geld und sammle Belohnungen. Beispiel: {prefix}beg"
+  "command_guide": "Bettle um Geld; jeder erfolgreiche Bettelversuch fügt Coins zu deinem Guthaben hinzu.\nVerwendung: {prefix}beg\nHinweis: 300 Sekunden Cooldown; VIP-Nutzer verdienen mehr."
 }

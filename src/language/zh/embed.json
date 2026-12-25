@@ -7,5 +7,5 @@
   "success_sent": "**{user}**，嵌入成功发送到通道 {channel}！",
   "error_generic": "**{user}**，发生错误或操作超时~请重试:c",
   "embed_footer": "创建者： {user}",
-  "command_guide": "在指定频道创建嵌入式消息面板：{prefix}embed #频道。"
+  "command_guide": "用法：{prefix}embed #频道。\n机器人依次提问（每题30秒）：先问标题，再问描述；回复“cancel”或“iptal”可取消。\n最终在指定频道发布嵌入消息，颜色随机，页脚显示你的署名。标题最长256字符，描述最长4096字符。\n示例：{prefix}embed #公告 → 输入标题 → 输入描述"
 }

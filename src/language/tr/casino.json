@@ -26,5 +26,5 @@
   "game_loading_soon": "Oyun kısa süre içinde başlayacak.",
   "error_game_failed": "{user}, oyun başlatılamadı. Lütfen tekrar dene.",
   "command_description": "Kumarhane ana menüsünü açar.",
-  "command_guide": "Kullanım: {prefix}casino. Örnek: {prefix}casino — oyun menüsünü açar; oynamak istediğiniz oyunu seçersiniz."
+  "command_guide": "Kumarhaneyi açar. Önce bir zaman bileti alırsınız (10 dk / 30 dk / 1 saat), ardından butonlardan bir oyun seçersiniz: Slot, Color Bet, Poker, Roulette, Craps, Blackjack, Baccarat, Keno, Sic Bo veya Big Six.\nKullanım: {prefix}casino\nÖrnek: {prefix}casino"
 }

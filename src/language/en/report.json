@@ -24,5 +24,5 @@
   "error_invalid_usage": "Hmm, command wasn't used correctly. You can write `help report` for help~",
   "error_generic": "Oops, an unexpected error occurred~ Can you try again?",
   "extra_photo_title": "📎 Extra Photo #{number}",
-  "command_guide": "Usage: {prefix}report <text> [photo] | {prefix}report reply <id> <message> | {prefix}report delete <id>. Example: {prefix}report command is broken."
+  "command_guide": "{prefix}report <text> [attachment] — reports a bug/suggestion to the bot. After sending, you're asked to confirm; reply 'evet'/'yes' and the report (with an ID) is DM'd to all bot admins. Attachments (photos) are forwarded too. Admin commands: {prefix}report reply <id> <message> — replies to the reporter via DM; {prefix}report delete <id> — deletes the report. Example: {prefix}report Command not working"
 }

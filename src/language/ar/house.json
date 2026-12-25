@@ -29,5 +29,5 @@
   "table_field_title": "منزل رقم {id}",
   "table_field_body": "📍 المدينة: **{city}**\n📐 المساحة: **{size} m²**\n🏗️ العمر: **{age} سنوات**\n💵 سعر الشراء: **{purchase}** {purchaseEmoji}\n📊 الحالة: **{status}**\n{rentLine}",
   "command_description": "شراء المنازل أو تأجيرها أو تحصيل الإيجار أو بيعها.",
-  "command_guide": "نظام العقارات: {prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject> [معاملات]؛ buy للشراء، rent للتأجير، collect لتحصيل الإيجار، sell للبيع، وlist لعرض جدول العقارات."
+  "command_guide": "الاستخدام: {prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject> [معاملات].\n• buy <مساحة> <مدينة> <عمر> — شراء منزل. السعر=المساحة×2000×معامل المدينة−العمر×1000 (حد أدنى 5000)؛ ومع وجود منزل +25%. المدن تركية (Istanbul، Ankara، Izmir...).\n• list (أو table/tablo) — جدول منازلك مع المعرفات.\n• rent <ID> — عرض للإيجار (يعطي البوت سعراً)؛ rentaccept <ID>/rentreject <ID> قبول/رفض (الرفض = عرض جديد).\n• collect <ID> — تحصيل الإيجار (مرة يومياً كحد أقصى).\n• sell <ID> للبيع؛ sellaccept <ID>/sellreject <ID> قبول/رفض السعر.\nمثال: {prefix}house buy 120 Istanbul 5 ; ثم {prefix}house list لمعرفة المعرف"
 }

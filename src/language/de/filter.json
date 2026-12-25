@@ -9,5 +9,5 @@
   "success_channel_list": "{channel}-Filter:\n„{filters}“.",
   "error_no_server_filters": "Derzeit sind auf dem Server keine Filter eingestellt~",
   "success_server_list": "Serverfilter:\n{filters}",
-  "command_guide": "Richtet Wortfilter in Kanälen ein. Nutze add, remove oder list mit optionalem Kanal und Wortliste.\nBeispiel: {prefix}filter add #chat spam,badword"
+  "command_guide": "{prefix}filter <add|remove|list> [#kanal] [filter1,filter2,…] — kanalbasierter Nachrichtenfilter (Standard: der Kanal, in dem du den Befehl ausführst). Filter werden kommagetrennt; passende Nachrichten werden gefiltert. Sonderformate: #zahl# (nur Ziffern), #wort# (genaues Wort), #url# (Links), Präfix '!' zum Umkehren. Beispiele:\n{prefix}filter add #general spam,werbung\n{prefix}filter add schlecht1,schlecht2 (aktueller Kanal)\n{prefix}filter remove #general spam\n{prefix}filter list — Filter aller Kanäle; {prefix}filter list #general — nur ein Kanal."
 }

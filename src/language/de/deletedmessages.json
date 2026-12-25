@@ -15,5 +15,5 @@
   "button_prev": "◀️ Zurück",
   "button_next": "Weiter ▶️",
   "button_last": "Zuletzt ⏩",
-  "command_guide": "Zeigt zuletzt gelöschte Nachrichten mit Löschzeiten; Unterbefehle dmsgs delete und dmsgs download verwalten die Einträge. Beispiel: {prefix}deletedmessages"
+  "command_guide": "{prefix}deletedmessages (kurz: {prefix}dmsgs) zeigt das Protokoll gelöschter Nachrichten auf dem Server.\n• Ohne Argumente: listet zuletzt gelöschte Nachrichten mit Löschzeiten, seitenweise (Buttons zum Blättern).\n• {prefix}dmsgs download (oder indir): lädt alle Einträge als deletedMessages.txt herunter.\n• {prefix}dmsgs delete <nummer>: entfernt den nummerierten Eintrag aus dem Protokoll.\n• {prefix}dmsgs delete <benutzername>: löscht alle gelöschten Nachrichten-Einträge dieses Nutzers (nur Bot-Admins)."
 }

@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}** мило похлопал пользователя {target}! 💖",
   "error_pat": "Не удалось получить фотографию Пэта~",
   "error_invalid_sub": "Подкоманды: `avatar`, `blur`, `drake`, `delete`, `captcha`, `changemymind`, `facepalm`, `eject`, `minecraft`, `skin`, `pat`, `rip`",
-  "command_guide": "Run `{prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat>` to apply an effect."
+  "command_guide": "Создаёт забавные визуальные эффекты для пользователей или текста.\nИспользование: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@user]\nПримеры:\n{prefix}effect drake Я люблю пиццу, Я ею обожаю\n{prefix}effect blur @Ivan\n{prefix}effect pat @Ivan"
 }

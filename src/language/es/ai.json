@@ -10,5 +10,5 @@
   "embed_menu_delete": "Este menú se cerrará automáticamente <t:{timestamp}:R>.",
   "field_next_token": "Siguiente Token en",
   "field_full_capacity": "⚡ ¡Capacidad Llena!",
-  "command_guide": "Muestra tus derechos de tokens de IA restantes y la hora de renovación. Ejemplo: {prefix}ai"
+  "command_guide": "Muestra tus derechos de tokens de IA restantes y cuándo se renuevan.\nUso: {prefix}ai\nEjemplo: {prefix}ai — abre un panel de estado en vivo (alias: token)."
 }

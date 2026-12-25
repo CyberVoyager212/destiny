@@ -4,5 +4,5 @@
   "success": "Toplam **{count} üye bulundu**!\nAşağıdan sunucunun üyelerini .txt olarak indirebilirsin ✨",
   "error_generic": "**{user}**, uf! Üyeler alınırken bir hata oluştu~ :c",
   "command_description": "Tüm üye etiketlerini ve ID bilgilerini listeler.",
-  "command_guide": "Kullanım: {prefix}showmembers. Örnek: {prefix}showmembers — sunucudaki tüm üyeleri ve ID'lerini listeler."
+  "command_guide": "Tüm üyelerin etiketlerini ve ID'lerini listeler (denetim kaydı izni gerekir).\nKullanım: {prefix}showmembers\nÖrnek: {prefix}showmembers"
 }

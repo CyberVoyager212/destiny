@@ -84,5 +84,5 @@
   "label_open": "开启",
   "label_active": "运行中",
   "label_stopped": "已停止",
-  "command_guide": "打开机器人管理面板：{prefix}botmanagement [r|s|maintenance]，可重启、停止或进入维护模式。"
+  "command_guide": "仅管理员可用的机器人控制面板。\n用法：{prefix}botmanagement [r|s|maintenance]\n• r — 重启 • s — 关闭（仅所有者）• maintenance <status|ai|bot|command> — 维护模式。"
 }

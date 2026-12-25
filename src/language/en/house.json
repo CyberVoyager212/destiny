@@ -29,5 +29,5 @@
   "table_field_title": "House #{id}",
   "table_field_body": "📍 City: **{city}**\n📐 Size: **{size} m²**\n🏗️ Age: **{age} years**\n💵 Purchase price: **{purchase}** {purchaseEmoji}\n📊 Status: **{status}**\n{rentLine}",
   "command_description": "Buy, rent out, collect rent, or sell houses.",
-  "command_guide": "Usage: {prefix}house <buy|list|rent|rentaccept|rentreject|collect|sell|sellaccept|sellreject>. Example: {prefix}house buy 120 Istanbul 5; use {prefix}house rent or {prefix}house sell for other actions."
+  "command_guide": "{prefix}house <action> [params] — house economy (each user owns their own houses):\n• buy <sqm> <city> <age> : buys a house; price depends on size × city multiplier − age (e.g. {prefix}house buy 120 İstanbul 5).\n• list : lists your houses with their ids (alias: tablo).\n• rent <id> : generates a rent offer → rentaccept <id> accepts it / rentreject <id> asks for a new offer.\n• collect <id> : collects rent income (one agreed rent per full elapsed day; once per day).\n• sell <id> : generates a sale offer → sellaccept <id> sells the house (money in, house gone) / sellreject <id> asks for a new offer.\nTurkish aliases also work: kiraya, kiracikabul, kirayareddet, kiratopla, sat, satkabul, satreddet. Example: {prefix}house rent 123"
 }

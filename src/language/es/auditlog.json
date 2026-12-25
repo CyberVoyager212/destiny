@@ -14,5 +14,5 @@
   "log_reason": "**📝 Motivo:** {reason}",
   "reason_none": "Razón no indicada",
   "embed_expires": "⏱️ El menú expira: {timestamp}",
-  "command_guide": "Muestra las últimas 50 entradas del registro de auditoría del servidor. Ejemplo: {prefix}auditlog"
+  "command_guide": "Muestra las últimas 50 entradas del registro de auditoría en un menú interactivo.\nUso: {prefix}auditlog\nRequiere el permiso VIEW_AUDIT_LOG."
 }

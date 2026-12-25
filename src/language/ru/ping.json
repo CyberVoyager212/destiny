@@ -7,5 +7,5 @@
   "client_latency": "Задержка клиента",
   "footer": "Запросил: {user}",
   "error_generic": "**{user}**, пинг невозможно измерить~ 😢 Пожалуйста, наберитесь терпения!",
-  "command_guide": "Run `{prefix}ping` to measure the bot's API and client latency."
+  "command_guide": "Измеряет API-латентность бота и время отправки-сообщения туда и обратно, показывая сигнальными эмодзи.\nИспользование: {prefix}ping\nПример: {prefix}ping"
 }

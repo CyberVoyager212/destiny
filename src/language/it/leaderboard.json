@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} | Classifica",
   "embed_footer": "Totale {count} utenti elencati.",
   "unknown_user": "Utente sconosciuto",
-  "command_guide": "Esegui `{prefix}leaderboard` per vedere gli utenti più ricchi del server."
+  "command_guide": "Mostra i 10 membri più ricchi del server per saldo di denaro.\nUso: {prefix}leaderboard\nEsempio: {prefix}leaderboard"
 }

@@ -20,5 +20,5 @@
   "success_reset": "Toutes les configurations de restriction de commandes pour le serveur ont été supprimées !",
   "scope_guild": "sur le serveur",
   "scope_channel": "sur cette chaîne",
-  "command_guide": "Ouvre le menu de gestion des restrictions de commandes par salon et serveur. Exemple : {prefix}commandrestrict"
+  "command_guide": "Ouvre le menu de restriction des commandes (expire après 5 min).\n• « Fermer/Ouvrir la commande » : format [canal|serveur] <nom de commande ou #all#> — ex. `channel help`, `server #all#`.\n• « Comportement » : [canal|serveur] <delete|warn|delete_after_warn> — sanction appliquée.\n• « Réinitialiser » efface les restrictions.\nExemple : {prefix}commandrestrict"
 }

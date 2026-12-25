@@ -9,5 +9,5 @@
   "heads": "HEADS",
   "tails": "TAILS",
   "command_description": "Bets on a coin flip, heads or tails.",
-  "command_guide": "Usage: {prefix}coinflip <heads|tails> [amount]. Example: {prefix}coinflip heads 100 — bet 100 on heads."
+  "command_guide": "Bets coins on a coin flip (heads or tails).\nUsage: {prefix}coinflip <heads|tails|amount> [amount]\nExample: {prefix}coinflip heads 100 or {prefix}coinflip 50 — amount only = random side."
 }

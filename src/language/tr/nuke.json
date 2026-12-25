@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, kanal temizleniyor... biraz sabret~ >w<",
   "success_message": "# **Nuked by {username}** 🎉✨\nKanal tamamen temizlendi~",
   "error_generic": "**{user}**, uf! Kanal nukelenirken bir sorun çıktı... tekrar dene >.<",
-  "command_guide": "Kullanım: {prefix}nuke. Örnek: {prefix}nuke — kanalın tüm mesajlarını silip kanalı sıfırlar."
+  "command_guide": "Kanalı 'nukeler': kanalı klonlar, eskisini siler (tüm mesajlar silinir) ve aynı ayarları korur.\nKullanım: {prefix}nuke\nKanalları Yönet izni gerekir. Örnek: {prefix}nuke"
 }

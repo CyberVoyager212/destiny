@@ -98,5 +98,5 @@
   "banned_role_name": "Banned",
   "mute_timeout_reason": "Timed mute: {minutes} minutes (Moderator: {by})",
   "warn_ban_reason": "Reached 5 warnings.",
-  "command_guide": "Usage: {prefix}usermanage @user. Example: {prefix}usermanage @spammer — perform ban, kick, warn, role and note actions from the menu."
+  "command_guide": "{prefix}usermanage @user (or ID/username) — opens a moderation menu for the target member (5 min). Actions: ban, invisban, softban, unban, kick, warn, mute, send DM, botban list, give VIP, change nickname, manage roles, moderator notes. Buttons appear based on your permissions; the target's info (status, roles, account age, recent notes) is shown in the embed. Example: {prefix}usermanage @Spammer"
 }

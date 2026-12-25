@@ -26,5 +26,5 @@
   "l_title_field": "Título",
   "err_invalid_sub": "❌ | **{user}**, ¡subcomando inválido! Uso: `{prefix}autoreply add/delete/list/help`.",
   "command_description": "Gestiona las respuestas automáticas a los mensajes.",
-  "command_guide": "Gestiona las respuestas automáticas. Usa los subcomandos add, delete, list y help con los argumentos necesarios.\nEjemplo: {prefix}autoreply add hola ¡Hola!"
+  "command_guide": "Respuestas automáticas.\nFormato: {prefix}autoreply add <activador> ; <respuesta> ; <embed:0/1> ; <exacto/parcial:0/1> ; [título] ; [opciones]\n• delete <activador> — eliminar; list — mostrar; help — ayuda detallada.\nEjemplo: {prefix}autoreply add hola ¡Hola! ; 0 ; 1"
 }

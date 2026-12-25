@@ -27,5 +27,5 @@
   "system_uptime_format": "{minutes} min",
   "footer": "Requested by: {username}",
   "error_generic": "A problem occurred while fetching bot information 😢 Please try again later~",
-  "command_guide": "Usage: {prefix}botinfo. Example: {prefix}botinfo — displays version, stats and the bot's activity status."
+  "command_guide": "Shows detailed bot info: uptime, servers, users, ping, memory and more.\nUsage: {prefix}botinfo"
 }

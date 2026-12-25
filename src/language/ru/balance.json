@@ -5,5 +5,5 @@
   "balance_label": "💳 **Баланс:** `{balance}` {emoji}",
   "rank_label": "🏆 **Сортировка:** `{position}`",
   "error_generic": "При получении баланса произошла ошибка~ Пожалуйста, наберитесь терпения и повторите попытку :c",
-  "command_guide": "Run `{prefix}balance [@user]` to check your or another user's money balance."
+  "command_guide": "Показывает баланс и экономический ранг пользователя.\nИспользование: {prefix}balance [@user]\nПример: {prefix}balance @Макс — без @user показывает ваш баланс."
 }

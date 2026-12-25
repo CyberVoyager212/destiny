@@ -13,5 +13,5 @@
   "reset_user_field": "Usuario",
   "reset_balance_field": "nuevo equilibrio",
   "error_invalid_subcommand": "Subcomandos válidos: `agregar`, `eliminar`, `establecer`, `reiniciar`",
-  "command_guide": "Gestión admin del dinero de usuarios: add, remove, set o reset con usuario y cantidad.\nEjemplo: {prefix}money add @user 500"
+  "command_guide": "Gestión admin de saldos (solo administradores).\n• {prefix}money add @user <cantidad> / remove @user <cantidad> — añadir/quitar.\n• set @user <cantidad> — fijar el saldo; reset @user o reset all — poner a cero.\nEjemplo: {prefix}money add @user 500"
 }

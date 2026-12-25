@@ -6,5 +6,5 @@
   "error_dm_closed": "**{user}**, error getting map~ :c\n> Your DM might be closed!",
   "dm_map_message": "**{location}** map 🗺️",
   "success_sent": "**{user}**, map sent to your DM inbox~ 📬✨",
-  "command_guide": "Usage: {prefix}map <location>. Example: {prefix}map London — you receive the location map as a DM."
+  "command_guide": "Sends a screenshot of a location's map (OpenStreetMap) directly to your DMs.\nUsage: {prefix}map <location>\nExample: {prefix}map Paris"
 }

@@ -14,5 +14,5 @@
   "job_surveyor": "民意调查者",
   "job_translator": "翻译者",
   "command_description": "工作赚取金钱。",
-  "command_guide": "工作赚取金币：{prefix}work，可能有冷却时间。"
+  "command_guide": "随机工作赚钱；有 60 秒冷却时间，VIP 收入更高。\n用法：{prefix}work\n示例：{prefix}work"
 }

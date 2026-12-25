@@ -8,5 +8,5 @@
   "success_afk": "Vous êtes passé en mode AFK~ 💤{reason}",
   "success_afk_reason": "Raison : **{reason}**",
   "error_afk": "Une erreur s'est produite lors du passage en mode AFK~ 😢",
-  "command_guide": "Vous passe en mode AFK avec une raison optionnelle ou liste les utilisateurs AFK.\nExemple : {prefix}afk pause"
+  "command_guide": "Vous passe en AFK avec une raison optionnelle ou liste les utilisateurs AFK.\nUtilisation : {prefix}afk [raison] | {prefix}afk list\nExemple : {prefix}afk déjeuner — vous êtes notifié quand quelqu'un vous mentionne."
 }

@@ -14,5 +14,5 @@
   "log_reason": "**📝 Motivo:** {reason}",
   "reason_none": "Motivo non dichiarato",
   "embed_expires": "⏱️ Il menu scade: {timestamp}",
-  "command_guide": "Esegui `{prefix}auditlog` per vedere le ultime 50 azioni del registro di controllo."
+  "command_guide": "Mostra le ultime 50 voci del registro di audit in un menu interattivo.\nUso: {prefix}auditlog\nRichiede il permesso VIEW_AUDIT_LOG."
 }

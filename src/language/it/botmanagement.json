@@ -84,5 +84,5 @@
   "label_open": "Aperto",
   "label_active": "Attivo",
   "label_stopped": "Fermato",
-  "command_guide": "Usa `{prefix}botmanagement [r|s|maintenance]` per aprire il pannello admin o riavviare/spegnere il bot."
+  "command_guide": "Pannello di controllo del bot solo per admin.\nUso: {prefix}botmanagement [r|s|maintenance]\n• r — riavvia • s — spegni (solo owner) • maintenance <status|ai|bot|command> — modalità manutenzione."
 }

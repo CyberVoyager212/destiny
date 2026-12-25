@@ -9,5 +9,5 @@
   "confirm_word": "تأكيد",
   "cancel_word": "إلغاء",
   "command_description": "حذف عدد محدد من الرسائل.",
-  "command_guide": "حذف عدد محدد من الرسائل: {prefix}clear <العدد>، مثلاً {prefix}clear 20."
+  "command_guide": "يحذف الرسائل في القناة بشكل جماعي.\nالاستخدام: {prefix}clear <العدد>\nمثال: {prefix}clear 10 — يحذف آخر 10 رسائل؛ الرسائل الأقدم من 14 يومًا تتطلب تأكيدًا."
 }

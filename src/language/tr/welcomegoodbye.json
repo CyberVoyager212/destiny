@@ -20,5 +20,5 @@
   "error_outgoing_not_found": "Giden kanal bulunamadı~",
   "success_setup": "Gelen-Giden sistemi başarıyla kuruldu~",
   "error_save": "Ayarları kaydederken hata oluştu!",
-  "command_guide": "Kullanım: {prefix}welcomegoodbye. Örnek: {prefix}welcomegoodbye — açılan menüden karşılama/veda ayarlarını ve otomatik rolü yapılandırırsınız."
+  "command_guide": "Hoş geldin/veda sistemini kurar. {prefix}welcomegoodbye yazınca açılan menüde 'Sistemi Kur' butonuna basın ve şu formatta TEK mesaj gönderin:\n<#gelenkanal> ; <#gidenkanal> ; giriş mesajı ; çıkış mesajı [; otorol tür @rol] [; otoisim tür isim]\nMesaj yer tutucuları: $etiket = üye etiketi, $sayı = üye sayısı, $katılım = katılım tarihi (sadece giriş), $davet = davet eden (sadece giriş), $embed;Başlık = mesajı embed'e çevirir (kalan metin açıklama olur).\notorol/otoisim türleri: kullanıcı veya bot. Örnek:\n#hoşgeldin ; #güle-güle ; $etiket hoş geldin sunucumuza! ; $etiket görüşürüz ; otorol kullanıcı @Üye @VIP ; otoisim kullanıcı Hoşgeldin-$etiket\nMenüdeki Kapat butonu sistemi devre dışı bırakır; menü 5 dk sonra silinir."
 }

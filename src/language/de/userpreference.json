@@ -37,5 +37,7 @@
   "error_cancelled": "Abgebrochen.",
   "error_already_disabled": "`{cmd}` ist bereits für dich deaktiviert.",
   "error_not_disabled": "`{cmd}` ist nicht deaktiviert — nichts zu aktivieren.",
-  "error_prefix_invalid": "Ungültiges Präfix! Max. 5 Zeichen, keine Leerzeichen. Sende `reset` für den Standard."
+  "error_prefix_invalid": "Ungültiges Präfix! Max. 5 Zeichen, keine Leerzeichen. Sende `reset` für den Standard.",
+  "command_description": "Personalisieren Sie Ihr Befehlserlebnis: Befehle umbenennen, eigenen Präfix festlegen oder Befehle für sich selbst deaktivieren/aktivieren.",
+  "command_guide": "Öffnet ein persönliches Einstellungsmenü (5 Minuten gültig) mit Buttons:\n🔤 Umbenennen — Befehl wählen und neuen Namen vergeben (alter Name funktioniert weiter)\n🔣 Präfix — eigenen Präfix festlegen (Befehle laufen dann z. B. {prefix}hilfe) oder zurücksetzen\n🚫 Deaktivieren — Befehle nur für dich selbst ausschalten\n✅ Aktivieren — Befehle für dich selbst wieder einschalten\nZusätzlich 🔄 Aktualisieren und ❌ Schließen. Alte Befehlsnamen funktionieren auch nach dem Umbenennen."
 }

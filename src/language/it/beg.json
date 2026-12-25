@@ -3,5 +3,5 @@
   "success_vip": "👑 **[VIP]** | Il nostro generoso filantropo **{user}** ha donato **{amount}** al nostro stimato membro VIP! ✨👑\nIl tuo nuovo saldo totale: **{total}** {emoji}",
   "success_normal": "**{user}** ti ha donato **{amount}**!\nAl momento hai **{total}** {emoji}in totale~",
   "error_generic": "Si è verificato un problema durante il processo di avvio~ Riprova :c",
-  "command_guide": "Esegui `{prefix}beg` per chiedere soldi e ricevere una piccola ricompensa casuale."
+  "command_guide": "Chiedi l'elemosina per soldi; ogni tentativo riuscito aggiunge monete al tuo saldo.\nUso: {prefix}beg\nNota: cooldown di 300 secondi; i VIP guadagnano di più."
 }

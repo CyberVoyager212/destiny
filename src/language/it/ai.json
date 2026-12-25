@@ -10,5 +10,5 @@
   "embed_menu_delete": "Questo menu si chiuderà automaticamente <t:{timestamp}:R>.",
   "field_next_token": "Prossimo Token tra",
   "field_full_capacity": "⚡ Capacità Massima!",
-  "command_guide": "Esegui `{prefix}ai` (alias `{prefix}token`) per vedere i crediti AI rimanenti e il tempo di aggiornamento."
+  "command_guide": "Mostra i tuoi diritti token IA rimanenti e il tempo di ricarica.\nUso: {prefix}ai\nEsempio: {prefix}ai — apre un pannello di stato in tempo reale (alias: token)."
 }

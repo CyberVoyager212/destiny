@@ -17,5 +17,5 @@
   "error_generic_title": "Es ist ein Fehler aufgetreten",
   "error_generic": "⚠️ Beim Senden der VIP-Informationen ist ein Fehler aufgetreten!\n\nBitte versuchen Sie es später noch einmal.",
   "command_description": "Zeigt den Support-Server und VIP-Anweisungen an.",
-  "command_guide": "Zeigt den Invite zum Supportserver und Anweisungen für den VIP-Kauf. Beispiel: {prefix}buyvip"
+  "command_guide": "Sendet VIP-Vorteile und Kaufanweisungen per DM.\nVerwendung: {prefix}buyvip"
 }

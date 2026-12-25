@@ -8,5 +8,5 @@
   "success_afk": "你进入AFK模式了~💤{reason}",
   "success_afk_reason": "原因：**{reason}**",
   "error_afk": "切换到 AFK 模式时出错~😢",
-  "command_guide": "设置离开状态：{prefix}afk [原因]；查看所有 AFK 用户：{prefix}afk list。"
+  "command_guide": "以可选原因进入 AFK 状态，或列出所有 AFK 用户。\n用法：{prefix}afk [原因] | {prefix}afk list\n示例：{prefix}afk 吃午饭 — 有人提及时您会收到提醒。"
 }

@@ -35,6 +35,6 @@
   "error_invalid_name": "❌ Nom invalide !Vous ne pouvez pas le laisser vide.",
   "autoname_success": "✅ Nom automatique défini sur **{name}** !",
   "delete_success": "✅ Système d'inscription et tous les rôles/canaux créés supprimés.",
-  "command_guide": "Ouvre le menu de configuration de l'inscription : choisissez Setup pour les rôles et le salon, Autoname pour les noms automatiques et Delete pour supprimer.\nExemple : {prefix}registersystem",
+  "command_guide": "Ouvre le menu du système d'inscription (expire après 5 min).\n• Setup : crée automatiquement le rôle «non enregistré», le salon, les rôles de genre (mode `gender` ou `normal`).\n• Autoname : définit le préfixe du pseudo des nouveaux membres (ex. `Utilisateur` → `Utilisateur#1234`).\n• Delete : supprime le système et les rôles/canaux créés.\nExemple : {prefix}registersystem puis bouton Setup, mode gender.",
   "command_description": "Ouvre le menu de configuration du système d’inscription du serveur."
 }

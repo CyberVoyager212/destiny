@@ -17,5 +17,5 @@
   "type_user": "пользователь",
   "type_role": "роль",
   "list_total": "Всего: {count}",
-  "command_guide": "Run `{prefix}tagban` to open the menu and manage tag bans for users or roles."
+  "command_guide": "Использование: {prefix}tagban — панель запрета упоминаний (управление сообщениями, 5 минут).\nКнопки:\n• «Запретить тег» — отправьте @пользователя или @роли (или ID): его нельзя будет упоминать.\n• «Снять запрет» — тот же формат.\n• «Список» — заблокированные теги (до 25).\nПример: {prefix}tagban → «Запретить тег» → @спамер"
 }

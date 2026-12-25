@@ -8,5 +8,5 @@
   "embed_title": "🏆 {guild} | Liderlik Tablosu",
   "embed_footer": "Toplam {count} kullanıcı listelendi.",
   "unknown_user": "Bilinmeyen Kullanıcı",
-  "command_guide": "Kullanım: {prefix}leaderboard. Örnek: {prefix}leaderboard — en zengin kullanıcıların sıralamasını listeler."
+  "command_guide": "Sunucudaki en zengin 10 üyeyi para bakiyesine göre listeler.\nKullanım: {prefix}leaderboard\nÖrnek: {prefix}leaderboard"
 }

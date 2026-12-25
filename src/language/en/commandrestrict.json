@@ -20,5 +20,5 @@
   "success_reset": "All command restriction configurations deleted for server!",
   "scope_guild": "server",
   "scope_channel": "this channel",
-  "command_guide": "Usage: {prefix}commandrestrict. Example: {prefix}commandrestrict — use the menu to restrict commands, allow them, change behavior or reset."
+  "command_guide": "{prefix}commandrestrict opens the command-restriction menu (5 min, needs ADMINISTRATOR). Buttons: Restrict, Allow, Behavior, Reset.\nTo restrict, press 'Restrict' and send: [channel|server] <command name or #hepsi#>\n• channel help → the help command is blocked only in this channel; server #hepsi# → ALL commands blocked server-wide.\n• 'Allow' removes a rule using the same format.\n• 'Behavior': [channel|server] <sil|uyar|uyar_sonra_sil> — on violation the message is deleted / warned / warned then deleted.\n• 'Reset': clears all restriction and behavior rules on the server.\nExample flow: {prefix}commandrestrict → Restrict → send 'channel spam'."
 }

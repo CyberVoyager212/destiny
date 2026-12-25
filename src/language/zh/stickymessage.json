@@ -31,5 +31,5 @@
   "err_invalid_sub": "❌ | **{user}**，无效的子命令！请使用 `add`、`delete` 或 `list` qwq~",
   "unknown": "未知",
   "command_description": "添加、删除或列出频道置顶消息。",
-  "command_guide": "频道置顶消息管理：{prefix}stickymessage <add|delete|list>，add 添加、delete 删除、list 查看列表。"
+  "command_guide": "用法：{prefix}stickymessage <add|delete|list>。\n• add — 可交互式：机器人依次询问频道、类型（普通/embed/webhook）和内容；回复“geç”/“skip”跳过可选项。也可一行写完：{prefix}stickymessage add #频道 ; 类型 ; ...\n• delete — 删除当前频道的置顶消息（交互式）。\n• list — 列出服务器所有置顶消息。\n频道有新消息时机器人会重新发送置顶消息。\n示例：{prefix}stickymessage add — 按提示回答；或 {prefix}stickymessage list"
 }

@@ -9,5 +9,5 @@
   "confirm_word": "bestätigen",
   "cancel_word": "abbrechen",
   "command_description": "Löscht die angegebene Anzahl an Nachrichten.",
-  "command_guide": "Löscht eine bestimmte Anzahl von Nachrichten im Kanal.\nBeispiel: {prefix}clear 20"
+  "command_guide": "Löscht Nachrichten im Kanal in Masse.\nVerwendung: {prefix}clear <Anzahl>\nBeispiel: {prefix}clear 10 — löscht die letzten 10 Nachrichten; Nachrichten älter als 14 Tage erfordern eine Bestätigung."
 }

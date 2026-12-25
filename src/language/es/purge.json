@@ -5,6 +5,6 @@
   "success": "**{user}** borró con éxito un total de **{count}** mensajes. ✨",
   "error_channels": "Error al eliminar algunos canales: {channels}. Por favor verifíquelos manualmente ~",
   "error_generic": "**{user}**, ¡uf! Se produjo un problema y la transacción no se pudo completar... inténtelo nuevamente más tarde~ :c",
-  "command_guide": "Elimina mensajes con el formato: {prefix}purge @user ; #channel o purge palabra ; all.\nEjemplo: {prefix}purge @user ; #chat",
+  "command_guide": "Elimina mensajes en masa por usuario o palabra clave. Añade '; #canal' para un canal o '; all' para todo el servidor.\nUso: {prefix}purge <@usuario|palabra> ; [#canal|all]\nEjemplo: {prefix}purge @spam ; all",
   "command_description": "Elimina en masa mensajes de un usuario o que contengan una palabra clave."
 }

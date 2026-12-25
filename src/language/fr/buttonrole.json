@@ -15,5 +15,5 @@
   "usage_emoji": "emoji",
   "usage_role2": "@role2",
   "usage_emoji2": "emoji",
-  "command_guide": "Configure un système de sélection de rôles avec boutons emoji. Format : setup @rôle ; emoji ; @rôle2 … ; utilisez « remove » pour retirer.\nExemple : {prefix}buttonrole setup @VIP ; 😀 ; @Membre ; 🔥"
+  "command_guide": "Système de rôles auto-attribués via boutons emoji.\nFormat : {prefix}buttonrole setup @rôle ; emoji ; @rôle2 ; emoji2 ... (paires rôle/emoji séparées par « ; », répétables).\nExemple : {prefix}buttonrole setup @VIP ; 😀 ; @Membre ; 🔥\n{prefix}buttonrole remove supprime le panneau."
 }

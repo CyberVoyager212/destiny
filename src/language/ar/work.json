@@ -14,5 +14,5 @@
   "job_surveyor": "استطلاع",
   "job_translator": "مترجم",
   "command_description": "العمل لكسب المال.",
-  "command_guide": "العمل لكسب عملات: {prefix}work، وقد يكون هناك وقت انتظار بين كل عمل."
+  "command_guide": "اعمل في وظيفة عشوائية لكسب المال؛ هناك انتظار 60 ثانية والأعضاء VIP يكسبون أكثر.\nالاستخدام: {prefix}work\nمثال: {prefix}work"
 }

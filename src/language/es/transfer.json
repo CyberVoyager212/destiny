@@ -10,6 +10,6 @@
   "error_generic": "Se produjo un error qwq~ inténtelo de nuevo.",
   "btn_confirm": "Confirmar ✅",
   "btn_cancel": "Cancelar ❌",
-  "command_guide": "Transfiere dinero a otro miembro.\nEjemplo: {prefix}transfer @user 200",
+  "command_guide": "Transfiere dinero a un miembro (requiere confirmación con botón; no disponible si tienes un préstamo activo).\nUso: {prefix}transfer @miembro <cantidad>\nEjemplo: {prefix}transfer @amigo 200",
   "command_description": "Transfiere dinero al usuario indicado."
 }

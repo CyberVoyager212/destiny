@@ -31,5 +31,5 @@
   "success_pat_desc": "**{author}** hat dem Benutzer {target}einen süßen Klaps gegeben! 💖",
   "error_pat": "Pat-Bild konnte nicht empfangen werden~",
   "error_invalid_sub": "Unterbefehle: „avatar“, „blur“, „drake“, „delete“, „captcha“, „changemymind“, „facepalm“, „eject“, „minecraft“, „skin“, „pat“, „rip“.",
-  "command_guide": "Erzeugt lustige Bild-Effekte wie avatar, blur, drake oder minecraft.\nBeispiel: {prefix}effect drake"
+  "command_guide": "Erstellt lustige Bildeffekte für Nutzer oder Texte.\nVerwendung: {prefix}effect <avatar|blur|drake|captcha|changemymind|facepalm|eject|minecraft|skin|pat> [@Nutzer]\nBeispiele:\n{prefix}effect drake Ich mag Pizza, Ich liebe Pizza\n{prefix}effect blur @Max\n{prefix}effect pat @Max"
 }

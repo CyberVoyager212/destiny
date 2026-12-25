@@ -8,5 +8,5 @@
   "preview_title": "预览",
   "preview_message": "你好！这就是消息在{language}中的样子。",
   "command_description": "更改并保存你偏好的机器人语言。",
-  "command_guide": "更改并保存你偏好的机器人语言：{prefix}language。"
+  "command_guide": "用法：{prefix}language。\n执行后机器人会发送一个语言选择菜单，选中后你的回复语言会被永久保存（绑定账号，不是服务器）。\n注意：命令本身的写法和名称不会改变，改变的只是机器人回复你时使用的语言和界面文字。\n支持语言：土耳其语、英语、德语、法语、西班牙语、俄语、意大利语、中文、阿拉伯语。\n示例：{prefix}language — 在菜单中选择“中文”"
 }

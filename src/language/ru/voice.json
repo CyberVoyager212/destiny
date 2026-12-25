@@ -10,5 +10,5 @@
   "error_leave": "Не удалось покинуть голосовой канал.",
   "error_generic": "Произошла ошибка: {error}",
   "command_description": "Auto-join voice system.",
-  "command_guide": "Use `{prefix}voice <join|leave|status>` — e.g. `{prefix}voice join` makes the bot auto-join a voice channel."
+  "command_guide": "Использование: {prefix}voice <join|leave|status>.\n• join — бот подключается к вашему текущему голосовому каналу и остаётся там постоянно (привязка сохраняется).\n• leave — отключается и сбрасывает привязку.\n• status — показывает, к какому каналу подключён бот.\nДля join вы сами должны быть в голосовом канале. Алиасы: katıl/ayrıl/durum.\nПример: зайдите в войс-канал и отправьте {prefix}voice join"
 }

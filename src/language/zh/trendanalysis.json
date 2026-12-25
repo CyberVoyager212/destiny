@@ -5,5 +5,5 @@
   "footer": "由 {user} 分析",
   "error_generic": "{user}，发生错误：{error}",
   "command_description": "分析服务器消息活跃度。",
-  "command_guide": "分析服务器消息活跃趋势：{prefix}trendanalysis，显示各时段发言统计。"
+  "command_guide": "根据记录的消息，以按小时统计图表分析服务器消息活跃度。\n用法：{prefix}trendanalysis\n示例：{prefix}trendanalysis"
 }

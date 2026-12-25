@@ -3,5 +3,5 @@
   "loading_message": "**{user}**, cleaning channel... please wait~ >w<",
   "success_message": "# **Nuked by {username}** 🎉✨\nChannel completely cleaned~",
   "error_generic": "**{user}**, oops! An issue occurred while nuking the channel... try again >.<",
-  "command_guide": "Usage: {prefix}nuke. Example: {prefix}nuke — wipes every message and resets the channel."
+  "command_guide": "Nukes the channel: it clones the channel, deletes the original (wiping all messages) and keeps the same settings.\nUsage: {prefix}nuke\nRequires Manage Channels. Example: {prefix}nuke"
 }

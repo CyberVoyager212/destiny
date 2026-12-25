@@ -86,5 +86,5 @@
   "error_unknown": "未知错误",
   "panel_expired": "面板已过期。请重新运行命令以重新打开。",
   "command_description": "从高级面板管理服务器自动管理设置。",
-  "command_guide": "打开自动管理面板：{prefix}automod，可配置反刷屏、违禁词、链接过滤等功能并实时调整。"
+  "command_guide": "用法：{prefix}automod（或 {prefix}otomod）— 交互式自动管理面板。\n功能（下拉菜单选择）：profanity（脏话）、antispam（间隔内消息数）、antiinvite/antilink（邀请/链接）、massmention（批量提及）、anticaps（大写）、repeated（刷屏重复）、antiattachment（附件）、emojiSpam（表情刷屏）、minAccountAge（账号最短天数）。\n每个功能可开关，“配置”时发送 JSON 或 键=值 对，如 action=mute messages=5 interval=7；动作可选：delete、warn、mute、kick、ban。\n“忽略”管理豁免：addrole <@&id>、removerole <id>、addchan <#id>、removechan <id>。\n“Profanity”管理违禁词：add/remove/list。底部有导出/导入JSON和重置。\n示例：{prefix}otomod"
 }

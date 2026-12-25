@@ -17,5 +17,5 @@
   "error_generic_title": "Произошла ошибка",
   "error_generic": "⚠️ При отправке VIP-информации произошла ошибка!\n\nПожалуйста, повторите попытку позже.",
   "command_description": "VIP purchase instructions.",
-  "command_guide": "Run `{prefix}buyvip` to get the support server invite and VIP details."
+  "command_guide": "Отправляет преимущества VIP и инструкции по покупке в ЛС.\nИспользование: {prefix}buyvip"
 }

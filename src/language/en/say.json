@@ -3,5 +3,5 @@
   "success": "**{user}**, your message was sent successfully! ✨",
   "error_generic": "**{user}**, oof! Something went wrong while sending the message~ try again :c",
   "command_description": "Broadcasts the specified message to the server.",
-  "command_guide": "Usage: {prefix}say <message>. Example: {prefix}say Event starts tomorrow! — sent on behalf of the bot."
+  "command_guide": "{prefix}say <message> — posts the message as the bot (needs ADMINISTRATOR). The command message is deleted; user/role/@everyone mentions work. Write (emojiID) for custom emojis — they're converted to server emojis. Text over 2000 chars is truncated. Example: {prefix}say Maintenance tomorrow at 15:00!"
 }

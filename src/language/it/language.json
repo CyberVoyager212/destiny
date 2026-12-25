@@ -8,5 +8,5 @@
   "preview_title": "Anteprima",
   "preview_message": "Ciao! Ecco come appariranno i messaggi in {language}.",
   "command_description": "Change bot language.",
-  "command_guide": "Esegui `{prefix}language` per scegliere e salvare la tua lingua preferita per le risposte del bot."
+  "command_guide": "Apre il menu di selezione della lingua: scegli la tua lingua preferita per le risposte del bot (i comandi restano in inglese). La scelta è salvata per utente.\nEsempio: {prefix}language"
 }

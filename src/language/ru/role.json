@@ -22,5 +22,5 @@
   "list_title": "Роли {user}",
   "err_invalid_sub": "Валидные подкоманды: `add`, `give`, `remove`, `create`, `edit`, `list`",
   "command_description": "Role management.",
-  "command_guide": "Use `{prefix}role <add|remove|delete|create|edit|list> [args]`, e.g. `{prefix}role list` or `{prefix}role add @user @role`."
+  "command_guide": "Использование: {prefix}role <add|remove|delete|create|edit|list> [аргументы].\n• add @user @роль1 @роль2 — выдать; remove @user @роль — забрать.\n• delete <роль|id|имя...> — удалить роли с сервера.\n• create <имя> [цвет] [разрешения через запятую] — создать, напр. {prefix}role create Модератор #FF0000 ban_members,kick_members.\n• edit <роль> [цвет] [разрешения] — изменить цвет/права.\n• list [@user] — роли пользователя (по умолчанию ваши).\nПример: {prefix}role add @Иван @VIP @Бустер"
 }

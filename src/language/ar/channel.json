@@ -24,5 +24,5 @@
   "success_hidden": "القناة مخفية 🔒",
   "success_visible": "أصبحت القناة مرئية 🔓",
   "error_invalid_subcommand": "الأوامر الفرعية الصالحة: `add`، `remove`، `list`، `manage`، `lock`، `slowmode`، `hide`، `show`",
-  "command_guide": "إدارة القنوات: {prefix}channel <add|remove|list|manage|lock|slowmode|hide|show> #قناة [الصلاحية] @رتبة. الصلاحيات: view وnoview وsend وnosend وmanage وnomange."
+  "command_guide": "الاستخدام: {prefix}channel <أمر_فرعي>.\n• add <أسماء...> — إنشاء قنوات نصية (عدة أسماء بمسافة).\n• remove <#قناة|اسم|id...> — حذف قنوات.\n• list — قائمة القنوات المرئية لك مع المعرفات.\n• manage <#قناة> <view|noview|send|nosend|manage|nomange> @رتب... — صلاحيات للرتب: view=رؤية، noview=إخفاء، send=إرسال، nosend=منع الإرسال، manage=إدارة، nomange=منع الإدارة. كل استخدام يضبط صلاحية واحدة لعدة رتب.\n• lock / unlock [#قنوات] — منع/السماح بالكتابة لغير الأدمن.\n• slowmode <0-21600> — وضع بطيء بالثواني (0=إيقاف).\n• hide / show — إخفاء/إظهار القناة الحالية عن @everyone.\nمثال: {prefix}channel manage #عام send @VIP @مشرف ; {prefix}channel slowmode #دردشة 10"
 }

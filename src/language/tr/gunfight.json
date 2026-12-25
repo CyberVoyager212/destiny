@@ -11,5 +11,5 @@
   "type_fast": "**HIZLI OLUN! `{word}` YAZIN!**",
   "no_winner": "**Kimse kazanamadı!**",
   "winner": "**Kazanan: {winner}!**",
-  "command_guide": "Kullanım: {prefix}gunfight [@kullanıcı]. Örnek: {prefix}gunfight @Ahmet — düelloyu kabul ederse savaş başlar."
+  "command_guide": "Bir kullanıcıyla yazma düellosu başlatır. Rakip 'evet/yes' yazarak kabul etmeli, sonra gösterilen kelimeyi ilk yazan kazanır.\nKullanım: {prefix}gunfight [@kullanıcı]\nÖrnek: {prefix}gunfight @Ahmet — kelimeyi ilk yazan kazanır."
 }

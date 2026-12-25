@@ -8,5 +8,5 @@
   "error_dm_closed_description": "**{username}**, je ne peux pas vous envoyer de message !\n\n⚙️ **Solution :** Activez les DM à partir des paramètres du serveur :\n> Serveur → Paramètres de confidentialité → \"Autoriser les messages directs des membres du serveur\" ✅",
   "error_generic_title": "Une erreur s'est produite",
   "error_generic_description": "⚠️ Une erreur est survenue lors de l'envoi du lien d'invitation !\n\nVeuillez réessayer plus tard.",
-  "command_guide": "Envoie le lien d'invitation du bot. Exemple : {prefix}botinvite"
+  "command_guide": "Envoie le lien d'invitation du bot pour l'ajouter à votre serveur.\nUtilisation : {prefix}botinvite"
 }

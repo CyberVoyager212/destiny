@@ -2,5 +2,5 @@
   "command_description": "Sends a random meme.",
   "error_no_meme": "**{user}**, couldn't find a meme~ can you try again later? :c",
   "error_fetch": "**{user}**, aaah~ something went wrong while getting meme :c",
-  "command_guide": "Usage: {prefix}meme. Example: {prefix}meme — sends a random funny image."
+  "command_guide": "Sends a random meme from the internet.\nUsage: {prefix}meme\nExample: {prefix}meme"
 }

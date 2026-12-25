@@ -31,5 +31,5 @@
   "check_expired": "Срок отключения звука {user}истек!",
   "check_result": "**{user}** отключение звука: <t:{timestamp}:R>",
   "remove_success": "Система отключения звука успешно удалена!",
-  "command_guide": "Run `{prefix}advancedmute [duration]` to open the mute menu; without permission it shows your own mute time."
+  "command_guide": "Открывает расширенное меню мута для уполномоченных (мут / снять мут / проверить время / удалить систему).\nИспользование: {prefix}advancedmute [длительность]\nБез прав: {prefix}advancedmute <длительность> показывает ваше оставшееся время мута. Алиас: amute."
 }

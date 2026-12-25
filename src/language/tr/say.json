@@ -3,5 +3,5 @@
   "success": "**{user}**, mesajın başarıyla gönderildi! ✨",
   "error_generic": "**{user}**, uf! Mesaj gönderilirken bir sorun çıktı~ tekrar dene :c",
   "command_description": "Belirtilen mesajı sunucuya yayınlar.",
-  "command_guide": "Kullanım: {prefix}say <mesaj>. Örnek: {prefix}say Etkinlik yarın başlıyor! — mesaj bot adına gönderilir."
+  "command_guide": "{prefix}say <mesaj> — mesajı bot adına kanala gönderir (ADMINISTRATOR gerekir). Komut mesajı silinir; kullanıcı/rol/@everyone etiketleri çalışır. Özel emoji için (emojiID) yazabilirsiniz, sunucu emojisine çevrilir. 2000 karakteri aşan kısım kesilir. Örnek: {prefix}say Bakım yarın 15:00'te!"
 }

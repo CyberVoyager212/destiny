@@ -1,5 +1,5 @@
 {
-  "command_description": "Il recherche sur Google et affiche les résultats.",
+  "command_description": "Recherche sur Google et affiche les résultats.",
   "error_no_query": "Tapez le mot que vous souhaitez rechercher ~ :c",
   "searching": "Recherche de « {query}»...",
   "error_no_results": "Aucun résultat trouvé pour `{query}`~ 😢",
@@ -11,5 +11,5 @@
   "button_close": "✕ Fermer",
   "button_next": "Suivant ▶",
   "error_generic": "Une erreur s'est produite lors de la recherche~ :c",
-  "command_guide": "Recherche sur Google et affiche les résultats.\nExemple : {prefix}search bot discord"
+  "command_guide": "Recherche sur Google et affiche 5 résultats par page avec les boutons ◀/▶.\nUtilisation : {prefix}search <requête>\nExemple : {prefix}search discord bot\nAlias : {prefix}websearch"
 }

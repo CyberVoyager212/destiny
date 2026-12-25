@@ -9,5 +9,5 @@
   "success_channel_list": "Filtres {channel}:\n`{filters}`",
   "error_no_server_filters": "Il n'y a actuellement aucun filtre défini sur le serveur ~",
   "success_server_list": "Filtres du serveur :\n{filters}",
-  "command_guide": "Configure des filtres de mots dans les salons. Utilisez add, remove ou list avec un salon et une liste de mots optionnels.\nExemple : {prefix}filter add #chat spam,mot"
+  "command_guide": "Filtres de messages dans les salons (par salon).\n• {prefix}filter add #salon mot1,mot2,... — ajoute des filtres (sans #salon = salon actuel).\n• remove #salon mot1,mot2 — retire des filtres (sans liste = tout retirer) ; list [#salon] — affiche les filtres.\nExemple : {prefix}filter add #chat spam,motdepasses"
 }

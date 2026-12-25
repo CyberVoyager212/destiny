@@ -15,5 +15,5 @@
   "button_prev": "◀️ Précédent",
   "button_next": "Suivant ▶️",
   "button_last": "Dernier ⏩",
-  "command_guide": "Affiche les messages récemment supprimés avec les heures de suppression ; les sous-commandes dmsgs delete et dmsgs download gèrent les entrées. Exemple : {prefix}deletedmessages"
+  "command_guide": "Consulte les messages récemment supprimés (pagination par boutons).\n• {prefix}deletedmessages — liste paginée des suppressions.\n• {prefix}dmsgs download — exporte tout en fichier .txt ; dmsgs delete <numéro|utilisateur> [temps] — admin : supprime des enregistrements.\nExemple : {prefix}deletedmessages"
 }

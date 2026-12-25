@@ -9,5 +9,5 @@
   "heads": "EN ÉCRIVANT",
   "tails": "têtes",
   "command_description": "Parie pile ou face sur le lancer de pièce.",
-  "command_guide": "Parie de l'argent sur pile ou face au lancer de pièce.\nExemple : {prefix}coinflip heads 100"
+  "command_guide": "Parie des pièces sur pile ou face.\nUtilisation : {prefix}coinflip <heads|tails|amount> [amount]\nExemple : {prefix}coinflip heads 100 ou {prefix}coinflip 50 — montant seul = côté aléatoire."
 }

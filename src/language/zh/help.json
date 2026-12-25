@@ -41,7 +41,7 @@
   "error_loading_menu": "加载帮助菜单时出错。",
   "command_description": "发现命令！显示类别菜单或命令详细信息",
   "error_category_not_found": "未找到类别。",
-  "command_guide": "查看所有命令：{prefix}help 显示分类菜单；{prefix}help <命令名> 查看单个命令详情。",
+  "command_guide": "查看所有命令。\n{prefix}help 显示分类菜单。\n{prefix}help <命令名> 查看单个命令详情。\n例如 {prefix}help ping。",
   "command_detail_guide": "使用指南",
   "command_detail_renamed": "也响应"
 }

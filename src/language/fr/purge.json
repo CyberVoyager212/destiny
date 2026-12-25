@@ -5,6 +5,6 @@
   "success": "**{user}** a effacé avec succès un total de **{count}** messages ! ✨",
   "error_channels": "Erreur lors de la suppression de certaines chaînes : {channels}. Veuillez les vérifier manuellement ~",
   "error_generic": "**{user}**, pouah ! Un problème est survenu et la transaction n'a pas pu être finalisée... veuillez réessayer plus tard~ :c",
-  "command_guide": "Supprime des messages au format : {prefix}purge @user ; #channel ou purge mot-clé ; all.\nExemple : {prefix}purge @user ; #chat",
+  "command_guide": "Supprime en masse des messages par utilisateur ou mot-clé. Ajoutez '; #salon' pour une cible ou '; all' pour tout le serveur.\nUtilisation : {prefix}purge <@user|mot-clé> ; [#salon|all]\nExemple : {prefix}purge @spammeur ; all",
   "command_description": "Supprime en masse les messages d’un utilisateur ou contenant un mot-clé."
 }

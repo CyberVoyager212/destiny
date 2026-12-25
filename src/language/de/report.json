@@ -24,5 +24,5 @@
   "error_invalid_usage": "Hmm, es sieht so aus, als ob der Befehl nicht richtig verwendet wurde. Sie können einen „Hilfebericht“ schreiben, um Hilfe zu erhalten~",
   "error_generic": "Hoppla, ein unerwarteter Fehler ist aufgetreten ~ Können Sie es noch einmal versuchen?",
   "extra_photo_title": "📎 Zusätzliches Foto #{number}",
-  "command_guide": "Meldet ein Problem über den Bot. Nutze report reply zum Antworten und report delete zum Löschen eines Berichts.\nBeispiel: {prefix}report Bot reagiert nicht"
+  "command_guide": "{prefix}report <text> [anhang] — meldet einen Fehler/Vorschlag an den Bot. Nach dem Senden wird um Bestätigung gebeten; 'evet'/'yes' antworten und die Meldung (mit ID) wird per DM an alle Bot-Admins geschickt. Anhänge (Fotos) werden ebenfalls weitergeleitet. Admin-Befehle: {prefix}report reply <id> <nachricht> — antwortet dem Melder per DM; {prefix}report delete <id> — löscht die Meldung. Beispiel: {prefix}report Befehl funktioniert nicht"
 }

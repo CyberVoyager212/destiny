@@ -13,6 +13,6 @@
   "ticket_created_description": "{success} | {user}, tu solicitud de soporte ha sido creada exitosamente~ \n> Puedes gestionar tu entrada con los botones siguientes.",
   "ticket_channel_ready": "**{user}**, ¡tu canal de tickets está listo! {channel} \n> Vamos, puedes compartir tus preguntas ahí :3",
   "error_generic": "**{user}**, hubo un error inesperado al abrir el ticket >~< \n> Error: `{error}`",
-  "command_guide": "Abre el panel de tickets: los usuarios crean tickets de soporte, los admins pueden configurar el panel. Ejemplo: {prefix}ticket",
+  "command_guide": "Sistema de tickets de soporte.\n• Usuarios: {prefix}ticket y confirma con «confirm» (o «cancel») para abrir un ticket personal.\n• Admins: {prefix}ticket muestra el panel; responde las preguntas (título, descripción, pie — «skip» conserva el valor por defecto) para publicar el panel de apertura.\n• Los tickets se gestionan después con los botones del canal creado.\nEjemplo: {prefix}ticket",
   "command_description": "Crea y gestiona tickets de soporte."
 }

@@ -2,5 +2,5 @@
   "command_description": "المشاركات ميمي عشوائي",
   "error_no_meme": "**{user}**، لم أتمكن من العثور على ميمي ~ هل يمكنك المحاولة مرة أخرى بعد قليل؟ :ج",
   "error_fetch": "**{user}**، آآآه~ حدث خطأ ما أثناء إحضار الحلمة :c",
-  "command_guide": "إرسال ميم عشوائي: {prefix}meme."
+  "command_guide": "يرسل ميم عشوائي من الإنترنت.\nالاستخدام: {prefix}meme\nمثال: {prefix}meme"
 }

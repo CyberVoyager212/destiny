@@ -36,5 +36,5 @@
   "autoname_success": "✅ Auto name set to **{name}**!",
   "delete_success": "✅ Registration system and all created roles/channel deleted.",
   "command_description": "Opens the server registration system setup menu.",
-  "command_guide": "Usage: {prefix}kayitsistemi. Example: {prefix}kayitsistemi — manage setup, auto-name and delete options from the menu."
+  "command_guide": "{prefix}kayitsistemi (alias: registersystem) opens the registration system menu (valid 5 min).\n• 'Setup' button: asks for a mode — reply 'normal' or 'gender' (cinsiyet). The bot auto-creates: the Unregistered role (hidden from all other channels), a Staff role, and a #kayıtsız channel only registrants can see. Gender mode also creates Male/Female roles.\n• 'Auto Name' button: sets the default nickname given after registration.\n• 'Delete' button: removes the whole system plus all roles/channels it created."
 }

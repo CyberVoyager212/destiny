@@ -15,5 +15,5 @@
   "button_prev": "◀️ Önceki",
   "button_next": "Sonraki ▶️",
   "button_last": "Son ⏩",
-  "command_guide": "Kullanım: {prefix}deletedmessages veya {prefix}dmsgs delete <kullanıcı> [süre] / {prefix}dmsgs download. Örnek: {prefix}deletedmessages — son silinen mesajları ve silinme sürelerini listeler."
+  "command_guide": "{prefix}deletedmessages (kısaca {prefix}dmsgs) sunucuda silinen mesajların kaydını gösterir.\n• Argümansız: son silinen mesajları silinme zamanlarıyla sayfalı listeler (butonlarla sayfa değiştirin).\n• {prefix}dmsgs download (veya indir): tüm kayıtları deletedMessages.txt dosyası olarak indirir.\n• {prefix}dmsgs delete <numara>: listeden numaralı kaydı siler.\n• {prefix}dmsgs delete <kullanıcı-adı>: o kullanıcının tüm silinen mesaj kayıtlarını temizler (sadece bot adminleri)."
 }

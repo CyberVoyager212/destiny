@@ -37,5 +37,7 @@
   "error_cancelled": "Annulé.",
   "error_already_disabled": "`{cmd}` est déjà désactivée pour toi.",
   "error_not_disabled": "`{cmd}` n'est pas désactivée — rien à activer.",
-  "error_prefix_invalid": "Préfixe invalide ! 5 caractères max, pas d'espaces. Envoie `reset` pour la valeur par défaut."
+  "error_prefix_invalid": "Préfixe invalide ! 5 caractères max, pas d'espaces. Envoie `reset` pour la valeur par défaut.",
+  "command_description": "Personnalisez votre expérience : renommez les commandes, définissez votre propre préfixe ou désactivez/activez des commandes pour vous-même.",
+  "command_guide": "Ouvre un menu de préférences personnelles (valable 5 minutes) avec des boutons :\n🔤 Renommer — choisissez une commande et donnez-lui un nouveau nom (l'ancien nom continue de fonctionner)\n🔣 Préfixe — définissez votre propre préfixe (les commandes ressemblent alors à {prefix}aide) ou réinitialisez-le\n🚫 Désactiver — désactivez des commandes pour vous-même uniquement\n✅ Activer — réactivez des commandes pour vous-même\nPlus 🔄 Actualiser et ❌ Fermer. Les anciens noms de commandes fonctionnent toujours après un renommage."
 }

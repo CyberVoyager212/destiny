@@ -10,5 +10,5 @@
   "streak_weekly": "🔥 **Еженедельная серия:** `{streak}`. неделя! (Бонус: +{bonus})",
   "streak_daily": "🔥 **Продолжение серии:** день `{streak}`!",
   "streak_new": "✨Вы начали новую серию!",
-  "command_guide": "Run `{prefix}reward <daily|weekly>` to claim your daily or weekly money bonus."
+  "command_guide": "Получает вашу денежную награду. Ежедневная обновляется каждые 24 часа, еженедельная — каждые 7 дней; серии дают бонусы, а VIP зарабатывает больше.\nИспользование: {prefix}reward <daily|weekly>\nПример: {prefix}reward daily"
 }
