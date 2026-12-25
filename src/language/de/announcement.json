@@ -1,0 +1,11 @@
+{
+  "command_description": "Sendet eine private Ankündigungsnachricht an alle Mitglieder",
+  "error_no_message": "**{user}**, bitte schreiben Sie die Ankündigung, die Sie senden möchten~",
+  "embed_title": "Ankündigung gesendet!",
+  "success_sent": "**Erfolgreich gesendet:** {count}",
+  "error_failed": "**Senden nicht möglich:** {count}",
+  "embed_footer": "Ankündigung gepostet von: {sender}",
+  "error_send": "**{user}**, beim Senden der Ankündigungsnachricht ist ein Fehler aufgetreten~ Bitte versuchen Sie es erneut :c",
+  "dm_title": "📢 **ANKÜNDIGUNG**",
+  "command_guide": "Sendet eine Ankündigung per DM an alle Mitglieder mit Header in ihrer bevorzugten Sprache. Beispiel: {prefix}announcement Wartungsarbeiten am Sonntag"
+}

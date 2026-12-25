@@ -1,0 +1,12 @@
+{
+  "command_description": "将管理员置于隐身模式，使频道不可见，并在指定时间后恢复原始身份组。",
+  "error_invalid_duration": "请输入有效的时长~ ⏱ 示例：10s、10秒、2m、2分钟、1h、1小时 :3",
+  "error_hierarchy": "无法将你置于隐身模式，因为你的身份组在层级中高于或等于我的身份组~ 😭",
+  "error_role_create": "无法创建隐身身份组~ 😵",
+  "error_role_set": "设置身份组时出现问题~ 😢",
+  "success_activated": "隐身模式已激活！你现在已从频道中隐藏~ 别忘了将 Discord 状态设置为\"隐身\"！（激活 {duration} uwu ✨）",
+  "error_restore_hierarchy": "你的隐身时间已结束，但我的身份组等级不足以恢复你的身份组（层级错误）！ 😵",
+  "success_restored": "隐身模式已结束~ 身份组已恢复！ >_<",
+  "error_restore_failed": "隐身模式已结束，但由于未知错误无法恢复身份组~ uwu 😵",
+  "command_guide": "将管理员设为隐身模式：{prefix}adminstealth [时长]，频道将不可见，时长结束后自动恢复原身份组。"
+}

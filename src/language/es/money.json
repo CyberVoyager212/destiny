@@ -1,0 +1,17 @@
+{
+  "command_description": "Administrador: gestión del dinero del usuario",
+  "error_no_user": "Etiquetar usuario~",
+  "error_invalid_amount": "Ingrese monto válido ~",
+  "error_generic": "Se produjo un error al procesar el dinero~",
+  "success_add": "Se agregó **{amount}** {emoji} a **{user}** ✨",
+  "success_remove": "Se eliminó **{amount}** {emoji} de **{user}** ✨",
+  "success_set": "**{user}** saldo establecido en **{amount}** {emoji} ✨",
+  "resetting_all": "Todos los saldos se están restableciendo... ⏱",
+  "reset_all_title": "¡Todas las monedas se reinician!",
+  "reset_all_description": "**{count}** el saldo del usuario se ha restablecido ✨",
+  "reset_user_title": "Restablecer saldo",
+  "reset_user_field": "Usuario",
+  "reset_balance_field": "nuevo equilibrio",
+  "error_invalid_subcommand": "Subcomandos válidos: `agregar`, `eliminar`, `establecer`, `reiniciar`",
+  "command_guide": "Gestión admin del dinero de usuarios: add, remove, set o reset con usuario y cantidad.\nEjemplo: {prefix}money add @user 500"
+}

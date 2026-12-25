@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 Destek Paneli",
+  "panel_default_description": "{success} | Aşağıdaki butona basarak yeni bir ticket açabilirsiniz.\n> Bu mesaj bir paneldir.",
+  "panel_default_footer": "Panel oluşturan: {user}",
+  "panel_title_question": "🛠️ **Menü Başlığı** ne olsun? (geç yazarak varsayılan bırakabilirsiniz)",
+  "panel_description_question": "📝 **Menü Açıklaması** ne olsun? (geç yazarak varsayılan bırakabilirsiniz)",
+  "panel_footer_question": "📌 **Footer** ne yazsın? (`?saat` yazarak saat ekleyebilirsiniz, geç yazarak varsayılan)",
+  "error_ticket_exists": "**{user}**, zaten bir ticket kanalın var~ ({channel}) \n> Fazladan açmana gerek yok, yoksa sihirli kapılar karışır qwq",
+  "confirm_prompt": "**{user}**, ticket açmak için **onayla**, iptal için **iptal** yazmalısın. (30s)",
+  "confirm_timeout": "**{user}**, zaman doldu :c \n> Biraz daha hızlı olsan harika olurdu~",
+  "confirm_cancelled": "**{user}**, ticket açma işlemini iptal ettin~ \n> Belki başka zaman tekrar denersin ^-^",
+  "ticket_created_title": "🎫 Yeni Ticket Açıldı!",
+  "ticket_created_description": "{success} | {user}, destek talebin başarıyla oluşturuldu~ \n> Aşağıdaki butonlarla ticket'ını yönetebilirsin.",
+  "ticket_channel_ready": "**{user}**, ticket kanalın hazır! {channel} \n> Haydi, sorularını orada paylaşabilirsin :3",
+  "error_generic": "**{user}**, ticket açılırken beklenmedik bir hata oldu >~< \n> Hata: `{error}`",
+  "command_description": "Destek taleplerini oluşturur ve yönetir.",
+  "command_guide": "Kullanım: {prefix}ticket. Örnek: {prefix}ticket — talep paneli açılır; butonlarla yeni talep oluşturur veya mevcut talepleri yönetirsiniz."
+}

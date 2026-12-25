@@ -1,0 +1,7 @@
+{
+  "command_description": "Supprime tous les messages de la chaîne et réinitialise la chaîne",
+  "loading_message": "**{user}**, la chaîne est en train d'être libérée... soyez juste patient~ >w<",
+  "success_message": "# ** Nuqué par {username}** 🎉✨\nLa chaîne a été complètement effacée~",
+  "error_generic": "**{user}**, pouah ! Un problème est survenu lors de la suppression de la chaîne... réessayez >.<",
+  "command_guide": "Supprime tous les messages du salon et le réinitialise. Exemple : {prefix}nuke"
+}

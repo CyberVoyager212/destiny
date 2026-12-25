@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 Configuración de idioma",
+  "embed_description": "Elige tu idioma preferido para las interacciones con el bot. Los comandos permanecerán en inglés, pero las respuestas estarán en tu idioma seleccionado.",
+  "embed_footer": "Tu elección se guarda permanentemente",
+  "current_language": "Idioma actual",
+  "select_placeholder": "Elige un idioma...",
+  "success_changed": "¡Idioma cambiado exitosamente a **{language}**!",
+  "preview_title": "Vista previa",
+  "preview_message": "¡Hola! Así es como se verán los mensajes en {language}.",
+  "command_guide": "Abre el menú para cambiar y guardar tu idioma del bot.\nEjemplo: {prefix}language",
+  "command_description": "Cambia y guarda tu idioma preferido del bot."
+}

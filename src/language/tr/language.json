@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 Dil Ayarları",
+  "embed_description": "Bot etkileşimleri için tercih ettiğin dili seç. Komutlar İngilizce kalacak, ancak yanıtlar seçtiğin dilde olacak.",
+  "embed_footer": "Seçimin kalıcı olarak kaydedilir",
+  "current_language": "Mevcut Dil",
+  "select_placeholder": "Bir dil seç...",
+  "success_changed": "Dil başarıyla **{language}** olarak değiştirildi!",
+  "preview_title": "Önizleme",
+  "preview_message": "Merhaba! Mesajlar {language} dilinde böyle görünecek.",
+  "command_description": "Bot dil tercihinizi değiştirir ve kaydeder.",
+  "command_guide": "Kullanım: {prefix}language. Örnek: {prefix}language — dil menüsünden Türkçe veya İngilizce seçersiniz."
+}

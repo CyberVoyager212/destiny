@@ -1,0 +1,11 @@
+{
+  "command_description": "Duyuruyu tüm üyelere DM ile gönderir.",
+  "error_no_message": "**{user}**, lütfen göndermek istediğin duyuruyu yaz~",
+  "embed_title": "Duyuru Gönderildi!",
+  "success_sent": "**Başarıyla gönderilen:** {count}",
+  "error_failed": "**Gönderilemeyen:** {count}",
+  "embed_footer": "Duyuruyu gönderen: {sender}",
+  "error_send": "**{user}**, duyuru mesajı gönderilirken bir hata oluştu~ Lütfen tekrar dene :c",
+  "dm_title": "📢 **DUYURU**",
+  "command_guide": "Kullanım: {prefix}announcement <mesaj>. Örnek: {prefix}announcement Bakım yarın saat 15:00'te! Mesaj, her üyenin tercih ettiği dilde başlıklı olarak DM ile iletilir."
+}

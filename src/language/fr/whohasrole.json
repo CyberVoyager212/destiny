@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**, veuillez identifier un rôle ou saisir un identifiant~ `whohasrole @Role`",
+  "error_role_not_found": "**{user}**, je n'ai pas trouvé le rôle spécifié~ assurez-vous de le marquer correctement :c",
+  "error_no_members": "**{user}**, on dirait qu'il n'y a personne dans ce rôle uwu~",
+  "embed_title": "Utilisateurs avec le rôle {role}",
+  "more_members": "...et **{count}** plus",
+  "footer": "Demandé par : {user}",
+  "error_generic": "**{user}**, quelque chose s'est mal passé qwq~\n> Erreur : `{error}`",
+  "command_guide": "Liste tous les membres qui possèdent le rôle indiqué.\nExemple : {prefix}whohasrole @VIP",
+  "command_description": "Liste les utilisateurs ayant le rôle indiqué."
+}

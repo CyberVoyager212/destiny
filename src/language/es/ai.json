@@ -1,0 +1,14 @@
+{
+  "command_description": "Muestra los derechos de tokens de IA restantes y el tiempo de actualización.",
+  "embed_title": "Estado de Tokens de IA",
+  "embed_tokens": "Tokens Actuales",
+  "embed_max_tokens": "Capacidad Máxima",
+  "embed_minute_usage": "Uso por Minuto",
+  "embed_daily_usage": "Uso Diario",
+  "embed_vip": "👑 **Miembro VIP:** ¡Límites altos prémium y actualización rápida activos!",
+  "embed_normal": "💡 **Miembro Regular:** Se aplican límites estándar de tokens. ¡Hazte VIP para aumentarlos!",
+  "embed_menu_delete": "Este menú se cerrará automáticamente <t:{timestamp}:R>.",
+  "field_next_token": "Siguiente Token en",
+  "field_full_capacity": "⚡ ¡Capacidad Llena!",
+  "command_guide": "Muestra tus derechos de tokens de IA restantes y la hora de renovación. Ejemplo: {prefix}ai"
+}

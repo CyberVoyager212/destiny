@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "Veuillez entrer un numéro valide~",
+  "error_old_messages_confirm": "**{user}**, {count} ne peuvent pas être supprimés collectivement car le message date de plus de 14 jours~\nTapez « J'approuve » pour supprimer un par un, ou « Je n'approuve pas » pour annuler.",
+  "timeout": "Le temps est écoulé, transaction annulée~ :c",
+  "success_old_deleted": "{count} ancien message supprimé un par un~ ✨",
+  "cancelled": "Transaction annulée~ :c",
+  "success": "Total de {count} messages supprimés ~ ✨",
+  "error_generic": "**{user}**, une erreur s'est produite~ réessayez :c",
+  "confirm_word": "confirmer",
+  "cancel_word": "annuler",
+  "command_description": "Supprime le nombre de messages indiqué.",
+  "command_guide": "Supprime un nombre défini de messages dans le salon.\nExemple : {prefix}clear 20"
+}

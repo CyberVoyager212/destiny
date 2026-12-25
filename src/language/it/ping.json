@@ -1,0 +1,11 @@
+{
+  "command_description": "Misura l'API del bot e la latenza del client",
+  "loading_message": "**{user}**, misurazione del ping... rallenta per me :c",
+  "embed_title": "Pongo!",
+  "embed_description": "**{user}**, guarda, è così veloce!",
+  "api_latency": "Latenza dell'API",
+  "client_latency": "Latenza del client",
+  "footer": "Richiesto da: {user}",
+  "error_generic": "**{user}**, il ping non può essere misurato~ 😢 Sii paziente!",
+  "command_guide": "Esegui `{prefix}ping` per misurare la latenza API e client del bot."
+}

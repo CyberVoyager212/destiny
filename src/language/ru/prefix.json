@@ -1,0 +1,14 @@
+{
+  "command_description": "Добавляет несколько префиксов на сервер",
+  "info_current": "**Активные префиксы:** {prefixes}\n✨ Чтобы добавить новое: `{prefix}prefix <new>`",
+  "success_reset": "Все пользовательские префиксы были удалены. По умолчанию: `{prefix}` ✨",
+  "error_no_prefix": "Укажите префикс для удаления~",
+  "error_cannot_delete_default": "Префикс по умолчанию `{prefix}` нельзя удалить~",
+  "error_not_in_list": "`{prefix}` нет в вашем списке префиксов~",
+  "success_remove": "Удален префикс `{prefix}` ✨\n📋 Активные префиксы: {remaining}",
+  "error_too_long": "Префикс может содержать максимум **5 символов**~ :c",
+  "error_already_exists": "`{prefix}` уже есть в списке активных префиксов~ :c",
+  "success_add": "`{prefix}` добавлен в качестве префикса! ✨\n📋 **Активные префиксы:** {all}\n> Вы можете просмотреть команды с помощью `{prefix}help` или `{default}help`~",
+  "error_generic": "Произошла ошибка при установке префикса~ 😢",
+  "command_guide": "Use `{prefix}prefix [new|remove|reset]` to add, remove or reset custom prefixes for your server."
+}

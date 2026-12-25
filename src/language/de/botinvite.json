@@ -1,0 +1,12 @@
+{
+  "command_description": "Sendet den Einladungslink des Bots.",
+  "dm_title": "{botName}– Einladungslink",
+  "dm_description": "**🎉 Laden Sie den Bot auf Ihren Server ein!**\n\nSie können den Bot zu Ihrem eigenen Server hinzufügen, indem Sie auf die Schaltfläche unten klicken.\n\n🔗 **[Einladungslink]({link})**\n\n✨ Wird mit allen Berechtigungen hinzugefügt!",
+  "dm_footer": "Danke! ❤️",
+  "success_sent": "**{user}**, Einladungslink an deine DM gesendet!",
+  "error_dm_closed_title": "DM aus",
+  "error_dm_closed_description": "**{username}**, ich kann dir keine DM schicken!\n\n⚙️ **Lösung:** DMs über die Servereinstellungen aktivieren:\n> Server → Datenschutzeinstellungen → „Direktnachrichten von Servermitgliedern zulassen“ ✅",
+  "error_generic_title": "Es ist ein Fehler aufgetreten",
+  "error_generic_description": "⚠️ Beim Versenden des Einladungslinks ist ein Fehler aufgetreten!\n\nBitte versuchen Sie es später noch einmal.",
+  "command_guide": "Sendet den Einladungslink des Bots. Beispiel: {prefix}botinvite"
+}

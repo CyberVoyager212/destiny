@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 Panneau d'assistance",
+  "panel_default_description": "{success} | Vous pouvez ouvrir un nouveau ticket en appuyant sur le bouton ci-dessous.\n> Ce message est un panneau.",
+  "panel_default_footer": "Panel créé par : {user}",
+  "panel_title_question": "🛠️ Que devrait être le **Titre du menu** ? (vous pouvez le laisser par défaut en tapant tardivement)",
+  "panel_description_question": "📝 Que devrait être la **Description du menu** ? (vous pouvez le laisser par défaut en tapant tardivement)",
+  "panel_footer_question": "📌 Que doit écrire **Footer** ? (Vous pouvez ajouter du temps en tapant `?time`, par défaut en tapant `skip`)",
+  "error_ticket_exists": "**{user}**, vous disposez déjà d'un canal de tickets~ ({channel}) \n> Vous n'avez pas besoin d'ouvrir davantage, sinon les portes magiques seront confuses qwq",
+  "confirm_prompt": "**{user}**, vous devez écrire **confirm** pour ouvrir un ticket, et **cancel** pour annuler. (30 s)",
+  "confirm_timeout": "**{user}**, le temps est écoulé :c \n> Ce serait génial si tu étais un peu plus rapide~",
+  "confirm_cancelled": "**{user}**, vous avez annulé l'ouverture de votre billet~ \n> Peut-être que tu pourras réessayer une autre fois ^-^",
+  "ticket_created_title": "🎫Nouveau Billet Ouvert !",
+  "ticket_created_description": "{success} | {user}, votre demande d'assistance a été créée avec succès~ \n> Vous pouvez gérer votre ticket avec les boutons ci-dessous.",
+  "ticket_channel_ready": "**{user}**, votre chaîne de tickets est prête ! {channel} \n> Allez, vous pouvez y partager vos questions :3",
+  "error_generic": "**{user}**, une erreur inattendue s'est produite lors de l'ouverture du ticket >~< \n> Erreur : `{error}`",
+  "command_guide": "Ouvre le panneau de tickets : les utilisateurs créent des tickets de support, les admins peuvent configurer le panneau. Exemple : {prefix}ticket",
+  "command_description": "Crée et gère les tickets de support."
+}

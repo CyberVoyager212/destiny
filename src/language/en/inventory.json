@@ -1,0 +1,16 @@
+{
+  "command_description": "Lists your inventory items",
+  "empty_title": "Inventory Empty",
+  "empty_desc": "**{user}**, your inventory is empty!\n\n💡 Use `zoo` command to catch animals or earn items with economy commands.",
+  "title": "{user} - Inventory",
+  "title_page": "{user} - Inventory ({page}/{total})",
+  "description": "**🎒 Items in Your Inventory**",
+  "quantity": "Quantity: **{count}**",
+  "total_value": "Total Value",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "▶️",
+  "error_title": "Error Occurred",
+  "error_desc": "⚠️ **Error:**\n```{error}```\n\nPlease try again later!",
+  "item_unknown": "Unknown"
+}

@@ -1,0 +1,21 @@
+{
+  "command_description": "Recommends a random anime from the server's pool.",
+  "error_no_system": "There is no anime recommendation system set up on the server! 😵",
+  "success_system_deleted": "Anime recommendation system and pool successfully deleted! ✨",
+  "setup_title": "⚙️ Anime Recommendation System Setup",
+  "setup_description": "I couldn't find a configured anime channel on the server. Would you like to create a new **🔥┃anime・recommend** channel and add **{count} default anime** to the pool?",
+  "setup_button_yes": "Yes, Setup",
+  "setup_button_no": "Cancel",
+  "setup_success_title": "Setup Successful!",
+  "setup_success_description": "Channel successfully created: {channel}\n\n🎬 **{count}** default legendary anime added to the server pool! Members can add new ones by writing to the channel.",
+  "setup_error": "An error occurred while creating the channel!",
+  "setup_cancelled": "Setup process cancelled.",
+  "setup_timeout": "Setup time expired.",
+  "error_empty_pool": "There are no anime in the pool yet! Please first add anime names to <#{channelId}> channel.",
+  "error_all_watched": "**Wow!** You've watched all the anime in the server pool~ No new anime left to show! 😵",
+  "recommend_title": "🎬 | I Have a Great Anime Recommendation for You!",
+  "recommend_description": "Your lucky anime today: **{anime}** ✨",
+  "recommend_footer": "{botName} | Unwatched anime remaining in pool: {remaining}",
+  "error_generic": "A technical error occurred while recommending~ 😢",
+  "command_guide": "Usage: {prefix}animerecommend [remove]. Example: {prefix}animerecommend — suggests a random anime from the pool; {prefix}animerecommend remove clears recommendations."
+}

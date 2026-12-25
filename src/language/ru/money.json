@@ -1,0 +1,17 @@
+{
+  "command_description": "Администратор: управление деньгами пользователей",
+  "error_no_user": "Отметить пользователя~",
+  "error_invalid_amount": "Введите действительную сумму~",
+  "error_generic": "Произошла ошибка при обработке денег~",
+  "success_add": "Добавлен **{amount}** {emoji} в **{user}** ✨",
+  "success_remove": "Удален **{amount}** {emoji} из **{user}** ✨",
+  "success_set": "**{user}** баланс установлен на **{amount}** {emoji} ✨",
+  "resetting_all": "Все балансы обнуляются... ⏱",
+  "reset_all_title": "Все монеты сброшены!",
+  "reset_all_description": "**{count}** баланс пользователя сброшен ✨",
+  "reset_user_title": "Сброс баланса",
+  "reset_user_field": "Пользователь",
+  "reset_balance_field": "Новый Баланс",
+  "error_invalid_subcommand": "Допустимые подкоманды: «добавить», «удалить», «установить», «сбросить».",
+  "command_guide": "Use `{prefix}money <add|remove|set|reset> @user [amount]` to manage user balances, e.g. `{prefix}money add @user 100`."
+}

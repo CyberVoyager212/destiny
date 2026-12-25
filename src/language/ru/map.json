@@ -1,0 +1,10 @@
+{
+  "command_description": "Отправляет изображение карты указанного места через DM.",
+  "error_no_location": "**{user}**, укажите местоположение~ :c",
+  "loading_message": "⏳ | **{user}**, карта готовится~ Пришлю в Директ 📬",
+  "error_no_map": "**{user}**, карта из этого места не получена~ :c",
+  "error_dm_closed": "**{user}**, при получении карты произошла ошибка~ :c\n> Ваш ящик в Директ может быть закрыт!",
+  "dm_map_message": "Карта для **{location}** 🗺️",
+  "success_sent": "**{user}**, карта отправлена ​​в Директ~ 📬✨",
+  "command_guide": "Use `{prefix}map <location>` to receive a map of a place via DM."
+}

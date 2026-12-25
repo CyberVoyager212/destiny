@@ -1,0 +1,14 @@
+{
+  "command_description": "Agrega/elimina artículos al inventario del usuario (Admin)",
+  "error_invalid_sub": "**{user}**, ingresa un subcomando válido~\n📌 Uso:\n`agregar itemnet @usuario <nombre> <emoji> <valor>`\n`eliminar elemento@usuario <nombre>`",
+  "error_no_user": "**{user}**, debes etiquetar a un usuario~ :c",
+  "error_no_name": "**{user}**, olvidaste escribir el nombre del artículo~\nEjemplo: `agregar itemitem @user Diamantes 💎 1000`",
+  "error_no_emoji": "**{user}**, agrega el emoji del artículo~\nEjemplo: `agregar itemitem @user Diamantes 💎 1000`",
+  "error_no_value": "**{user}**, ingresa el valor correcto del artículo~\nEjemplo: `agregar itemitem @user Diamantes 💎 1000`",
+  "success_added": "¡Nuevo artículo agregado para **{username}**!\n🆕 **Artículo:** {emoji} {name}\n💰 **Valor:** {value}",
+  "error_add": "**{user}**, algo salió mal al agregar el elemento~ :c",
+  "error_no_remove_name": "**{user}**, especifica qué elemento deseas eliminar~\nEjemplo: `eliminar elemento@usuario Elmas`",
+  "error_item_not_found": "**{user}**, un artículo llamado `{name}` no está en el inventario de {username}~",
+  "success_removed": "Artículo eliminado correctamente de **{username}**~\n🗑️ **Artículo eliminado:** {emoji} {name}",
+  "error_remove": "**{user}**, hubo un error al eliminar el artículo~ :c"
+}

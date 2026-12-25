@@ -1,0 +1,14 @@
+{
+  "command_description": "Fügt dem Server mehrere Präfixe hinzu",
+  "info_current": "**Aktive Präfixe:** {prefixes}\n✨ Zum Hinzufügen von Neu: „{prefix}prefix <neu>“.",
+  "success_reset": "Alle benutzerdefinierten Präfixe wurden gelöscht. Standard: `{prefix}` ✨",
+  "error_no_prefix": "Geben Sie das zu löschende Präfix an~",
+  "error_cannot_delete_default": "Das Standardpräfix „{prefix}“ kann nicht gelöscht werden~",
+  "error_not_in_list": "„{prefix}“ ist nicht in Ihrer Präfixliste~",
+  "success_remove": "Präfix „{prefix}“ entfernt ✨\n📋 Aktive Präfixe: {remaining}",
+  "error_too_long": "Präfix kann maximal **5 Zeichen**~ sein :c",
+  "error_already_exists": "„{prefix}“ ist bereits in der aktiven Präfixliste ~ :c",
+  "success_add": "`{prefix}` als Präfix hinzugefügt! ✨\n📋 **Aktive Präfixe:** {all}\n> Sie können die Befehle mit „{prefix}help“ oder „{default}help“~ sehen",
+  "error_generic": "Beim Festlegen des Präfixes ist ein Fehler aufgetreten~ 😢",
+  "command_guide": "Verwaltet die Server-Präfixe: new zum Hinzufügen, remove zum Entfernen, reset zum Zurücksetzen.\nBeispiel: {prefix}prefix new !"
+}

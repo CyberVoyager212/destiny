@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**，标记一个有效用户~你不能抢劫自己或机器人:c",
+  "error_empty_inventory": "**{user}**，目标人的库存是空的~没有什么可偷的:c",
+  "error_invalid_item": "**{user}**，未找到有效物品，目标的库存丢失或损坏：c",
+  "success": "**{user}**，您成功从 {target} 偷走了 {emoji} **{item}** 并将其出售以获得 **{value} {moneyEmoji}**！ ✨",
+  "error_generic": "**{user}**，呃！抢劫时出现问题...请耐心重试~:c"
+}

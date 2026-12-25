@@ -1,0 +1,18 @@
+{
+  "success_vip": "👑 **[VIP]** |我们尊敬的VIP会员**{user}**，您作为您的特殊工作**{job}**，获得了高额VIP收入~ ✨👑\n> 赢得的 VIP 金额： **{amount}** {amountEmoji}\n> 您的总余额：**{balance}** {balanceEmoji}",
+  "success_regular": "**{user}**，您以{job}身份工作，您的收入已发放~✨\n> 您获得的金额：**{amount}** {amountEmoji}\n> 您现在的总金额： **{balance}** {balanceEmoji}\n\n💡 *你知道吗，成为VIP会员可以赚取2-3倍的薪水？*",
+  "error_generic": "**{user}**，工作时出了问题qwq~\n> 错误：`{error}`",
+  "job_software_developer": "程序员",
+  "job_cashier": "出纳员",
+  "job_courier": "信使",
+  "job_graphic_designer": "平面艺术家",
+  "job_video_editor": "视频编辑器",
+  "job_tea_maker": "茶馆",
+  "job_web_designer": "网页设计师",
+  "job_animator": "动画师",
+  "job_intern": "实习生",
+  "job_surveyor": "民意调查者",
+  "job_translator": "翻译者",
+  "command_description": "工作赚取金钱。",
+  "command_guide": "工作赚取金币：{prefix}work，可能有冷却时间。"
+}

@@ -1,0 +1,11 @@
+{
+  "command_description": "يقيس واجهة برمجة التطبيقات (API) الخاصة بالروبوت وزمن وصول العميل",
+  "loading_message": "**{user}**، قياس البينج...أبطأ بالنسبة لي :c",
+  "embed_title": "بونغ!",
+  "embed_description": "**{user}**، انظر، هذه هي السرعة!",
+  "api_latency": "زمن استجابة واجهة برمجة التطبيقات",
+  "client_latency": "زمن وصول العميل",
+  "footer": "تم الطلب بواسطة: {user}",
+  "error_generic": "**{user}**، لا يمكن قياس ping~ 😢 يرجى التحلي بالصبر!",
+  "command_guide": "قياس زمن استجابة API البوت والعميل: {prefix}ping."
+}

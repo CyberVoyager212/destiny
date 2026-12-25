@@ -1,0 +1,8 @@
+{
+  "command_description": "Birden fazla kullanıcıyı toplu sunucudan atar.",
+  "error_no_permission": "Auw~ benim de **Üyeleri At** iznim yok... Ne kadar uğraşsam da yapamam :c",
+  "error_no_users": "**{user}**, kimi atmam gerektiğini söylemezsen öylece bakakalırım... :<",
+  "success_message": "**{user}**, işlem tamamlandı!\n👢 **Başarıyla atılanlar:** {success} kişi\n{error_emoji} **Başarısız olanlar:** {failed} kişi ~ biraz huysuz çıktılar sanırım :c",
+  "kick_reason": "Toplu Atma - Yetkili: {moderator}",
+  "command_guide": "Kullanım: {prefix}masskick @kullanıcı1 @kullanıcı2 ... Örnek: {prefix}masskick @kullanıcı1 @kullanıcı2 — belirtilen tüm kullanıcıları atar."
+}

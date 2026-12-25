@@ -1,0 +1,21 @@
+{
+  "command_description": "Manages tag banning for users/roles from a menu.",
+  "embed_title": "Tag Banning System",
+  "embed_description": "**Banned Tags Count:** {count}\n\nYou can prevent users or roles from being mentioned.\n\n> Menu will be deleted <t:{timestamp}:R>",
+  "button_ban": "🚫 Ban Tag",
+  "button_unban": "Unban Tag",
+  "button_list": "📋 List",
+  "prompt_ban": "Mention or enter ID of user/role you want to ban:",
+  "prompt_unban": "Mention or enter ID of user/role you want to unban:",
+  "error_timeout": "Timeout! Please try again.",
+  "error_not_found": "User or role not found~",
+  "success_banned": "**{name}** ({type}) marked as unmentionable!",
+  "success_unbanned": "**{name}** ({type}) is now mentionable!",
+  "list_title": "📋 Banned Tags",
+  "list_empty": "No banned tags~",
+  "list_note": "Showing first 25 items.",
+  "type_user": "user",
+  "type_role": "role",
+  "list_total": "Total: {count}",
+  "command_guide": "Usage: {prefix}tagban. Example: {prefix}tagban — manage tag-ban settings for users and roles from the menu."
+}

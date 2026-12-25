@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, модуль голосовой связи не установлен на этом боте.",
+  "status_active": "Авто-ВК активен в канале **{channel}**.",
+  "status_inactive": "Авто-ВК сейчас неактивен.",
+  "error_invalid_subcommand": "Неверная подкоманда! Использование: `voice <join|leave|status>`",
+  "error_not_in_voice": "Чтобы использовать эту команду, вы должны быть в голосовом канале!",
+  "success_join": "Бот подключился к голосовому каналу **{channel}** и останется там.",
+  "error_join": "Не удалось подключиться к голосовому каналу.",
+  "success_leave": "Бот покинул голосовой канал.",
+  "error_leave": "Не удалось покинуть голосовой канал.",
+  "error_generic": "Произошла ошибка: {error}",
+  "command_description": "Auto-join voice system.",
+  "command_guide": "Use `{prefix}voice <join|leave|status>` — e.g. `{prefix}voice join` makes the bot auto-join a voice channel."
+}

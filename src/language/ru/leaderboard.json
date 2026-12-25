@@ -1,0 +1,12 @@
+{
+  "command_description": "Показывает таблицу лидеров по деньгам",
+  "loading_message": "**{user}**, таблица лидеров готовится~ будьте терпеливы, пожалуйста >w<",
+  "error_no_members": "**{user}**, я не смог найти здесь участников... Мне так одиноко :c",
+  "error_no_data": "**{user}**, не нашел никого, кто мог бы оценить... думаю, все бедные qwq",
+  "error_generic": "Ой~ что-то пошло не так **{user}**... Думаю, ты слишком сильно надавил на систему :c",
+  "success_message": "Вот список самых богатых людей, **{user}**~ пусть ваши глаза сияют ✨",
+  "embed_title": "🏆 {guild} | Таблица лидеров",
+  "embed_footer": "Всего в списке пользователей {count}.",
+  "unknown_user": "Неизвестный пользователь",
+  "command_guide": "Run `{prefix}leaderboard` to see the richest users on the server."
+}

@@ -1,0 +1,13 @@
+{
+  "command_description": "Zeigt die verbleibenden KI-Token-Rechte und die Aktualisierungszeit an.",
+  "embed_title": "KI-Token-Status",
+  "embed_tokens": "Aktuelle Token",
+  "embed_max_tokens": "Maximale Kapazität",
+  "embed_minute_usage": "Nutzung pro Minute",
+  "embed_daily_usage": "Tägliche Nutzung",
+  "embed_vip": "👑 **VIP-Mitglied:** Premium-Hohe Limits und schnelle Aktualisierung aktiv!",
+  "embed_normal": "💡 **Standard-Mitglied:** Standard-Token-Limits angewendet. Upgrade auf VIP für höhere Limits!",
+  "embed_menu_delete": "Dieses Menü schließt sich automatisch <t:{timestamp}:R>.",
+  "field_next_token": "Nächster Token in",
+  "field_full_capacity": "⚡ Volle Kapazität!"
+}

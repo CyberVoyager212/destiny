@@ -1,0 +1,18 @@
+{
+  "command_description": "Lists the last 50 server audit log entries.",
+  "error_guild_only": "Ooops~ **{user}**, this command can only be used in servers 😵",
+  "error_no_logs": "Hmm~ **{user}**, no audit logs found :c",
+  "error_fetch": "Ooops~ An error occurred while accessing audit logs, **{user}** 😵",
+  "embed_title": "📋 {guild} Audit Logs",
+  "embed_footer": "Page {current}/{total}",
+  "button_back": "⬅️ Back",
+  "button_next": "➡️ Next",
+  "button_close": "Close",
+  "log_user": "**👤 User:** {user}",
+  "log_action": "**⚡ Action:** {action}",
+  "log_target": "**🎯 Target:** {target}",
+  "log_reason": "**📝 Reason:** {reason}",
+  "reason_none": "No reason specified",
+  "embed_expires": "⏱️ Menu expires: {timestamp}",
+  "command_guide": "Usage: {prefix}auditlog. Example: {prefix}auditlog — shows the last 50 audit log entries (deletions, bans, channel changes, etc.)."
+}

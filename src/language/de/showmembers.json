@@ -1,0 +1,8 @@
+{
+  "loading": "**{user}**, das Laden von Mitgliedern~ kann auf großen Servern eine Weile dauern ⏱",
+  "error_no_members": "Keine Mitglieder auf dem Server gefunden~ :c",
+  "success": "Insgesamt **{count} Mitglieder gefunden**!\nSie können die Mitglieder des Servers unten als .txt herunterladen ✨",
+  "error_generic": "**{user}**, pfui! Beim Rekrutieren von Mitgliedern ist ein Fehler aufgetreten~ :c",
+  "command_guide": "Listet die Tags und ID-Informationen aller Servermitglieder auf. Beispiel: {prefix}showmembers",
+  "command_description": "Listet alle Mitgliedsnamen und ID-Informationen auf."
+}

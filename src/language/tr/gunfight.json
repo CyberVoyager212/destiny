@@ -1,0 +1,15 @@
+{
+  "command_description": "Belirtilen kullanıcıyla düello yapar.",
+  "error_no_mention": "**Lütfen bir kullanıcı etiketleyin!**",
+  "error_invalid_user": "**Lütfen geçerli bir kullanıcı girin!**",
+  "error_bot": "**Botlarla düello yapamazsınız!**",
+  "error_self": "**Kendi kendinize düello yapamazsınız!**",
+  "error_game_active": "**Lütfen mevcut `{game}` oyununun bitmesini bekleyin!**",
+  "challenge_prompt": "**{opponent}, bu meydan okumayı kabul ediyor musun?**",
+  "challenge_declined": "**Görünüşe göre {opponent} oynamak istemiyor!**",
+  "get_ready": "**Hazır olun, oyun her an başlayabilir!**",
+  "type_fast": "**HIZLI OLUN! `{word}` YAZIN!**",
+  "no_winner": "**Kimse kazanamadı!**",
+  "winner": "**Kazanan: {winner}!**",
+  "command_guide": "Kullanım: {prefix}gunfight [@kullanıcı]. Örnek: {prefix}gunfight @Ahmet — düelloyu kabul ederse savaş başlar."
+}

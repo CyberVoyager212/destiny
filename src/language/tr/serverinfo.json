@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}, bu komut sadece sunucuda kullanılabilir!",
+  "error_no_owner": "{user}, sunucu sahibi alınamadı.",
+  "embed_title": "Sunucu Bilgisi — {guild}",
+  "field_id": "Sunucu ID",
+  "field_owner": "Sahip",
+  "field_members": "Üyeler",
+  "field_created": "Kuruluş",
+  "field_roles": "Roller",
+  "field_boost": "Boost",
+  "error_send_embed": "{user}, bilgi mesajı gönderilemedi.",
+  "error_generic": "{user}, bir hata oluştu: {error}",
+  "command_description": "Sunucunun temel bilgilerini gösterir.",
+  "command_guide": "Kullanım: {prefix}serverinfo. Örnek: {prefix}serverinfo — üye sayısı, kanal sayısı gibi bilgileri gösterir."
+}

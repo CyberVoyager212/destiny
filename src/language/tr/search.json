@@ -1,0 +1,15 @@
+{
+  "command_description": "Google'da arama yapar ve sonuçları gösterir.",
+  "error_no_query": "Aramak istediğin kelimeyi yaz~ :c",
+  "searching": "`{query}` için aranıyor...",
+  "error_no_results": "`{query}` için sonuç bulunamadı~ 😢",
+  "title": "\"{query}\" için arama sonuçları",
+  "footer": "Sayfa {current}/{total} • Google arama • {username}",
+  "quick_answer": "**Hızlı Cevap**\n> {answer}",
+  "knowledge_graph": "**{title}** — {type}\n> {description}",
+  "button_prev": "◀ Önceki",
+  "button_close": "✕ Kapat",
+  "button_next": "Sonraki ▶",
+  "error_generic": "Arama yapılırken bir hata oluştu~ :c",
+  "command_guide": "Kullanım: {prefix}search <sorgu>. Örnek: {prefix}search discord bot — arama sonuçlarını listeler."
+}

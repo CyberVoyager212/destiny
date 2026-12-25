@@ -1,0 +1,14 @@
+{
+  "command_description": "Aggiunge/rimuove articoli dall'inventario dell'utente (Amministratore)",
+  "error_invalid_sub": "**{user}**, inserisci un sottocomando valido~\n📌 Utilizzo:\n`aggiungi itemnet @utente <nome> <emoji> <valore>`\n\"elimina elemento@utente <nome>\".",
+  "error_no_user": "**{user}**, devi taggare un utente~ :c",
+  "error_no_name": "**{user}**, hai dimenticato di scrivere il nome dell'articolo~\nEsempio: `aggiungi elementoelemento @utente Diamanti 💎 1000`",
+  "error_no_emoji": "**{user}**, aggiungi l'emoji dell'articolo~\nEsempio: `aggiungi elementoelemento @utente Diamanti 💎 1000`",
+  "error_no_value": "**{user}**, inserisci il valore corretto dell'articolo~\nEsempio: `aggiungi elementoelemento @utente Diamanti 💎 1000`",
+  "success_added": "Nuovo articolo aggiunto per **{username}**!\n🆕 **Articolo:** {emoji} {name}\n💰 **Valore:** {value}",
+  "error_add": "**{user}**, qualcosa è andato storto durante l'aggiunta dell'articolo~ :c",
+  "error_no_remove_name": "**{user}**, specifica quale elemento desideri eliminare~\nEsempio: `elimina oggetto@utente Elmas`",
+  "error_item_not_found": "**{user}**, un oggetto denominato `{name}` non è nell'inventario di {username}~",
+  "success_removed": "Elemento rimosso con successo da **{username}**~\n🗑️ **Elemento eliminato:** {emoji} {name}",
+  "error_remove": "**{user}**, si è verificato un errore durante l'eliminazione dell'elemento~ :c"
+}

@@ -1,0 +1,21 @@
+{
+  "command_description": "Sunucudaki anime öneri havuzundan rastgele öneri sunar.",
+  "error_no_system": "Sunucuda zaten kurulu bir anime öneri sistemi yok! 😵",
+  "success_system_deleted": "Anime öneri sistemi ve havuzu başarıyla silindi! ✨",
+  "setup_title": "⚙️ Anime Öneri Sistemi Kurulumu",
+  "setup_description": "Sunucuda ayarlanmış bir anime kanalı bulamadım. Yeni bir **🔥┃anime・öneri** kanalı oluşturulmasını ve **varsayılan {count} animenin** havuza eklenmesini ister misiniz?",
+  "setup_button_yes": "Evet, Kur",
+  "setup_button_no": "İptal Et",
+  "setup_success_title": "Kurulum Başarılı!",
+  "setup_success_description": "Kanal başarıyla oluşturuldu: {channel}\n\n🎬 **{count} Adet** varsayılan efsane anime sunucu havuzuna eklendi! Üyeler kanala yazarak yenilerini ekleyebilirler.",
+  "setup_error": "Kanal oluşturulurken bir hata meydana geldi!",
+  "setup_cancelled": "Kurulum işlemi iptal edildi.",
+  "setup_timeout": "Kurulum süresi doldu.",
+  "error_empty_pool": "Havuzda henüz hiç anime yok! Lütfen önce <#{channelId}> kanalına anime isimleri ekleyin.",
+  "error_all_watched": "**Vay canına!** Sunucu havuzundaki tüm animeleri tükettin~ Gösterilecek yeni bir anime kalmadı! 😵",
+  "recommend_title": "🎬 | Sana Harika Bir Anime Önerim Var!",
+  "recommend_description": "Bugünkü şanslı animen: **{anime}** ✨",
+  "recommend_footer": "{botName} | Havuzda kalan izlemediğin anime: {remaining}",
+  "error_generic": "Öneri yapılırken teknik bir hata oluştu~ 😢",
+  "command_guide": "Kullanım: {prefix}animerecommend [remove]. Örnek: {prefix}animerecommend — havuzdan rastgele bir anime önerir; {prefix}animerecommend remove önerileri kaldırır."
+}

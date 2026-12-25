@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "Пожалуйста, введите действительный номер~",
+  "error_old_messages_confirm": "**{user}**, {count} нельзя удалить вместе, поскольку сообщение старше 14 дней~\nВведите «Я одобряю», чтобы удалить одно за другим, или «Я не одобряю», чтобы отменить.",
+  "timeout": "Время вышло, транзакция отменена~ :c",
+  "success_old_deleted": "{count} старое сообщение удалено одно за другим~ ✨",
+  "cancelled": "Транзакция отменена~ :с",
+  "success": "Всего удалено {count} сообщений~ ✨",
+  "error_generic": "**{user}**, произошла ошибка~ попробуйте еще раз :c",
+  "confirm_word": "подтвердить",
+  "cancel_word": "отмена",
+  "command_description": "Deletes messages.",
+  "command_guide": "Run `{prefix}clear <amount>` to bulk-delete messages, e.g. `{prefix}clear 20`."
+}

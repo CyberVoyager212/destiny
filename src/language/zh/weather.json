@@ -1,0 +1,11 @@
+{
+  "command_description": "显示 7 天天气预报",
+  "error_no_city": "**{user}**，输入城市名~ :c",
+  "error_city_notfound": "**{user}**，未找到城市“{city}”~ :c",
+  "error_fetch": "**{user}**，获取天气预报时出现问题~ :c",
+  "embed_title": "{icon}{name}, {country}— 天气",
+  "current_weather": "**当前：** `{temp}°C` 💨 `{wind}公里/小时 {dir}`",
+  "forecast_title": "📅 7 天预测",
+  "embed_footer": "请求者：{requester}• Open-Meteo",
+  "command_guide": "查看7天天气预报：{prefix}weather <城市>，例如 {prefix}weather 北京。"
+}

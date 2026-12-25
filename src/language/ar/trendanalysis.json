@@ -1,0 +1,9 @@
+{
+  "error_guild_only": "{user}، لا يمكن استخدام هذا الأمر إلا في خادم!",
+  "error_no_data": "{user}، لا توجد بيانات رسائل للتحليل بعد.",
+  "embed_title": "نشاط الرسائل بالساعة",
+  "footer": "تم التحليل بواسطة {user}",
+  "error_generic": "{user}، حدث خطأ: {error}",
+  "command_description": "تحليل نشاط الرسائل في السيرفر.",
+  "command_guide": "تحليل اتجاه نشاط الرسائل في السيرفر: {prefix}trendanalysis لعرض إحصاءات النشر حسب الأوقات."
+}

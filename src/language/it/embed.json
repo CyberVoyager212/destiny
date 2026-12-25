@@ -1,0 +1,11 @@
+{
+  "command_description": "Crea un messaggio incorporato nel canale specificato",
+  "error_no_channel": "ℹ**{user}**, tagga il canale a cui vuoi inviare il messaggio incorporato~",
+  "question_title": "**{user}**, inserisci un titolo per l'incorporamento. _(puoi scrivere 'annulla' per annullare)_",
+  "question_description": "**{user}**, inserisci la descrizione ora. _(puoi scrivere 'annulla' per annullare)_",
+  "info_cancelled": "Transazione annullata~",
+  "success_sent": "**{user}**, incorporamento inviato con successo al canale {channel}!",
+  "error_generic": "**{user}**, si è verificato un errore o l'operazione è scaduta~ Riprova:c",
+  "embed_footer": "Creato da: {user}",
+  "command_guide": "Esegui `{prefix}embed #channel` e segui le istruzioni per creare un embed in quel canale."
+}

@@ -1,0 +1,17 @@
+{
+  "command_description": "المشرف: إدارة أموال المستخدم",
+  "error_no_user": "العلامة المستخدم ~",
+  "error_invalid_amount": "أدخل المبلغ الصحيح~",
+  "error_generic": "حدث خطأ أثناء معالجة الأموال~",
+  "success_add": "تمت الإضافة **{amount}** {emoji} إلى **{user}** ✨",
+  "success_remove": "تمت الإزالة **{amount}** {emoji} من **{user}** ✨",
+  "success_set": "**{user}** تم ضبط الرصيد على **{amount}** {emoji} ✨",
+  "resetting_all": "يتم إعادة ضبط كافة الأرصدة... ⏱",
+  "reset_all_title": "إعادة تعيين كافة القطع النقدية!",
+  "reset_all_description": "**{count}** تمت إعادة ضبط رصيد المستخدم ✨",
+  "reset_user_title": "إعادة ضبط الرصيد",
+  "reset_user_field": "مستخدم",
+  "reset_balance_field": "توازن جديد",
+  "error_invalid_subcommand": "الأوامر الفرعية الصالحة: `add`، `remove`، `set`، `reset`",
+  "command_guide": "ضبط رصيد المستخدم (للمسؤولين): {prefix}money <add|remove|set|reset> @مستخدم [المبلغ]، مثلاً {prefix}money add @مستخدم 1000."
+}

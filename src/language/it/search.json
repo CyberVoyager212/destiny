@@ -1,0 +1,15 @@
+{
+  "command_description": "Cerca su Google e mostra i risultati.",
+  "error_no_query": "Digita la parola che vuoi cercare~ :c",
+  "searching": "Ricerca di \"{query}\"...",
+  "error_no_results": "Nessun risultato trovato per `{query}`~ 😢",
+  "title": "Risultati della ricerca per \"{query}\"",
+  "footer": "Pagina {current}/{total}• Ricerca Google • {username}",
+  "quick_answer": "**Risposta rapida**\n>{answer}",
+  "knowledge_graph": "**{title}** — {type}>{description}",
+  "button_prev": "◀ Precedente",
+  "button_close": "✕ Chiudi",
+  "button_next": "Avanti ▶",
+  "error_generic": "Si è verificato un errore durante la ricerca~ :c",
+  "command_guide": "Esegui `{prefix}search <query>` per cercare su Google e vedere i risultati."
+}

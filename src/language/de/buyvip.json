@@ -1,0 +1,21 @@
+{
+  "dm_title": "{botName} – VIP kaufen",
+  "dm_welcome": "**👑 Willkommen bei VIP Privileges!**",
+  "dm_description": "Sie können unserem Support-Server unten beitreten, um von den **VIP**-Vorteilen auf unserem {botName}-Server zu profitieren.\n\n🔗 **[Support-Server beitreten]({invite})**",
+  "dm_advantages_title": "**💎 VIP-Vorteile:**",
+  "dm_advantage_1": "├─ 🎁 Doppelte Belohnungen (täglich/wöchentlich)",
+  "dm_advantage_2": "├─ 🎰 **50 % Rabatt auf Casinospiele**",
+  "dm_advantage_3": "├─ 🍀 **mehr Glück bei Spielen**",
+  "dm_advantage_4": "├─ 👑 **VIP-Abzeichen**-Ansicht",
+  "dm_advantage_5": "├─ 🎨 Benutzerdefinierte Befehlsthemen",
+  "dm_advantage_6": "└─ ⚡ VIP-KI-Grenzwerte",
+  "dm_footer_text": "Sobald Sie dem Support-Server beigetreten sind, können Sie VIP-Käufe abschließen!",
+  "dm_footer": "✨ {botName} VIP-Privilegien",
+  "success": "✅ **{user}**, VIP-Informationen an Ihre DM gesendet!",
+  "error_dm_closed_title": "DM aus",
+  "error_dm_closed": "**{username}**, ich kann dir keine DM schicken!\n\n⚙️ **Lösung:** DMs über die Servereinstellungen aktivieren:\n> Server → Datenschutzeinstellungen → „Direktnachrichten von Servermitgliedern zulassen“ ✅",
+  "error_generic_title": "Es ist ein Fehler aufgetreten",
+  "error_generic": "⚠️ Beim Senden der VIP-Informationen ist ein Fehler aufgetreten!\n\nBitte versuchen Sie es später noch einmal.",
+  "command_description": "Zeigt den Support-Server und VIP-Anweisungen an.",
+  "command_guide": "Zeigt den Invite zum Supportserver und Anweisungen für den VIP-Kauf. Beispiel: {prefix}buyvip"
+}

@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "حدد الجانب: \"الذيول\" أو \"الرؤوس\" أو أدخل المبلغ مباشرة ~ qwq",
+  "error_invalid_amount": "**{user}**، أدخل رهانًا صالحًا ~ qwq",
+  "error_insufficient_balance": "**{user}**، ليس لديك ما يكفي من المال ~ حاليًا: {balance}",
+  "flipping": "**{user}**، رمي المال ~ 🥺💫",
+  "win": "**{user}**, **{result}** وصل! ✨\n> الرهان: {bet} → الفوز: {winnings}\n> الإجمالي: {balance}",
+  "lose": "**{user}**, **{result}** جاء، لقد فقدت ~ 😢\n> لقد خسرت: {bet}\n> الباقي: {balance}",
+  "error_generic": "**{user}**، حدث خطأ ما qwq~",
+  "heads": "كتابة",
+  "tails": "رؤساء",
+  "command_description": "الرهان على وجه العملة.",
+  "command_guide": "الرهان على رمية العملة: {prefix}coinflip <heads|tails> [المبلغ]، مثلاً {prefix}coinflip heads 100."
+}

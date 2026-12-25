@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**, напишите сообщение~ вы не можете отправлять пустые сообщения :c",
+  "success": "**{user}**, ваше сообщение успешно отправлено! ✨",
+  "error_generic": "**{user}**, ух! При отправке сообщения возникла проблема~ попробуйте еще раз :c",
+  "command_description": "Broadcasts a message.",
+  "command_guide": "Use `{prefix}say <message>` to make the bot post your text in the channel."
+}

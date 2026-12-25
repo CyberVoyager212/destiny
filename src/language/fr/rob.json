@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**, identifiez un utilisateur valide~ vous ne pouvez pas vous voler ni voler le bot :c",
+  "error_empty_inventory": "**{user}**, l'inventaire de la personne cible est vide~ rien à voler :c",
+  "error_invalid_item": "**{user}**, aucun objet valide trouvé, l'inventaire de la cible est manquant ou corrompu :c",
+  "success": "**{user}**, vous avez réussi à voler {emoji} **{item}** à {target} et à l'avoir vendu pour gagner **{value} {moneyEmoji}** ! ✨",
+  "error_generic": "**{user}**, pouah ! Il y a eu un problème lors du vol... S'il vous plaît soyez patient et réessayez~ :c"
+}

@@ -1,0 +1,7 @@
+{
+  "command_description": "它被用来请求帮助。",
+  "success_vip": "👑 **[VIP]** |我们慷慨的慈善家**{user}**向我们尊贵的VIP会员捐赠了**{amount}**！ ✨👑\n您的新总余额： **{total}** {emoji}",
+  "success_normal": "**{user}** 捐赠 **{amount}** 给您！\n您目前总共拥有 **{total}** {emoji}~",
+  "error_generic": "beg过程中出现问题~请重试:c",
+  "command_guide": "向其他成员讨钱赚取金币：{prefix}beg。"
+}

@@ -1,0 +1,15 @@
+{
+  "error_no_member": "**{user}**، يرجى وضع علامة على الشخص أو إدخال هويته~",
+  "error_invalid_amount": "أدخل مبلغًا موجبًا صالحًا من فضلك~",
+  "error_has_loan": "لا يمكنك إجراء تحويل بينما عليك دين، يرجى الدفع أولاً.",
+  "error_insufficient_balance": "الرصيد غير كافي~",
+  "success": "تم تحويل مبلغ **{user}**, {emoji} **{amount}** إلى **{target}**! انقر على ✅ للتأكيد، ❌ للإلغاء~",
+  "confirm": "لقد تم تأكيد النقل بنجاح! 🎉",
+  "cancel": "تم إلغاء النقل qwq~",
+  "timeout": "⏱ انتهى الوقت، ولم يتم تأكيد النقل~",
+  "error_generic": "حدث خطأ qwq~ يرجى المحاولة مرة أخرى.",
+  "btn_confirm": "تأكيد ✅",
+  "btn_cancel": "إلغاء ❌",
+  "command_guide": "تحويل المال إلى مستخدم محدد: {prefix}transfer @عضو <المبلغ>، مثلاً {prefix}transfer @صديق 500.",
+  "command_description": "تحويل المال إلى مستخدم محدد."
+}

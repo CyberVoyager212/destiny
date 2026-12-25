@@ -1,0 +1,21 @@
+{
+  "dm_title": "{botName} - Acquista VIP",
+  "dm_welcome": "**👑 Benvenuto ai Privilegi VIP!**",
+  "dm_description": "Puoi unirti al nostro server di supporto qui sotto per beneficiare dei vantaggi **VIP** sul nostro server {botName}.\n\n🔗 **[Accedi al server di supporto]({invite})**",
+  "dm_advantages_title": "**💎Vantaggi VIP:**",
+  "dm_advantage_1": "├─ 🎁 Premi doppi (giornalieri/settimanali)",
+  "dm_advantage_2": "├─ 🎰 **Sconto del 50% sui giochi da casinò**",
+  "dm_advantage_3": "├─ 🍀 **maggiore fortuna nei giochi**",
+  "dm_advantage_4": "├─ 👑 Visualizzazione **Badge VIP**",
+  "dm_advantage_5": "├─ 🎨 Temi di comando personalizzati",
+  "dm_advantage_6": "└─ ⚡ Limiti IA VIP",
+  "dm_footer_text": "Una volta che ti unisci al server di supporto, puoi completare gli acquisti VIP!",
+  "dm_footer": "✨ {botName} Privilegi VIP",
+  "success": "✅ **{user}**, informazioni VIP inviate al tuo DM!",
+  "error_dm_closed_title": "DM disattivato",
+  "error_dm_closed": "**{username}**, non posso scriverti!\n\n⚙️ **Soluzione:** attiva i messaggi diretti dalle impostazioni del server:\n> Server → Impostazioni privacy → \"Consenti messaggi diretti dai membri del server\" ✅",
+  "error_generic_title": "Si è verificato un errore",
+  "error_generic": "⚠️ Si è verificato un errore durante l'invio delle informazioni VIP!\n\nPer favore riprova più tardi.",
+  "command_description": "VIP purchase instructions.",
+  "command_guide": "Esegui `{prefix}buyvip` per ricevere l'invito al server di supporto e i dettagli VIP."
+}

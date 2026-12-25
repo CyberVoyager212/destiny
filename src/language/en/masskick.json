@@ -1,0 +1,8 @@
+{
+  "command_description": "Bulk kicks the specified users from the server.",
+  "error_no_permission": "Ouch~ I don't have **Kick Members** permission... can't do anything no matter how hard I try :c",
+  "error_no_users": "**{user}**, if you don't tell me who to kick, I'll just keep staring... :<",
+  "success_message": "**{user}**, operation completed!\n👢 **Successfully kicked:** {success} users\n{error_emoji} **Failed:** {failed} users ~ they were a bit stubborn :c",
+  "kick_reason": "Mass Kick - Moderator: {moderator}",
+  "command_guide": "Usage: {prefix}masskick @user1 @user2 ... Example: {prefix}masskick @user1 @user2 — kicks all listed users."
+}

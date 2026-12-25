@@ -1,0 +1,13 @@
+{
+  "command_description": "Proporciona filtrado personalizado en canales.",
+  "error_invalid_sub": "Hmm~ parece que el subcomando está mal, **{user}**! Uso: `agregar`, `eliminar`, `lista`",
+  "error_no_filters": "Hmm~ deberías ingresar al menos un filtro, **{user}** :c",
+  "success_added": "¡Exitoso! Filtros guardados para {channel}:\n`{filters}`",
+  "error_no_channel_filters": "Hmm~ No hay ningún filtro configurado para {channel}, **{user}**.",
+  "success_removed": "Ya está hecho ~ ¡La eliminación de {channel}se ha completado con éxito!",
+  "error_no_channel_list": "Hmm ~ No hay filtro para {channel}.",
+  "success_channel_list": "Filtros {channel}:\n`{filters}`",
+  "error_no_server_filters": "Actualmente no hay filtros establecidos en el servidor~",
+  "success_server_list": "Filtros de servidor:\n{filters}",
+  "command_guide": "Configura filtros de palabras en canales. Usa add, remove o list con canal y lista de palabras opcionales.\nEjemplo: {prefix}filter add #chat spam,palabra"
+}

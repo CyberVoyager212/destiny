@@ -1,0 +1,19 @@
+{
+  "usage": "Kullanım: „privatevoice <create|delete|listen|setup> [hub-name] [category-name]“.",
+  "invalid_subcommand": "❌ Ungültiger Unterbefehl!Verwenden Sie „create“, „delete“, „listen“ oder „setup“.",
+  "default_hub_name": "Private Stimme",
+  "default_category_name": "Private Sprachkanäle",
+  "reason_category": "Erstellen einer privaten Sprachkategorie",
+  "hub_exists": "❌ Ein Hub-Kanal mit diesem Namen existiert bereits!",
+  "reason_hub": "Erstellen eines privaten Voice-Hub-Kanals",
+  "setup_embed_title": "🎙️ Privates Sprachsystem installiert",
+  "setup_embed_desc": "Kategorie: **{category}**\nHub-Kanal: **{hub}**\n\nWenn Benutzer dem Hub beitreten, wird automatisch ein privater Kanal erstellt.",
+  "create_success": "✅ Privater Sprach-Hub erstellt: {channel}",
+  "no_hub_to_delete": "❌ Kein Hub-Kanal zum Löschen gefunden.",
+  "reason_delete": "Private Voice Hub wird gelöscht",
+  "delete_success": "✅ Privates Sprachsystem und Hub-Kanal gelöscht.",
+  "listen_not_found": "❌ Kein Sprachkanal mit diesem Namen oder dieser ID gefunden.",
+  "listen_success": "✅ Privater Sprach-Hub auf {channel} eingestellt!",
+  "command_guide": "Verwaltet private Sprachkanäle: create/setup richten Hub und Kategorie ein, delete entfernt sie, listen schaltet das Mitschneiden ein.\nBeispiel: {prefix}privatevoice setup Lobby Allgemein",
+  "command_description": "Verwaltet das private Sprachkanal-System."
+}

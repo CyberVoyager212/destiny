@@ -1,0 +1,12 @@
+{
+  "command_description": "Versetzt den Admin in den Stealth-Modus, macht Kanäle unsichtbar und stellt nach der angegebenen Dauer die ursprünglichen Rollen wieder her.",
+  "error_invalid_duration": "Du musst eine gültige Dauer eingeben~ ⏱ Beispiel: 10s, 10 Sek, 2m, 2 Min, 1h, 1 Std :3",
+  "error_hierarchy": "Ich kann dich nicht in den Stealth-Modus versetzen, da deine Rollen über oder gleich meinen in der Rollenhierarchie sind~ 😭",
+  "error_role_create": "Stealth-Rolle konnte nicht erstellt werden~ 😵",
+  "error_role_set": "Beim Festlegen der Rollen ist ein Problem aufgetreten~ 😢",
+  "success_activated": "Stealth-Modus aktiv! Du bist jetzt vor Kanälen verborgen~ Vergiss nicht, deinen Discord-Status auf \"Unsichtbar\" zu stellen! (aktiv für {duration} uwu ✨)",
+  "error_restore_hierarchy": "Deine Stealth-Dauer ist abgelaufen, aber mein Rollenrang reicht nicht aus, um deine Rollen wiederherzustellen (Hierarchiefehler)! 😵",
+  "success_restored": "Stealth-Modus beendet~ Rollen wiederhergestellt! >_<",
+  "error_restore_failed": "Stealth-Modus beendet, aber die Rollen konnten aufgrund eines unbekannten Fehlers nicht wiederhergestellt werden~ uwu 😵",
+  "command_guide": "Versetzt Admins in den Stealth-Modus: Kanäle werden unsichtbar und die ursprünglichen Rollen werden nach Ablauf der Dauer wiederhergestellt. Beispiel: {prefix}adminstealth 1h"
+}

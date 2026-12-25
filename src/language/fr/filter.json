@@ -1,0 +1,13 @@
+{
+  "command_description": "Fournit un filtrage personnalisé sur les canaux",
+  "error_invalid_sub": "Hmm~ on dirait que la sous-commande est fausse, **{user}** ! Utilisation : `ajouter`, `supprimer`, `lister`",
+  "error_no_filters": "Hmm~ vous devez entrer au moins un filtre, **{user}** :c",
+  "success_added": "Réussi! Filters saved for {channel}:\n`{filters}`",
+  "error_no_channel_filters": "Hmm~ Aucun filtre n'est défini pour {channel}, **{user}**.",
+  "success_removed": "C'est fait ~ La suppression de {channel}a été effectuée avec succès !",
+  "error_no_channel_list": "Hmm~ Il n'y a pas de filtre pour {channel}.",
+  "success_channel_list": "Filtres {channel}:\n`{filters}`",
+  "error_no_server_filters": "Il n'y a actuellement aucun filtre défini sur le serveur ~",
+  "success_server_list": "Filtres du serveur :\n{filters}",
+  "command_guide": "Configure des filtres de mots dans les salons. Utilisez add, remove ou list avec un salon et une liste de mots optionnels.\nExemple : {prefix}filter add #chat spam,mot"
+}

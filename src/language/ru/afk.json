@@ -1,0 +1,12 @@
+{
+  "command_description": "Переключает в режим AFK или выводит список пользователей AFK.",
+  "list_no_users": "На данный момент нет пользователей AFK~ 😢",
+  "list_title": "Пользователи АФК",
+  "list_footer": "Всего АФК: {count}",
+  "list_reason_none": "Не указано",
+  "list_error": "При получении списка AFK произошла ошибка~ 😢",
+  "success_afk": "Вы вошли в режим AFK~ 💤{reason}",
+  "success_afk_reason": "Причина: **{reason}**",
+  "error_afk": "Произошла ошибка при переключении в режим AFK~ 😢",
+  "command_guide": "Use `{prefix}afk [reason]` to go AFK or `{prefix}afk list` to see AFK users."
+}

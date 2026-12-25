@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Seite auswählen: „Zahlen“, „Kopf“ oder Betrag direkt eingeben~ qwq",
+  "error_invalid_amount": "**{user}**, geben Sie eine gültige Wette ein~ qwq",
+  "error_insufficient_balance": "**{user}**, Sie haben nicht genug Geld~ Derzeit: {balance}",
+  "flipping": "**{user}**, Geld werfen~ 🥺💫",
+  "win": "**{user}**, **{result}** ist angekommen! ✨\n> Einsatz: {bet} → Gewinn: {winnings}\n> Gesamt: {balance}",
+  "lose": "**{user}**, **{result}** kam, du hast verloren~ 😢\n> Du hast verloren: {bet}\n> Rest: {balance}",
+  "error_generic": "**{user}**, etwas ist schiefgegangen, qwq~",
+  "heads": "SCHREIBEN",
+  "tails": "Köpfe",
+  "command_description": "Setzt auf Kopf oder Zahl beim Münzwurf.",
+  "command_guide": "Setzt Geld auf Kopf oder Zahl beim Münzwurf.\nBeispiel: {prefix}coinflip heads 100"
+}

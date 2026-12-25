@@ -1,0 +1,12 @@
+{
+  "command_description": "Muestra la clasificación por dinero.",
+  "loading_message": "**{user}**, la tabla de clasificación se está preparando ~ tengan paciencia, por favor >w<",
+  "error_no_members": "**{user}**, no pude encontrar ningún miembro aquí... Me siento tan solo :c",
+  "error_no_data": "**{user}**, no pude encontrar a nadie para clasificar... supongo que todos son pobres qwq",
+  "error_generic": "Ay ~ algo salió mal **{user}**... Creo que presionaste demasiado al sistema :c",
+  "success_message": "Aquí está la lista de las personas más ricas, **{user}**~ deja que tus ojos brillen ✨",
+  "embed_title": "🏆 {guild} | Tabla de clasificación",
+  "embed_footer": "Total de {count} usuarios enumerados.",
+  "unknown_user": "Usuario desconocido",
+  "command_guide": "Muestra la clasificación de dinero de los miembros del servidor. Ejemplo: {prefix}leaderboard"
+}

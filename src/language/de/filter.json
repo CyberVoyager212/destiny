@@ -1,0 +1,13 @@
+{
+  "command_description": "Bietet benutzerdefinierte Filterung für Kanäle",
+  "error_invalid_sub": "Hmm~ sieht aus, als wäre der Unterbefehl falsch, **{user}**! Verwendung: „hinzufügen“, „löschen“, „auflisten“.",
+  "error_no_filters": "Hmm~ Sie sollten mindestens einen Filter eingeben, **{user}** :c",
+  "success_added": "Erfolgreich! Für {channel}gespeicherte Filter:\n„{filters}“.",
+  "error_no_channel_filters": "Hmm~ Für {channel}, **{user}** ist kein Filter eingestellt.",
+  "success_removed": "Es ist geschafft~ Der Löschvorgang für {channel}wurde erfolgreich abgeschlossen!",
+  "error_no_channel_list": "Hmm~ Es gibt keinen Filter für {channel}.",
+  "success_channel_list": "{channel}-Filter:\n„{filters}“.",
+  "error_no_server_filters": "Derzeit sind auf dem Server keine Filter eingestellt~",
+  "success_server_list": "Serverfilter:\n{filters}",
+  "command_guide": "Richtet Wortfilter in Kanälen ein. Nutze add, remove oder list mit optionalem Kanal und Wortliste.\nBeispiel: {prefix}filter add #chat spam,badword"
+}

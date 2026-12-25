@@ -1,0 +1,8 @@
+{
+  "command_description": "Auto-deletes your sent messages after a specified time.",
+  "error_invalid_time": "**{user}**, you need to enter a valid time :c\nEx: `ghostmode 5 This message will be deleted in 5 seconds~`",
+  "error_no_message": "**{user}**, would be so happy if you wrote your message too >w<",
+  "success_sent": "**{user}**, your message will disappear in {time} seconds~ 👻✨",
+  "error_generic": "**{user}**, ayy~ something went wrong in ghost mode :c\nCan you try again? >///<",
+  "command_guide": "Usage: {prefix}ghostmode <time in seconds> <message>. Example: {prefix}ghostmode 10 Hello! — the message deletes itself after 10 seconds."
+}

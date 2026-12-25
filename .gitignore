@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+botConfig.js
+*.sqlite
+*.db
+*.pid
+launcher.stop
+langdump.txt
+temp/
+.env
+*.log
+restart.txt

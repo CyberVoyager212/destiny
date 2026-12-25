@@ -1,0 +1,7 @@
+{
+  "command_description": "Удаляет все сообщения в канале и сбрасывает канал.",
+  "loading_message": "**{user}**, канал очищается... просто наберитесь терпения~ >w<",
+  "success_message": "# **Обстрелян {username}** 🎉✨\nКанал полностью очищен~",
+  "error_generic": "**{user}**, ух! Не удалось уничтожить канал... попробуйте еще раз >.<",
+  "command_guide": "Run `{prefix}nuke` to wipe every message and reset the channel (admin only)."
+}

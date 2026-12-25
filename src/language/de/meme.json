@@ -1,0 +1,6 @@
+{
+  "command_description": "Postet ein zufälliges Meme",
+  "error_no_meme": "**{user}**, ich konnte kein Meme finden~ kannst du es gleich noch einmal versuchen? :C",
+  "error_fetch": "**{user}**, aaah~ beim Bringen der Meise ist etwas schiefgegangen :c",
+  "command_guide": "Sendet ein zufälliges Meme. Beispiel: {prefix}meme"
+}

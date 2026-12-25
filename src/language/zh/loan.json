@@ -1,0 +1,18 @@
+{
+  "command_description": "借款、支付或查看当前债务状态。",
+  "borrow_invalid_amount": "输入有效金额~😖",
+  "borrow_existing_loan": "还清现有的债务，然后再欠新的~😵",
+  "borrow_max_exceeded": "您可以提取的最大金额：**{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** 转入{emoji}账户✨\n信用评分：**{credit}** 💎",
+  "borrow_success_normal": "**{amount}** {emoji}添加了 ✨\n您的信用评分：**{credit}** 💖",
+  "pay_invalid_amount": "输入有效的付款金额~😵",
+  "pay_no_loan_vip": "👑 **[VIP]** |您目前没有债务😎",
+  "pay_no_loan_normal": "你没有债务😎",
+  "pay_insufficient_funds": "你钱不够😖",
+  "pay_complete": "你已经还清全部债务了！ ✨ 您的信用评分：**{credit}** 💖",
+  "pay_partial": "**{paid}** 已付款 💪\n剩余债务： **{remaining}** {emoji}信用：**{credit}**💖",
+  "status_no_loan": "您目前没有债务〜信用：**{credit}** 💎",
+  "status_info": "💸 **当前债务：** {amount}{emoji}📅 **收到时：** {time}📊 **您的信用评分：** {credit}",
+  "error_invalid_subcommand": "子命令：`borrow`、`pay`、`status`",
+  "command_guide": "贷款管理：{prefix}loan borrow <金额> 借款，{prefix}loan pay <金额> 还款，{prefix}loan status 查看状态。"
+}

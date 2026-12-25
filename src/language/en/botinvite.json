@@ -1,0 +1,12 @@
+{
+  "command_description": "Sends the bot invite link.",
+  "dm_title": "{botName} - Invite Link",
+  "dm_description": "**🎉 Invite the Bot to Your Server!**\n\nClick the button below to add the bot to your own server.\n\n🔗 **[Invite Link]({link})**\n\n✨ Will be added with all permissions!",
+  "dm_footer": "Thank you! ❤️",
+  "success_sent": "**{user}**, invite link sent to your DM!",
+  "error_dm_closed_title": "DMs Closed",
+  "error_dm_closed_description": "**{username}**, I can't send you a DM!\n\n⚙️ **Solution:** Open DMs from server settings:\n> Server → Privacy Settings → \"Allow direct messages from server members\" ✅",
+  "error_generic_title": "Error Occurred",
+  "error_generic_description": "⚠️ An error occurred while sending the invite link!\n\nPlease try again later.",
+  "command_guide": "Usage: {prefix}botinvite. Example: {prefix}botinvite — get the invite link to add the bot to your server."
+}

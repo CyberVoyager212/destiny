@@ -1,0 +1,8 @@
+{
+  "command_description": "Sperrt bestimmte Benutzer in großen Mengen",
+  "error_no_permission": "Oh~ ich habe auch keine Berechtigung zum **Mitglieder sperren** **{user}**... was kann ich tun :c",
+  "error_no_users": "**{user}**, du musst mir sagen, wen ich verbieten soll~ Ich kann dich nicht einfach nur verständnislos anstarren :<",
+  "success_message": "**{user}**, Massenverbot abgeschlossen!\n🔨 **Erfolgreich gesperrt von:** {success} Personen\n{error_emoji} **Fehlgeschlagene:** {failed} Person ~ Entschuldigung, es gab ein kleines Problem :c",
+  "ban_reason": "Massenverbot – Moderator: {moderator}",
+  "command_guide": "Bannt mehrere Nutzer auf einmal. Erwähne alle Nutzer, die gebannt werden sollen.\nBeispiel: {prefix}massban @user1 @user2"
+}

@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 语言设置",
+  "embed_description": "选择您与机器人交互时的首选语言。命令将保持英语，但回复将使用您选择的语言。",
+  "embed_footer": "您的选择将永久保存",
+  "current_language": "当前语言",
+  "select_placeholder": "选择语言...",
+  "success_changed": "语言已成功更改为 **{language}**！",
+  "preview_title": "预览",
+  "preview_message": "你好！这就是消息在{language}中的样子。",
+  "command_description": "更改并保存你偏好的机器人语言。",
+  "command_guide": "更改并保存你偏好的机器人语言：{prefix}language。"
+}

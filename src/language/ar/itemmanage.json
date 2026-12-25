@@ -1,0 +1,14 @@
+{
+  "command_description": "إضافة/إزالة العناصر إلى مخزون المستخدم (المسؤول)",
+  "error_invalid_sub": "**{user}**، أدخل أمرًا فرعيًا صالحًا~\n📌 الاستخدام:\n`أضف itemnet @user <name> <emoji> <value>`\n`حذف item@user <name>`",
+  "error_no_user": "**{user}**، يجب عليك وضع علامة على المستخدم ~ :c",
+  "error_no_name": "**{user}**، لقد نسيت كتابة اسم العنصر~\nمثال: `أضف عنصرًا @user Diamonds 💎 1000`",
+  "error_no_emoji": "**{user}**، أضف رمز العنصر ~\nمثال: `أضف عنصرًا @user Diamonds 💎 1000`",
+  "error_no_value": "**{user}**، أدخل القيمة الصحيحة للعنصر~\nمثال: `أضف عنصرًا @user Diamonds 💎 1000`",
+  "success_added": "تمت إضافة عنصر جديد لـ **{username}**!\n🆕 **العنصر:** {emoji} {name}\n💰 **القيمة:** {value}",
+  "error_add": "**{user}**، حدث خطأ ما أثناء إضافة العنصر ~ :c",
+  "error_no_remove_name": "**{user}**، حدد العنصر الذي تريد حذفه~\nمثال: `حذف item@user Elmas`",
+  "error_item_not_found": "**{user}**، العنصر المسمى `{name}` غير موجود في مخزون {username}~",
+  "success_removed": "تمت إزالة العنصر بنجاح من **{username}**~\n🗑️ **العنصر المحذوف:** {emoji} {name}",
+  "error_remove": "**{user}**، حدث خطأ أثناء حذف العنصر~ :c"
+}

@@ -1,0 +1,17 @@
+{
+  "command_description": "Admin: user money management.",
+  "error_no_user": "Mention a user~",
+  "error_invalid_amount": "Enter valid amount~",
+  "error_generic": "Error processing money~",
+  "success_add": "**{amount}** {emoji} added to **{user}** ✨",
+  "success_remove": "**{amount}** {emoji} removed from **{user}** ✨",
+  "success_set": "**{user}** balance set to **{amount}** {emoji} ✨",
+  "resetting_all": "Resetting all balances... ⏱",
+  "reset_all_title": "All Money Reset!",
+  "reset_all_description": "**{count}** user balances reset ✨",
+  "reset_user_title": "Balance Reset",
+  "reset_user_field": "User",
+  "reset_balance_field": "New Balance",
+  "error_invalid_subcommand": "Valid subcommands: `add`, `remove`, `set`, `reset`",
+  "command_guide": "Usage: {prefix}money <add|remove|set|reset> @user [amount]. Example: {prefix}money add @Alice 1000 — gives the user 1000 money."
+}

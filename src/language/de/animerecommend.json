@@ -1,0 +1,21 @@
+{
+  "command_description": "Empfiehlt Anime aus dem Serverpool.",
+  "error_no_system": "Auf dem Server ist noch kein Anime-Empfehlungssystem installiert! 😵",
+  "success_system_deleted": "Anime-Empfehlungssystem und Pool erfolgreich gelöscht! ✨",
+  "setup_title": "⚙️ Einrichtung des Anime-Empfehlungssystems",
+  "setup_description": "Ich konnte auf dem Server keinen eingestellten Anime-Kanal finden. Möchten Sie, dass ein neuer **🔥┃Anime・Empfehlung**-Kanal erstellt und der **Standard-{count}-Anime** zum Pool hinzugefügt wird?",
+  "setup_button_yes": "Ja, installieren",
+  "setup_button_no": "Abbrechen",
+  "setup_success_title": "Installation erfolgreich!",
+  "setup_success_description": "Kanal erfolgreich erstellt: {channel}🎬 **{count}-Menge** wurde zum standardmäßigen legendären Anime-Serverpool hinzugefügt! Mitglieder können neue hinzufügen, indem sie dem Kanal schreiben.",
+  "setup_error": "Beim Erstellen des Kanals ist ein Fehler aufgetreten!",
+  "setup_cancelled": "Der Installationsvorgang wurde abgebrochen.",
+  "setup_timeout": "Die Installationszeit ist abgelaufen.",
+  "error_empty_pool": "Es sind noch keine Animes im Pool! Bitte fügen Sie zuerst Anime-Namen zum Kanal <#{channelId}> hinzu.",
+  "error_all_watched": "**Wow!** Du hast alle Animes im Serverpool erschöpft~ Es gibt keine neuen Animes mehr zum Anzeigen! 😵",
+  "recommend_title": "🎬 | Ich habe eine tolle Anime-Empfehlung für Sie!",
+  "recommend_description": "Dein Glücks-Anime heute: **{anime}** ✨",
+  "recommend_footer": "{botName}| Anime, den Sie im Pool noch nicht gesehen haben: {remaining}",
+  "error_generic": "Beim Erstellen des Vorschlags ist ein technischer Fehler aufgetreten~ 😢",
+  "command_guide": "Empfiehlt einen Anime aus dem Server-Pool; mit \"remove\" kannst du einen Eintrag entfernen. Beispiel: {prefix}animerecommend remove"
+}

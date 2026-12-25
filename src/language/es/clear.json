@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "Por favor ingresa un número válido~",
+  "error_old_messages_confirm": "**{user}**, {count} no se pueden eliminar colectivamente porque el mensaje tiene más de 14 días~\nEscriba \"Apruebo\" para eliminar uno por uno o \"No apruebo\" para cancelar.",
+  "timeout": "Se acabó el tiempo, transacción cancelada~ :c",
+  "success_old_deleted": "{count} mensaje antiguo eliminado uno por uno~ ✨",
+  "cancelled": "Transacción cancelada~ :c",
+  "success": "Total de {count} mensajes eliminados~ ✨",
+  "error_generic": "**{user}**, ocurrió un error ~ inténtalo de nuevo :c",
+  "confirm_word": "confirmar",
+  "cancel_word": "cancelar",
+  "command_description": "Elimina la cantidad de mensajes indicada.",
+  "command_guide": "Elimina una cantidad específica de mensajes del canal.\nEjemplo: {prefix}clear 20"
+}

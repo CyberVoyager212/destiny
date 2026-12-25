@@ -1,0 +1,15 @@
+{
+  "error_no_member": "**{user}**，请标记此人或输入其ID~",
+  "error_invalid_amount": "请输入有效的正数~",
+  "error_has_loan": "有欠款时无法转账qwq~请先付款。",
+  "error_insufficient_balance": "余额不足~",
+  "success": "**{user}**、{emoji} **{amount}** 金额已转入 **{target}**！点击✅确认，点击❌取消~",
+  "confirm": "已确认转账成功！ 🎉",
+  "cancel": "转账取消了qwq~",
+  "timeout": "⏱ 时间已到，转账未确认~",
+  "error_generic": "发生错误qwq~请重试。",
+  "btn_confirm": "确认 ✅",
+  "btn_cancel": "取消 ❌",
+  "command_guide": "向指定用户转账：{prefix}transfer @成员 <金额>，例如 {prefix}transfer @好友 500。",
+  "command_description": "向指定用户转账。"
+}

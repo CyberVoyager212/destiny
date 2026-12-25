@@ -1,0 +1,11 @@
+{
+  "command_description": "Envía un mensaje de anuncio privado a todos los miembros.",
+  "error_no_message": "**{user}**, por favor escribe el anuncio que deseas enviar~",
+  "embed_title": "¡Anuncio enviado!",
+  "success_sent": "**Enviado correctamente:** {count}",
+  "error_failed": "**No se puede enviar:** {count}",
+  "embed_footer": "Anuncio publicado por: {sender}",
+  "error_send": "**{user}**, hubo un error al enviar el mensaje de anuncio~ Inténtalo de nuevo :c",
+  "dm_title": "📢 **ANUNCIO**",
+  "command_guide": "Envía un anuncio por MD a todos los miembros con encabezado en su idioma preferido. Ejemplo: {prefix}announcement Mantenimiento el domingo"
+}

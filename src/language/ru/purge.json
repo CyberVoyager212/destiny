@@ -1,0 +1,10 @@
+{
+  "error_no_args": "**{user}**, введите пользователя или слово, которое нужно удалить! Пример: `очистить @user ; #channel` или `очистить слово; все `",
+  "error_empty_search": "**{user}**, поисковый запрос не может быть пустым~ :c",
+  "error_no_messages": "**{user}**, подходящих сообщений для удаления не найдено~ возможно, они слишком старые или уже удалены :c",
+  "success": "**{user}** успешно удалил **{count}** сообщений! ✨",
+  "error_channels": "Ошибка удаления некоторых каналов: {channels}. Пожалуйста, проверьте это вручную~",
+  "error_generic": "**{user}**, ух! Произошла проблема, и транзакция не могла быть завершена... повторите попытку позже~ :c",
+  "command_description": "Bulk message deletion.",
+  "command_guide": "Use `{prefix}purge <@user|keyword> ; [#channel|all]` to delete messages from a user or containing a keyword."
+}

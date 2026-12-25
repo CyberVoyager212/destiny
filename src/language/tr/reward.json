@@ -1,0 +1,14 @@
+{
+  "command_description": "Günlük veya haftalık para ödülünü alır.",
+  "error_invalid_subcommand": "Alt komut seç: `günlük` veya `haftalık`",
+  "weekly_cooldown": "Haftalık ödülünü aldın~ Kalan: **{days}g {hours}s {mins}dk** 😴",
+  "daily_cooldown": "Günlük ödülünü aldın~ Kalan: **{hours}s {mins}dk {secs}sn** 😴",
+  "weekly_vip_message": "👑 **[VIP]** | Haftalık kredin hazır, **{user}**~ 👑✨\n> Aldığın: **{gained}** {emoji}\n> Toplam: **{total}** {total_emoji}{streak}",
+  "weekly_message": "**{user}**, haftalık kredin hazır~ ✨\n> Aldığın: **{gained}** {emoji}\n> Toplam: **{total}** {total_emoji}{streak}",
+  "daily_vip_message": "👑 **[VIP]** | Günlük ödülün hazır, **{user}**~ 🌟✨\n👑 Kazandığın: `{base}` + 🎁 VIP Bonus: `{bonus}`\n💼 Yeni Bakiyen: `{total}` {emoji}\n{streak}",
+  "daily_message": "Günlük ödülün hazır, **{user}**~ 💖\n{emoji} Kazandığın: `{base}` + 🎁 Bonus: `{bonus}`\n💼 Toplam: `{total}` {total_emoji}\n{streak}",
+  "streak_weekly": "\n🔥 **Haftalık Seri:** `{streak}`. hafta! (Bonus: +{bonus})",
+  "streak_daily": "🔥 **Seri devam:** `{streak}` gün!",
+  "streak_new": "✨ Yeni bir seriye başladın!",
+  "command_guide": "Kullanım: {prefix}reward <daily|weekly>. Örnek: {prefix}reward daily — günlük ödülünüzü talep edersiniz."
+}

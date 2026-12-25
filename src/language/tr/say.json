@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**, lütfen bir mesaj yaz~ boş mesaj gönderemezsin :c",
+  "success": "**{user}**, mesajın başarıyla gönderildi! ✨",
+  "error_generic": "**{user}**, uf! Mesaj gönderilirken bir sorun çıktı~ tekrar dene :c",
+  "command_description": "Belirtilen mesajı sunucuya yayınlar.",
+  "command_guide": "Kullanım: {prefix}say <mesaj>. Örnek: {prefix}say Etkinlik yarın başlıyor! — mesaj bot adına gönderilir."
+}

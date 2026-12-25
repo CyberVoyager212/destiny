@@ -1,0 +1,7 @@
+{
+  "command_description": "Отправляет сообщение от имени указанного пользователя",
+  "error_no_user": "**{user}**, отметьте пользователя, которого вы хотите выдать за себя! >>///<",
+  "error_no_message": "**{user}**, похоже, ты забыл написать сообщение~ qwq",
+  "error_generic": "Хууу~ произошла ошибка **{user}** :c Пожалуйста, попробуйте еще раз!",
+  "command_guide": "Admins: use `{prefix}impersonate @user message` to post a message as that user."
+}

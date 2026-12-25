@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 إعدادات اللغة",
+  "embed_description": "اختر لغتك المفضلة للتفاعل مع البوت. ستبقى الأوامر بالإنجليزية، لكن الردود ستكون باللغة التي اخترتها.",
+  "embed_footer": "سيتم حفظ اختيارك بشكل دائم",
+  "current_language": "اللغة الحالية",
+  "select_placeholder": "اختر لغة...",
+  "success_changed": "تم تغيير اللغة بنجاح إلى **{language}**!",
+  "preview_title": "معاينة",
+  "preview_message": "مرحباً! هكذا ستظهر الرسائل في {language}.",
+  "command_description": "تغيير وحفظ لغة البوت المفضلة لديك.",
+  "command_guide": "تغيير وحفظ لغة البوت المفضلة لديك: {prefix}language."
+}

@@ -1,0 +1,9 @@
+{
+  "error_guild_only": "{user}, bu komut sadece sunucuda kullanılabilir!",
+  "error_no_data": "{user}, analiz edilecek mesaj verisi henüz yok.",
+  "embed_title": "Saatlik Mesaj Aktivitesi",
+  "footer": "{user} tarafından analiz edildi",
+  "error_generic": "{user}, bir hata oluştu: {error}",
+  "command_description": "Sunucudaki mesaj aktivitesini analiz eder.",
+  "command_guide": "Kullanım: {prefix}trendanalysis. Örnek: {prefix}trendanalysis — mesaj yoğunluğu ve aktivite analizini gösterir."
+}

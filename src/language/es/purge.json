@@ -1,0 +1,10 @@
+{
+  "error_no_args": "**{user}**, ingrese el usuario o la palabra que desea eliminar. Ejemplo: `purgar @usuario; #canal` o `purgar palabra; todos`",
+  "error_empty_search": "**{user}**, el término de búsqueda no puede estar vacío~ :c",
+  "error_no_messages": "**{user}**, no se encontraron mensajes adecuados para eliminar ~ tal vez demasiado antiguos o ya eliminados :c",
+  "success": "**{user}** borró con éxito un total de **{count}** mensajes. ✨",
+  "error_channels": "Error al eliminar algunos canales: {channels}. Por favor verifíquelos manualmente ~",
+  "error_generic": "**{user}**, ¡uf! Se produjo un problema y la transacción no se pudo completar... inténtelo nuevamente más tarde~ :c",
+  "command_guide": "Elimina mensajes con el formato: {prefix}purge @user ; #channel o purge palabra ; all.\nEjemplo: {prefix}purge @user ; #chat",
+  "command_description": "Elimina en masa mensajes de un usuario o que contengan una palabra clave."
+}

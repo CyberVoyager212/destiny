@@ -1,0 +1,14 @@
+{
+  "command_description": "添加/删除项目到用户的库存（管理员）",
+  "error_invalid_sub": "**{user}**，输入有效的子命令~\n📌用法：\n`添加 itemnet @user <名称> <表情符号> <值>`\n`删除项目@用户<名称>`",
+  "error_no_user": "**{user}**，您必须标记一个用户~ :c",
+  "error_no_name": "**{user}**，您忘记写商品名称了~\n示例：“添加 itemitem @user 钻石 💎 1000”",
+  "error_no_emoji": "**{user}**，添加商品的表情符号~\n示例：“添加 itemitem @user 钻石 💎 1000”",
+  "error_no_value": "**{user}**，请输入正确的项目值~\n示例：“添加 itemitem @user 钻石 💎 1000”",
+  "success_added": "添加了新项目 **{username}**！\n🆕 **项目：** {emoji} {name}\n💰 **值：** {value}",
+  "error_add": "**{user}**，添加项目时出现问题~ :c",
+  "error_no_remove_name": "**{user}**，指定要删除的项目~\n示例：“删除项目@用户 Elmas”",
+  "error_item_not_found": "**{user}**，名为“{name}”的物品不在{username}的库存中~",
+  "success_removed": "已成功从 **{username}**~ 删除项目\n🗑️ **已删除项目：** {emoji} {name}",
+  "error_remove": "**{user}**，删除项目时出错~ :c"
+}

@@ -1,0 +1,21 @@
+{
+  "command_description": "Benutzer/Rolle verwaltet das Sperren von Tags aus dem Menü",
+  "embed_title": "Tag-Verbotssystem",
+  "embed_description": "**Anzahl der gesperrten Tags:** {count}Sie können verhindern, dass Benutzer oder Rollen markiert werden.\n\n> Menü <t:{timestamp}:R> wird gelöscht",
+  "button_ban": "🚫 Ban-Tag",
+  "button_unban": "Tag öffnen",
+  "button_list": "📋 Liste",
+  "prompt_ban": "Markieren/geben Sie die ID des Benutzers oder der Rolle ein, den/die Sie sperren möchten:",
+  "prompt_unban": "Markieren/geben Sie die ID des Benutzers oder der Rolle ein, dessen Sperre Sie aufheben möchten:",
+  "error_timeout": "Time-out! Versuchen Sie es erneut.",
+  "error_not_found": "Kein Benutzer oder keine Rolle gefunden~",
+  "success_banned": "**{name}** ({type}) ist als nicht tagbar markiert!",
+  "success_unbanned": "**{name}** ({type}) kann jetzt markiert werden!",
+  "list_title": "📋 Verbotene Tags",
+  "list_empty": "Liste ist leer",
+  "list_note": "Top 25 Artikel werden angezeigt.",
+  "type_user": "Benutzer",
+  "type_role": "Rolle",
+  "list_total": "Gesamt: {count}",
+  "command_guide": "Öffnet das Menü zur Verwaltung von Tag-Sperren für Nutzer und Rollen. Beispiel: {prefix}tagban"
+}

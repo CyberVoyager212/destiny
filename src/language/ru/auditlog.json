@@ -1,0 +1,18 @@
+{
+  "command_description": "Перечисляет последние 50 журналов аудита.",
+  "error_guild_only": "Упс~ **{user}**, эту команду можно использовать только на серверах 😵",
+  "error_no_logs": "Хм~ **{user}**, запись аудита не найдена :c",
+  "error_fetch": "Упс~ Произошла ошибка при доступе к журналу аудита, **{user}** 😵",
+  "embed_title": "📋 Журналы аудита {guild}",
+  "embed_footer": "Страница {current}/{total}",
+  "button_back": "⬅️ Назад",
+  "button_next": "➡️ Дальше",
+  "button_close": "Закрыть",
+  "log_user": "**👤 Пользователь:** {user}",
+  "log_action": "**⚡ Действие:** {action}",
+  "log_target": "**🎯 Цель:** {target}",
+  "log_reason": "**📝 Причина:** {reason}",
+  "reason_none": "Причина не указана",
+  "embed_expires": "⏱️ Меню истекает: {timestamp}",
+  "command_guide": "Run `{prefix}auditlog` to view the last 50 server audit log actions."
+}

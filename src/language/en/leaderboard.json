@@ -1,0 +1,12 @@
+{
+  "command_description": "Shows money leaderboard rankings.",
+  "loading_message": "**{user}**, preparing leaderboard~ please be patient >w<",
+  "error_no_members": "**{user}**, I couldn't find any members here... feeling so lonely :c",
+  "error_no_data": "**{user}**, couldn't find anyone to rank... seems everyone is broke qwq",
+  "error_generic": "Ouch~ something went wrong **{user}**... you stressed the system too much :c",
+  "success_message": "Here's the richest list, **{user}**~ let your eyes sparkle ✨",
+  "embed_title": "🏆 {guild} | Leaderboard",
+  "embed_footer": "Total {count} users listed.",
+  "unknown_user": "Unknown User",
+  "command_guide": "Usage: {prefix}leaderboard. Example: {prefix}leaderboard — lists the richest members' rankings."
+}

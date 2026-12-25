@@ -1,0 +1,14 @@
+{
+  "command_description": "获得每日或每周奖励金",
+  "error_invalid_subcommand": "选择子命令：“每日”或“每周”",
+  "weekly_cooldown": "您已获得每周奖励~剩余：**{days}g {hours}s {mins}min** 😴",
+  "daily_cooldown": "您已收到每日奖励~剩余：**{hours}s {mins}分钟 {secs}秒** 😴",
+  "weekly_vip_message": "👑 **[VIP]** |您的每周积分已准备好，**{user}**~ 👑✨\n> 您得到：**{gained}** {emoji}\n> 总计：**{total}** {total_emoji}{streak}",
+  "weekly_message": "**{user}**，您的每周积分已准备好~ ✨\n> 您得到：**{gained}** {emoji}\n> 总计：**{total}** {total_emoji}{streak}",
+  "daily_vip_message": "👑 **[VIP]** |您的每日奖励已准备好，**{user}**~ 🌟✨\n👑 您将获得：`{base}` + 🎁 VIP 奖金：`{bonus}`\n💼 您的新百伦：`{total}` {emoji}\n{streak}",
+  "daily_message": "您的每日奖励已准备好，**{user}**~ 💖\n{emoji} 您将获得：`{base}` + 🎁 奖金：`{bonus}`\n💼 总计：`{total}` {total_emoji}\n{streak}",
+  "streak_weekly": "🔥 **每周系列：** `{streak}`。星期！ （奖励：+{bonus}）",
+  "streak_daily": "🔥 **系列继续：** `{streak}` 天！",
+  "streak_new": "✨ 你开始了一个新系列！",
+  "command_guide": "领取奖励：{prefix}reward <daily|weekly>，分别为每日和每周奖励。"
+}

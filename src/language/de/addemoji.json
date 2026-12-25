@@ -1,0 +1,10 @@
+{
+  "command_description": "Fügt dem Server benutzerdefinierte Emojis hinzu.",
+  "error_no_emoji": "Bitte geben Sie das Emoji oder den Emoji-Link ein, den Sie hinzufügen möchten!",
+  "error_no_name": "Bitte geben Sie neben dem Link einen Emoji-Namen an!\n**Beispiel:** `addemoji <link> name`",
+  "error_invalid": "Sie haben ein ungültiges Emoji oder einen ungültigen Link eingegeben!",
+  "success_title": "Emoji hinzugefügt!",
+  "success_description": "Das Emoji wurde erfolgreich zum Server hinzugefügt!\n**Name:** {name}[Vorschau]({link})",
+  "error_failed": "Beim Hinzufügen von Emoji ist ein Fehler aufgetreten! Möglicherweise sind die Slots voll, der Link ungültig oder die Dateigröße ist zu groß. 😵",
+  "command_guide": "Fügt einen benutzerdefinierten Emoji zum Server hinzu. Gib den Emoji oder einen Emoji-Link und optional einen Namen an.\nBeispiel: {prefix}addemoji 😀 party"
+}

@@ -1,0 +1,21 @@
+{
+  "dm_title": "{botName} - Acheter VIP",
+  "dm_welcome": "**👑 Bienvenue dans les privilèges VIP !**",
+  "dm_description": "Vous pouvez rejoindre notre serveur d'assistance ci-dessous pour bénéficier des avantages **VIP** sur notre serveur {botName}.\n\n🔗 **[Rejoindre le serveur d'assistance]({invite})**",
+  "dm_advantages_title": "**💎 Avantages VIP :**",
+  "dm_advantage_1": "├─ 🎁 Récompenses doubles (quotidiennes/hebdomadaires)",
+  "dm_advantage_2": "├─ 🎰 **50% de réduction sur les jeux de casino**",
+  "dm_advantage_3": "├─ 🍀 **chance accrue dans les jeux**",
+  "dm_advantage_4": "├─ 👑 **Vue du badge VIP**",
+  "dm_advantage_5": "├─ 🎨 Thèmes de commandes personnalisés",
+  "dm_advantage_6": "└─ ⚡ Limites de l'IA VIP",
+  "dm_footer_text": "Une fois que vous avez rejoint le serveur d'assistance, vous pouvez effectuer des achats VIP !",
+  "dm_footer": "✨ {botName} Privilèges VIP",
+  "success": "✅ **{user}**, informations VIP envoyées à votre DM !",
+  "error_dm_closed_title": "DM désactivé",
+  "error_dm_closed": "**{username}**, je ne peux pas vous envoyer de message !\n\n⚙️ **Solution :** Activez les DM à partir des paramètres du serveur :\n> Serveur → Paramètres de confidentialité → \"Autoriser les messages directs des membres du serveur\" ✅",
+  "error_generic_title": "Une erreur s'est produite",
+  "error_generic": "⚠️ Une erreur s'est produite lors de l'envoi des informations VIP !\n\nVeuillez réessayer plus tard.",
+  "command_description": "Affiche l'invitation au serveur support et les instructions VIP.",
+  "command_guide": "Affiche l'invitation au serveur support et les instructions pour acheter le VIP. Exemple : {prefix}buyvip"
+}

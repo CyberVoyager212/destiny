@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 Support-Panel",
+  "panel_default_description": "{success} | Sie können ein neues Ticket eröffnen, indem Sie auf die Schaltfläche unten klicken.\n> Diese Nachricht ist ein Panel.",
+  "panel_default_footer": "Panel erstellt von: {user}",
+  "panel_title_question": "🛠️ Wie sollte der **Menütitel** lauten? (Sie können es als Standard belassen, indem Sie es zu spät eingeben.)",
+  "panel_description_question": "📝 Wie sollte die **Menübeschreibung** lauten? (Sie können es als Standard belassen, indem Sie es zu spät eingeben.)",
+  "panel_footer_question": "📌 Was soll **Fußzeile** schreiben? (Sie können die Zeit hinzufügen, indem Sie `?time` eingeben. Standardmäßig geben Sie `skip` ein.)",
+  "error_ticket_exists": "**{user}**, Sie haben bereits einen Ticketkanal~ ({channel}) \n> Du musst nicht extra öffnen, sonst geraten die magischen Türen durcheinander qwq",
+  "confirm_prompt": "**{user}**, tippe **confirm**, um ein Ticket zu öffnen, **cancel** zum Abbrechen. (30s)",
+  "confirm_timeout": "**{user}**, die Zeit ist abgelaufen :c \n> Es wäre toll, wenn du etwas schneller wärst~",
+  "confirm_cancelled": "**{user}**, Sie haben Ihre Ticketeröffnung abgesagt~ \n> Vielleicht kannst du es ein anderes Mal noch einmal versuchen ^-^",
+  "ticket_created_title": "🎫 Neues Ticket eröffnet!",
+  "ticket_created_description": "{success} | {user}, Ihre Supportanfrage wurde erfolgreich erstellt~ \n> Sie können Ihr Ticket mit den Schaltflächen unten verwalten.",
+  "ticket_channel_ready": "**{user}**, Ihr Ticketkanal ist bereit! {channel} \n> Komm schon, du kannst dort deine Fragen teilen :3",
+  "error_generic": "**{user}**, beim Öffnen des Tickets ist ein unerwarteter Fehler aufgetreten >~< \n> Fehler: `{error}`",
+  "command_guide": "Öffnet das Ticket-Panel: Nutzer erstellen Support-Tickets, Admins können das Panel einrichten. Beispiel: {prefix}ticket",
+  "command_description": "Erstellt und verwaltet Support-Tickets."
+}

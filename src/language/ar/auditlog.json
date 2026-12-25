@@ -1,0 +1,18 @@
+{
+  "command_description": "يسرد آخر 50 مسارًا للتدقيق",
+  "error_guild_only": "عفوًا~ **{user}**، لا يمكن استخدام هذا الأمر إلا على الخوادم 😵",
+  "error_no_logs": "حسنًا ~ **{user}**، لم يتم العثور على سجل التدقيق :c",
+  "error_fetch": "عفوًا~ حدث خطأ أثناء الوصول إلى سجل التدقيق، **{user}** 😵",
+  "embed_title": "📋 سجلات التدقيق {guild}",
+  "embed_footer": "الصفحة {current}/{total}",
+  "button_back": "⬅️ العودة",
+  "button_next": "➡️ التالي",
+  "button_close": "إغلاق",
+  "log_user": "**👤 المستخدم:** {user}",
+  "log_action": "**⚡ الأكشن:** {action}",
+  "log_target": "**🎯 الهدف:** {target}",
+  "log_reason": "**📝 السبب:** {reason}",
+  "reason_none": "لم يذكر السبب",
+  "embed_expires": "⏱️ ينتهي القائمة: {timestamp}",
+  "command_guide": "عرض آخر 50 سجل تدقيق في السيرفر: {prefix}auditlog."
+}

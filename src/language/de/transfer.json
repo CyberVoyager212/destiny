@@ -1,0 +1,15 @@
+{
+  "error_no_member": "**{user}**, bitte markieren Sie die Person oder geben Sie ihre ID ein~",
+  "error_invalid_amount": "Geben Sie bitte einen gültigen positiven Betrag ein",
+  "error_has_loan": "Sie können keine Überweisung durchführen, solange Sie Schulden haben. qwq~ Bitte zahlen Sie zuerst.",
+  "error_insufficient_balance": "Unzureichendes Gleichgewicht~",
+  "success": "Der Betrag von **{user}**, {emoji} **{amount}** wurde an **{target}** übertragen! Klicken Sie zum Bestätigen auf ✅ und zum Abbrechen auf ❌",
+  "confirm": "Die Übertragung wurde erfolgreich bestätigt! 🎉",
+  "cancel": "Übertragung abgebrochen qwq~",
+  "timeout": "⏱ Zeit abgelaufen, Übertragung nicht bestätigt~",
+  "error_generic": "Es ist ein Fehler aufgetreten qwq~ Bitte versuchen Sie es erneut.",
+  "btn_confirm": "Bestätigen ✅",
+  "btn_cancel": "Abbrechen ❌",
+  "command_guide": "Überweist Geld an ein anderes Mitglied.\nBeispiel: {prefix}transfer @user 200",
+  "command_description": "Überweist Geld an den angegebenen Nutzer."
+}

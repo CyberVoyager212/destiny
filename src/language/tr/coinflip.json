@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Taraf seç: `yazı`, `tura` veya direkt miktar gir~ qwq",
+  "error_invalid_amount": "**{user}**, geçerli bir bahis miktarı gir~ qwq",
+  "error_insufficient_balance": "**{user}**, yeterli paran yok~ Şu an: {balance}",
+  "flipping": "**{user}**, para fırlatılıyor~ 🥺💫",
+  "win": "**{user}**, **{result}** geldi! ✨\n> Bahsin: {bet} → Kazancın: {winnings}\n> Toplam: {balance}",
+  "lose": "**{user}**, **{result}** geldi, kaybettin~ 😢\n> Kaybettiğin: {bet}\n> Kalan: {balance}",
+  "error_generic": "**{user}**, bir şeyler ters gitti qwq~",
+  "heads": "YAZI",
+  "tails": "TURA",
+  "command_description": "Yazı tura bahsi oynar.",
+  "command_guide": "Kullanım: {prefix}coinflip <heads|tails> [miktar]. Örnek: {prefix}coinflip heads 100 — 100 para ile yazıya bahis yaparsınız."
+}

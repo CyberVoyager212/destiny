@@ -1,0 +1,21 @@
+{
+  "dm_title": "{botName} - 购买 VIP",
+  "dm_welcome": "**👑欢迎享受VIP特权！**",
+  "dm_description": "您可以加入我们下面的支持服务器，在我们的 {botName} 服务器上享受 **VIP** 权益。\n\n🔗 **[加入支持服务器]({invite})**",
+  "dm_advantages_title": "**💎VIP优势：**",
+  "dm_advantage_1": "├─ 🎁 双倍奖励（每日/每周）",
+  "dm_advantage_2": "├─ 🎰 **赌场游戏50%折扣**",
+  "dm_advantage_3": "├─ 🍀 **增加游戏运气**",
+  "dm_advantage_4": "├─ 👑 **VIP徽章**查看",
+  "dm_advantage_5": "├─ 🎨 自定义命令主题",
+  "dm_advantage_6": "└─ ⚡ VIP AI限制",
+  "dm_footer_text": "加入支持服务器后即可完成VIP购买！",
+  "dm_footer": "✨ {botName} VIP 特权",
+  "success": "✅ **{user}**，VIP 信息已发送至您的 DM！",
+  "error_dm_closed_title": "DM 关闭",
+  "error_dm_closed": "**{username}**，我不能给你发私信！\n\n⚙️ **解决方案：** 从服务器设置中打开 DM：\n> 服务器→隐私设置→“允许来自服务器成员的直接消息”✅",
+  "error_generic_title": "发生错误",
+  "error_generic": "⚠️发送VIP信息时出错！\n\n请稍后重试。",
+  "command_description": "提供支持服务器邀请与 VIP 购买说明。",
+  "command_guide": "查看 VIP 购买说明与支持服务器邀请：{prefix}buyvip。"
+}

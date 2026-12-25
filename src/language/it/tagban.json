@@ -1,0 +1,21 @@
+{
+  "command_description": "L'utente/ruolo gestisce l'esclusione dei tag dal menu",
+  "embed_title": "Sistema di divieto dei tag",
+  "embed_description": "**Numero di tag vietati:** {count}Puoi impedire che utenti o ruoli vengano taggati.\n\n> Il menu <t:{timestamp}:R> verrà eliminato",
+  "button_ban": "🚫 Tag divieto",
+  "button_unban": "Apri etichetta",
+  "button_list": "📋 Elenco",
+  "prompt_ban": "Tagga/inserisci l'ID dell'utente o del ruolo che desideri escludere:",
+  "prompt_unban": "Tagga/inserisci l'ID dell'utente o del ruolo che desideri sbloccare:",
+  "error_timeout": "Tempo scaduto! Riprova.",
+  "error_not_found": "Nessun utente o ruolo trovato~",
+  "success_banned": "**{name}** ({type}) è contrassegnato come non taggabile!",
+  "success_unbanned": "**{name}** ({type}) ora può essere taggato!",
+  "list_title": "📋 Tag vietati",
+  "list_empty": "l'elenco è vuoto",
+  "list_note": "Mostra i primi 25 articoli.",
+  "type_user": "utente",
+  "type_role": "ruolo",
+  "list_total": "Totale: {count}",
+  "command_guide": "Esegui `{prefix}tagban` per aprire il menu e gestire i tag ban di utenti o ruoli."
+}

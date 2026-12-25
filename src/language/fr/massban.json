@@ -1,0 +1,8 @@
+{
+  "command_description": "Interdit en masse des utilisateurs spécifiés",
+  "error_no_permission": "Oh~ Je n'ai pas non plus la permission de **Ban Members** **{user}**... que puis-je faire :c",
+  "error_no_users": "**{user}**, tu dois me dire qui je devrais bannir~ Je ne peux pas te regarder sans rien dire :<",
+  "success_message": "**{user}**, interdiction massive terminée !\n🔨 **Banni avec succès par :** {success} personnes\n{error_emoji} **Ceux qui ont échoué :** {failed} personne ~ désolé, il y a eu un petit problème :c",
+  "ban_reason": "Interdiction massive - Modérateur : {moderator}",
+  "command_guide": "Bannit plusieurs utilisateurs en une fois. Mentionnez tous les utilisateurs à bannir.\nExemple : {prefix}massban @user1 @user2"
+}

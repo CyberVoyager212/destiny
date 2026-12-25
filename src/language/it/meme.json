@@ -1,0 +1,6 @@
+{
+  "command_description": "Pubblica un meme casuale",
+  "error_no_meme": "**{user}**, non sono riuscito a trovare un meme~ puoi riprovare tra un po'? :C",
+  "error_fetch": "**{user}**, aaah~ qualcosa è andato storto portando la cincia :c",
+  "command_guide": "Esegui `{prefix}meme` per ricevere un meme casuale."
+}

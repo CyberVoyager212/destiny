@@ -1,0 +1,14 @@
+{
+  "command_description": "Adds multiple prefixes to the server.",
+  "info_current": "**Active prefixes:** {prefixes}\n✨ To add new: `{prefix}prefix <new>`",
+  "success_reset": "All custom prefixes deleted. Default: `{prefix}` ✨",
+  "error_no_prefix": "Specify prefix to delete~",
+  "error_cannot_delete_default": "Default prefix `{prefix}` cannot be deleted~",
+  "error_not_in_list": "`{prefix}` not in your prefix list~",
+  "success_remove": "`{prefix}` prefix removed ✨\n📋 Active prefixes: {remaining}",
+  "error_too_long": "Prefix can be maximum **5 characters**~ :c",
+  "error_already_exists": "`{prefix}` already in active prefix list~ :c",
+  "success_add": "`{prefix}` added as prefix! ✨\n📋 **Active prefixes:** {all}\n> Use `{prefix}help` or `{default}help` to see commands~",
+  "error_generic": "Error setting prefix~ 😢",
+  "command_guide": "Usage: {prefix}prefix [new|remove|reset]. Example: {prefix}prefix new ! — adds a new prefix; {prefix}prefix reset restores defaults."
+}

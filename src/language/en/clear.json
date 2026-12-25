@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "Please enter a valid number~",
+  "error_old_messages_confirm": "**{user}**, {count} messages are older than 14 days and cannot be bulk deleted~\nType \"confirm\" to delete individually, or \"cancel\" to abort.",
+  "timeout": "Time's up, operation cancelled~ :c",
+  "success_old_deleted": "{count} old messages deleted individually~ ✨",
+  "cancelled": "Operation cancelled~ :c",
+  "success": "Total {count} messages deleted~ ✨",
+  "error_generic": "**{user}**, an error occurred~ please try again :c",
+  "confirm_word": "confirm",
+  "cancel_word": "cancel",
+  "command_description": "Deletes a specified number of messages.",
+  "command_guide": "Usage: {prefix}clear <amount>. Example: {prefix}clear 10 — deletes the last 10 messages."
+}

@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 Панель поддержки",
+  "panel_default_description": "{success} | Открыть новый билет можно, нажав кнопку ниже.\n> Это сообщение представляет собой панель.",
+  "panel_default_footer": "Панель создана: {user}",
+  "panel_title_question": "🛠️ Каким должно быть **Название меню**? (вы можете оставить его по умолчанию, набрав позже)",
+  "panel_description_question": "📝 Каким должно быть **Описание меню**? (вы можете оставить его по умолчанию, набрав позже)",
+  "panel_footer_question": "📌 Что должен писать **Футер**? (Вы можете добавить время, набрав `?time`, по умолчанию — набрав `skip`)",
+  "error_ticket_exists": "**{user}**, у вас уже есть канал с билетами~ ({channel}) \n>Лишне открывать не надо, а то волшебные двери запутаются qwq",
+  "confirm_prompt": "**{user}**, вы должны написать **confirm**, чтобы открыть заявку, и **cancel**, чтобы отменить ее. (30 с)",
+  "confirm_timeout": "**{user}**, время вышло :c \n> Было бы здорово, если бы ты был немного быстрее~",
+  "confirm_cancelled": "**{user}**, вы отменили открытие билета~ \n> Может, попробуешь еще раз в другой раз ^-^",
+  "ticket_created_title": "🎫 Открыт новый билет!",
+  "ticket_created_description": "{success} | {user}, ваш запрос в службу поддержки успешно создан~ \n> Вы можете управлять своим билетом с помощью кнопок ниже.",
+  "ticket_channel_ready": "**{user}**, ваш канал заявок готов! {channel} \n> Да ладно, вы можете поделиться своими вопросами там :3",
+  "error_generic": "**{user}**, при открытии заявки произошла непредвиденная ошибка >~< \n> Ошибка: `{error}`",
+  "command_description": "Support tickets.",
+  "command_guide": "Users: run `{prefix}ticket` to open a ticket. Admins: run `{prefix}ticket` for the setup/management menu."
+}

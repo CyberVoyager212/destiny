@@ -1,0 +1,21 @@
+{
+  "command_description": "用户/角色管理菜单中的标签禁止",
+  "embed_title": "标签禁止系统",
+  "embed_description": "**禁用标签数量：** {count}您可以防止用户或角色被标记。\n\n> 菜单 <t:{timestamp}:R> 将被删除",
+  "button_ban": "🚫 禁止标签",
+  "button_unban": "打开标签",
+  "button_list": "📋 列表",
+  "prompt_ban": "标记/输入您要禁止的用户或角色的 ID：",
+  "prompt_unban": "标记/输入您要取消禁止的用户或角色的 ID：",
+  "error_timeout": "暂停！再试一次。",
+  "error_not_found": "未找到用户或角色~",
+  "success_banned": "**{name}** ({type}) 被标记为不可标记！",
+  "success_unbanned": "**{name}** ({type}) 现在可以被标记！",
+  "list_title": "📋 禁止标签",
+  "list_empty": "列表为空",
+  "list_note": "显示前 25 项。",
+  "type_user": "用户",
+  "type_role": "角色",
+  "list_total": "总计：{count}",
+  "command_guide": "打开菜单管理被禁用的标签/用户名：{prefix}tagban，可添加或移除禁止的名称。"
+}

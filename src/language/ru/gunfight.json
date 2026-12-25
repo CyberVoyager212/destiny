@@ -1,0 +1,15 @@
+{
+  "command_description": "Дуэль с указанным пользователем",
+  "error_no_mention": "**Пожалуйста, отметьте пользователя!**",
+  "error_invalid_user": "**Пожалуйста, введите действующего пользователя!**",
+  "error_bot": "**Вы не можете сражаться с ботами!**",
+  "error_self": "**Вы не можете участвовать в дуэли!**",
+  "error_game_active": "**Пожалуйста, дождитесь завершения текущей игры «{game}»!**",
+  "challenge_prompt": "**{opponent}, ты принимаешь этот вызов?**",
+  "challenge_declined": "**Похоже, {opponent}не хочет играть!**",
+  "get_ready": "**Приготовьтесь, игра может начаться в любой момент!**",
+  "type_fast": "**БУДЬТЕ БЫСТРО! НАПИШИТЕ `{word}`!**",
+  "no_winner": "**Никто не выиграл!**",
+  "winner": "**Победитель: {winner}!**",
+  "command_guide": "Run `{prefix}gunfight [@user]` to challenge someone to a duel."
+}

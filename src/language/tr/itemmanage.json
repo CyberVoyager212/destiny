@@ -1,0 +1,14 @@
+{
+  "command_description": "Kullanıcının envanterine eşya ekler/çıkarır (Admin)",
+  "error_invalid_sub": "**{user}**, geçerli bir alt komut gir~\n📌 Kullanım:\n`itemyonet ekle @kullanıcı <isim> <emoji> <değer>`\n`itemyonet sil @kullanıcı <isim>`",
+  "error_no_user": "**{user}**, bir kullanıcı etiketlemelisin~ :c",
+  "error_no_name": "**{user}**, eşyanın adını yazmayı unuttun~\nÖrnek: `itemyonet ekle @kullanıcı Elmas 💎 1000`",
+  "error_no_emoji": "**{user}**, eşyanın emojisini de ekle~\nÖrnek: `itemyonet ekle @kullanıcı Elmas 💎 1000`",
+  "error_no_value": "**{user}**, eşyanın değerini doğru gir~\nÖrnek: `itemyonet ekle @kullanıcı Elmas 💎 1000`",
+  "success_added": "**{username}** kullanıcısına yeni eşya eklendi!\n🆕 **Eşya:** {emoji} {name}\n💰 **Değer:** {value}",
+  "error_add": "**{user}**, eşyayı eklerken bir şeyler ters gitti~ :c",
+  "error_no_remove_name": "**{user}**, hangi eşyayı silmek istediğini belirt~\nÖrnek: `itemyonet sil @kullanıcı Elmas`",
+  "error_item_not_found": "**{user}**, `{name}` adında bir eşya {username}'ın envanterinde yok~",
+  "success_removed": "**{username}** kullanıcısından eşya başarıyla kaldırıldı~\n🗑️ **Silinen Eşya:** {emoji} {name}",
+  "error_remove": "**{user}**, eşyayı silerken bir hata oluştu~ :c"
+}

@@ -1,0 +1,19 @@
+{
+  "usage": "Utilizzo: `privatevoice <create|delete|listen|setup> [hub-name] [category-name]`",
+  "invalid_subcommand": "❌ Sottocomando non valido! Usa `create`, `delete`, `listen` o `setup`.",
+  "default_hub_name": "Voice Privato",
+  "default_category_name": "Canali Vocali Privati",
+  "reason_category": "Creazione categoria voice privata",
+  "hub_exists": "❌ Esiste già un canale hub con quel nome!",
+  "reason_hub": "Creazione canale hub voice privata",
+  "setup_embed_title": "🎙️ Sistema Voice Privato Installato",
+  "setup_embed_desc": "Categoria: **{category}**\nCanale hub: **{hub}**\n\nQuando gli utenti entrano nell'hub, viene creato automaticamente un canale privato.",
+  "create_success": "✅ Hub voice privato creato: {channel}",
+  "no_hub_to_delete": "❌ Nessun canale hub trovato da eliminare.",
+  "reason_delete": "Eliminazione hub voice privata",
+  "delete_success": "✅ Sistema voice privato e canale hub eliminati.",
+  "listen_not_found": "❌ Nessun canale vocale trovato con quel nome o ID.",
+  "listen_success": "✅ Hub voice privato impostato su {channel}!",
+  "command_description": "Private voice channels.",
+  "command_guide": "Usa `{prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name]` — es. `{prefix}privatevoice setup` crea l'hub join-to-create."
+}

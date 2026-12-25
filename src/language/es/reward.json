@@ -1,0 +1,14 @@
+{
+  "command_description": "Obtenga dinero de recompensa diaria o semanal",
+  "error_invalid_subcommand": "Seleccione el subcomando: `diario` o `semanal`",
+  "weekly_cooldown": "Has ganado tu recompensa semanal~ Restante: **{days}g {hours}s {mins}min** 😴",
+  "daily_cooldown": "Has recibido tu recompensa diaria~ Restante: **{hours}s {mins}min {secs}sec** 😴",
+  "weekly_vip_message": "👑 **[VIP]** | Tu crédito semanal está listo, **{user}**~ 👑✨\n> Obtienes: **{gained}** {emoji}\n> Total: **{total}** {total_emoji}{streak}",
+  "weekly_message": "**{user}**, tu crédito semanal está listo~ ✨\n> Obtienes: **{gained}** {emoji}\n> Total: **{total}** {total_emoji}{streak}",
+  "daily_vip_message": "👑 **[VIP]** | Tu recompensa diaria está lista, **{user}**~ 🌟✨\n👑 Obtienes: `{base}` + 🎁 Bono VIP: `{bonus}`\n💼 Su nuevo saldo: `{total}` {emoji}\n{streak}",
+  "daily_message": "Tu recompensa diaria está lista, **{user}**~ 💖\n{emoji} Obtienes: `{base}` + 🎁 Bonificación: `{bonus}`\n💼 Total: `{total}` {total_emoji}\n{streak}",
+  "streak_weekly": "🔥 **Serie Semanal:** `{streak}`. ¡semana! (Bonificación: +{bonus})",
+  "streak_daily": "🔥 **Continuación de la serie:** ¡Día `{streak}`!",
+  "streak_new": "✨ ¡Comenzaste una nueva serie!",
+  "command_guide": "Reclama tu recompensa de dinero diaria o semanal.\nEjemplo: {prefix}reward daily"
+}

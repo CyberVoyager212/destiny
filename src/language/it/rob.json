@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**, tagga un utente valido~ non puoi derubare te stesso o il bot :c",
+  "error_empty_inventory": "**{user}**, l'inventario della persona target è vuoto~ niente da rubare :c",
+  "error_invalid_item": "**{user}**, nessun articolo valido trovato, l'inventario del target è mancante o danneggiato :c",
+  "success": "**{user}**, hai rubato con successo {emoji} **{item}** da {target} e lo hai venduto per guadagnare **{value} {moneyEmoji}**! ✨",
+  "error_generic": "**{user}**, uff! Si è verificato un problema durante la rapina... Sii paziente e riprova~ :c"
+}

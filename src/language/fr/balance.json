@@ -1,0 +1,9 @@
+{
+  "command_description": "Affiche le solde et le classement de l'utilisateur.",
+  "title": "💰 **Informations sur le solde**",
+  "user_label": "📌 **Utilisateur :** <@{userId}>",
+  "balance_label": "💳 **Solde :** `{balance}` {emoji}",
+  "rank_label": "🏆 **Tri :** `{position}`",
+  "error_generic": "Une erreur s'est produite lors de l'obtention du solde ~ Veuillez être patient et réessayer :c",
+  "command_guide": "Affiche votre solde ou celui d'un autre utilisateur. Exemple : {prefix}balance @user"
+}

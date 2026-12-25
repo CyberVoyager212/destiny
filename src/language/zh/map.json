@@ -1,0 +1,10 @@
+{
+  "command_description": "通过DM发送指定位置的地图图像",
+  "error_no_location": "**{user}**，指定位置~ :c",
+  "loading_message": "⏳ | **{user}**，地图正在准备中~将通过DM发送📬",
+  "error_no_map": "**{user}**，没有从该位置收到地图~ :c",
+  "error_dm_closed": "**{user}**，检索地图时出错~ :c\n> 您的 DM 邮箱可能已关闭！",
+  "dm_map_message": "**{location}** 的地图 🗺️",
+  "success_sent": "**{user}**，地图已发送至您的DM~ 📬✨",
+  "command_guide": "通过私信发送地点地图图片：{prefix}map <地点>，例如 {prefix}map 伦敦。"
+}

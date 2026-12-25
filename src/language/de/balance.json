@@ -1,0 +1,9 @@
+{
+  "command_description": "Zeigt den Kontostand und Rang des Benutzers an.",
+  "title": "💰 **Kontostandinformationen**",
+  "user_label": "📌 **Benutzer:** <@{userId}>",
+  "balance_label": "💳 **Guthaben:** `{balance}` {emoji}",
+  "rank_label": "🏆 **Sortierung:** `{position}`",
+  "error_generic": "Beim Abrufen des Guthabens ist ein Fehler aufgetreten ~ Bitte haben Sie etwas Geduld und versuchen Sie es erneut :c",
+  "command_guide": "Zeigt dein Guthaben oder das eines anderen Nutzers an. Beispiel: {prefix}balance @user"
+}

@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Seleziona il lato: `croce`, `testa` o inserisci direttamente l'importo~ qwq",
+  "error_invalid_amount": "**{user}**, inserisci una scommessa valida~ qwq",
+  "error_insufficient_balance": "**{user}**, non hai abbastanza soldi~ Attualmente: {balance}",
+  "flipping": "**{user}**, butto soldi~ 🥺💫",
+  "win": "**{user}**, **{result}** è arrivato! ✨\n> Scommetti: {bet} → Vinci: {winnings}\n> Totale: {balance}",
+  "lose": "**{user}**, **{result}** è arrivato, hai perso~ 😢\n> Hai perso: {bet}\n> Resto: {balance}",
+  "error_generic": "**{user}**, qualcosa è andato storto qwq~",
+  "heads": "SCRIVERE",
+  "tails": "teste",
+  "command_description": "Coin flip betting.",
+  "command_guide": "Usa `{prefix}coinflip <heads|tails> [amount]`, es. `{prefix}coinflip heads 50`."
+}

@@ -1,0 +1,10 @@
+{
+  "command_description": "Aggiunge emoji personalizzate al server.",
+  "error_no_emoji": "Inserisci l'emoji o il collegamento emoji che desideri aggiungere!",
+  "error_no_name": "Si prega di specificare un nome emoji accanto al collegamento!\n**Esempio:** `addemoji <link> nome`",
+  "error_invalid": "Hai inserito un emoji o un link non valido!",
+  "success_title": "Emoji aggiunta!",
+  "success_description": "L'emoji è stata aggiunta con successo al server!\n**Nome:** {name}[Anteprima]({link})",
+  "error_failed": "Si è verificato un errore durante l'aggiunta delle emoji! Gli slot potrebbero essere pieni, il collegamento potrebbe non essere valido o la dimensione del file è troppo grande. 😵",
+  "command_guide": "Use `{prefix}addemoji <emoji/link> [name]` — incolla un emoji o un link a un'immagine, opzionalmente con un nome personalizzato."
+}

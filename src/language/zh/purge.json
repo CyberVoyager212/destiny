@@ -1,0 +1,10 @@
+{
+  "error_no_args": "**{user}**，请输入要删除的用户或单词！示例：`清除@user； #channel`或`清除单词；全部`",
+  "error_empty_search": "**{user}**，搜索词不能为空~ :c",
+  "error_no_messages": "**{user}**，没有找到合适的消息来删除〜可能太旧或已经清除：c",
+  "success": "**{user}** 已成功清除总共 **{count}** 条消息！ ✨",
+  "error_channels": "删除某些频道时出错：{channels}。请手动检查这些~",
+  "error_generic": "**{user}**，呃！出现问题，交易无法完成...请稍后重试~:c",
+  "command_description": "批量删除某用户或含关键词的消息。",
+  "command_guide": "批量删除消息：{prefix}purge <@用户|关键词> ; [#频道|all]，例如 {prefix}purge 广告 ; #聊天。"
+}

@@ -1,0 +1,13 @@
+{
+  "command_description": "يوفر تصفية مخصصة على القنوات",
+  "error_invalid_sub": "حسنًا~ يبدو أن الأمر الفرعي خاطئ، **{user}**! الاستخدام: \"إضافة\"، \"حذف\"، \"قائمة\".",
+  "error_no_filters": "حسنًا ~ يجب عليك إدخال مرشح واحد على الأقل، **{user}** :c",
+  "success_added": "ناجح! المرشحات المحفوظة لـ {channel}:\n\"{filters}\".",
+  "error_no_channel_filters": "حسنًا~ لم يتم تعيين مرشح لـ {channel}، **{user}**.",
+  "success_removed": "لقد تم ذلك ~ تم الانتهاء من حذف {channel}بنجاح!",
+  "error_no_channel_list": "حسنًا ~ لا يوجد مرشح لـ {channel}.",
+  "success_channel_list": "مرشحات {channel}:\n\"{filters}\".",
+  "error_no_server_filters": "لا يوجد حاليًا أي مرشحات محددة على الخادم~",
+  "success_server_list": "مرشحات الخادم:\n{filters}",
+  "command_guide": "فلترة رسائل القناة: {prefix}filter <add|remove|list> [#قناة] [كلمة1,كلمة2]، مثلاً {prefix}filter add #دردشة إعلان,سبام."
+}

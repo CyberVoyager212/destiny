@@ -1,0 +1,15 @@
+{
+  "command_description": "Duelliere dich mit dem angegebenen Benutzer",
+  "error_no_mention": "**Bitte markieren Sie einen Benutzer!**",
+  "error_invalid_user": "**Bitte geben Sie einen gültigen Benutzer ein!**",
+  "error_bot": "**Man kann sich nicht mit Bots duellieren!**",
+  "error_self": "**Du kannst dich nicht duellieren!**",
+  "error_game_active": "**Bitte warten Sie, bis das aktuelle Spiel „{game}“ beendet ist!**",
+  "challenge_prompt": "**{opponent}, nimmst du diese Herausforderung an?**",
+  "challenge_declined": "**Sieht so aus, als ob {opponent}nicht spielen möchte!**",
+  "get_ready": "**Machen Sie sich bereit, das Spiel kann jederzeit beginnen!**",
+  "type_fast": "**SEI SCHNELL! SCHREIBEN Sie „{word}“!**",
+  "no_winner": "**Niemand hat gewonnen!**",
+  "winner": "**Gewinner: {winner}!**",
+  "command_guide": "Fordert den angegebenen Nutzer zu einem Duell heraus. Beispiel: {prefix}gunfight @user"
+}

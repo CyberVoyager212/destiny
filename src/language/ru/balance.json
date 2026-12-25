@@ -1,0 +1,9 @@
+{
+  "command_description": "Показывает баланс и ранг пользователя.",
+  "title": "💰 **Информация о балансе**",
+  "user_label": "📌 **Пользователь:** <@{userId}>",
+  "balance_label": "💳 **Баланс:** `{balance}` {emoji}",
+  "rank_label": "🏆 **Сортировка:** `{position}`",
+  "error_generic": "При получении баланса произошла ошибка~ Пожалуйста, наберитесь терпения и повторите попытку :c",
+  "command_guide": "Run `{prefix}balance [@user]` to check your or another user's money balance."
+}

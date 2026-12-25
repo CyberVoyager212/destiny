@@ -1,0 +1,14 @@
+{
+  "command_description": "Ajoute/supprime des articles à l'inventaire de l'utilisateur (administrateur)",
+  "error_invalid_sub": "**{user}**, entrez une sous-commande valide~\n📌 Utilisation :\n`ajouter itemnet @user <nom> <emoji> <valeur>`\n`supprimer l'élément@utilisateur <nom>`",
+  "error_no_user": "**{user}**, vous devez identifier un utilisateur~ :c",
+  "error_no_name": "**{user}**, vous avez oublié d'écrire le nom de l'article~\nExemple : `ajouter itemitem @user Diamonds 💎 1000`",
+  "error_no_emoji": "**{user}**, ajoutez l'emoji de l'article~\nExemple : `ajouter itemitem @user Diamonds 💎 1000`",
+  "error_no_value": "**{user}**, entrez la valeur correcte de l'élément~\nExemple : `ajouter itemitem @user Diamonds 💎 1000`",
+  "success_added": "Nouvel article ajouté pour **{username}** !\n🆕 **Article :** {emoji} {name}\n💰 **Valeur :** {value}",
+  "error_add": "**{user}**, quelque chose s'est mal passé lors de l'ajout de l'élément~ :c",
+  "error_no_remove_name": "**{user}**, précisez l'élément que vous souhaitez supprimer~\nExemple : `supprimer l'élément@utilisateur Elmas`",
+  "error_item_not_found": "**{user}**, un objet nommé `{name}` n'est pas dans l'inventaire de {username}~",
+  "success_removed": "Élément supprimé avec succès de **{username}**~\n🗑️ **Élément supprimé :** {emoji} {name}",
+  "error_remove": "**{user}**, une erreur s'est produite lors de la suppression de l'élément~ :c"
+}

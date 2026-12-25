@@ -1,0 +1,9 @@
+{
+  "command_description": "Bir kullanıcının bakiyesini gösterir.",
+  "title": "💰 **Bakiye Bilgisi**",
+  "user_label": "📌 **Kullanıcı:** <@{userId}>",
+  "balance_label": "💳 **Bakiye:** `{balance}` {emoji}",
+  "rank_label": "🏆 **Sıralama:** `{position}`",
+  "error_generic": "Bakiye alınırken bir hata oluştu~ Lütfen biraz sabırlı ol ve tekrar dene :c",
+  "command_guide": "Kullanım: {prefix}balance [@kullanıcı]. Örnek: {prefix}balance veya {prefix}balance @Ahmet — bakiyenizi ya da belirtilen kullanıcınınkini gösterir."
+}

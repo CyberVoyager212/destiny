@@ -1,0 +1,15 @@
+{
+  "command_description": "Combattez l'utilisateur spécifié",
+  "error_no_mention": "**Veuillez identifier un utilisateur !**",
+  "error_invalid_user": "**Veuillez entrer un utilisateur valide !**",
+  "error_bot": "**Vous ne pouvez pas vous battre en duel avec des robots !**",
+  "error_self": "**Vous ne pouvez pas vous battre en duel !**",
+  "error_game_active": "**Veuillez attendre la fin du jeu en cours `{game}` !**",
+  "challenge_prompt": "**{opponent}, acceptez-vous ce défi ?**",
+  "challenge_declined": "**On dirait que {opponent}ne veut pas jouer !**",
+  "get_ready": "**Préparez-vous, le jeu peut commencer à tout moment !**",
+  "type_fast": "** SOYEZ RAPIDE ! ÉCRIVEZ `{word}` !**",
+  "no_winner": "**Personne n'a gagné !**",
+  "winner": "**Gagnant : {winner}!**",
+  "command_guide": "Défie l'utilisateur indiqué à un duel. Exemple : {prefix}gunfight @user"
+}

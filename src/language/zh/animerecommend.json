@@ -1,0 +1,21 @@
+{
+  "command_description": "推荐服务器池中的动漫。",
+  "error_no_system": "服务器上尚未安装动漫推荐系统！ 😵",
+  "success_system_deleted": "动漫推荐系统和资源库删除成功！ ✨",
+  "setup_title": "⚙️动漫推荐系统设置",
+  "setup_description": "我在服务器上找不到设置的动漫频道。您想要创建一个新的 **🔥┃动漫·推荐** 频道并将 **默认 {count}动漫** 添加到池中吗？",
+  "setup_button_yes": "是的，安装",
+  "setup_button_no": "取消",
+  "setup_success_title": "安装成功！",
+  "setup_success_description": "通道创建成功：{channel}🎬 **{count}数量** 已添加到默认传奇动漫服务器池中！成员可以通过写信到频道来添加新的。",
+  "setup_error": "创建频道时出错！",
+  "setup_cancelled": "安装过程已被取消。",
+  "setup_timeout": "安装时间已过。",
+  "error_empty_pool": "池中还没有动漫！请先将动漫名称添加到频道<#{channelId}>。",
+  "error_all_watched": "**哇！** 服务器池里的动漫都被你用完了~没有新的动漫可以展示了！ 😵",
+  "recommend_title": "🎬 |我有一部很棒的动漫推荐给你！",
+  "recommend_description": "今天你的幸运动漫：**{anime}** ✨",
+  "recommend_footer": "{botName}|泳池里你没看过的动漫：{remaining}",
+  "error_generic": "提出建议时出现技术错误~ 😢",
+  "command_guide": "随机推荐一部动漫：{prefix}animerecommend；不喜欢时可用 {prefix}animerecommend remove 移除推荐。"
+}

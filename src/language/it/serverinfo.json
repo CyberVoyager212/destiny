@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}, questo comando può essere usato solo in un server!",
+  "error_no_owner": "{user}, impossibile recuperare il proprietario del server.",
+  "embed_title": "Info server — {guild}",
+  "field_id": "ID server",
+  "field_owner": "Proprietario",
+  "field_members": "Membri",
+  "field_created": "Creato",
+  "field_roles": "Ruoli",
+  "field_boost": "Boost",
+  "error_send_embed": "{user}, impossibile inviare l'embed informativo.",
+  "error_generic": "{user}, si è verificato un errore: {error}",
+  "command_description": "Server information.",
+  "command_guide": "Esegui `{prefix}serverinfo` per mostrare le informazioni base del server."
+}

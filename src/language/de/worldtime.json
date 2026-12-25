@@ -1,0 +1,14 @@
+{
+  "command_description": "Zeigt die aktuellen Zeiten verschiedener Städte an",
+  "embed_title": "Weltzeit 🌍",
+  "embed_footer": "Angefordert von: {requester}",
+  "error_fetch": "Ups~ **{user}**, beim Abrufen der Weltzeit ist ein Fehler aufgetreten :c Bitte versuchen Sie es erneut!",
+  "city_istanbul": "🇹🇷 Istanbul",
+  "city_newyork": "🇺🇸 New York",
+  "city_london": "🇬🇧 London",
+  "city_tokyo": "🇯🇵 Tokio",
+  "city_sydney": "🇦🇺 Sydney",
+  "city_berlin": "🇩🇪 Berlin",
+  "city_saopaulo": "🇧🇷Sao Paulo",
+  "command_guide": "Zeigt die Echtzeit-Uhren aus verschiedenen Städten der Welt. Beispiel: {prefix}worldtime"
+}

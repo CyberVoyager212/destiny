@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}, dieser Befehl kann nur auf einem Server verwendet werden!",
+  "error_no_owner": "{user}, der Serverbesitzer konnte nicht abgerufen werden.",
+  "embed_title": "Server-Infos — {guild}",
+  "field_id": "Server-ID",
+  "field_owner": "Besitzer",
+  "field_members": "Mitglieder",
+  "field_created": "Erstellt",
+  "field_roles": "Rollen",
+  "field_boost": "Boosts",
+  "error_send_embed": "{user}, die Infocard konnte nicht gesendet werden.",
+  "error_generic": "{user}, ein Fehler ist aufgetreten: {error}",
+  "command_guide": "Zeigt Name, Mitglieder, Kanäle und weitere Basisdaten des Servers. Beispiel: {prefix}serverinfo",
+  "command_description": "Zeigt die grundlegenden Informationen des Servers an."
+}

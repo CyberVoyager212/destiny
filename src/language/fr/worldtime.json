@@ -1,0 +1,14 @@
+{
+  "command_description": "Affiche les heures actuelles de différentes villes",
+  "embed_title": "Heure mondiale 🌍",
+  "embed_footer": "Demandé par : {requester}",
+  "error_fetch": "Oups~ **{user}**, une erreur s'est produite lors de la récupération de l'heure mondiale :c Veuillez réessayer !",
+  "city_istanbul": "🇹🇷 Istanbul",
+  "city_newyork": "🇺🇸 New York",
+  "city_london": "🇫🇷 Londres",
+  "city_tokyo": "🇯🇵Tokyo",
+  "city_sydney": "🇦🇺Sydney",
+  "city_berlin": "🇩🇪Berlin",
+  "city_saopaulo": "🇧🇷Sao Paulo",
+  "command_guide": "Affiche les horloges en temps réel de différentes villes du monde. Exemple : {prefix}worldtime"
+}

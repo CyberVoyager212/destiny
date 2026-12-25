@@ -1,0 +1,10 @@
+{
+  "error_no_args": "**{user}**, inserisci l'utente o la parola da eliminare! Esempio: `purge @user ; #canale` o `elimina parola; tutto`",
+  "error_empty_search": "**{user}**, il termine di ricerca non può essere vuoto~ :c",
+  "error_no_messages": "**{user}**, nessun messaggio adatto trovato da eliminare~ forse troppo vecchio o già eliminato :c",
+  "success": "**{user}** ha eliminato con successo un totale di **{count}** messaggi! ✨",
+  "error_channels": "Errore durante l'eliminazione di alcuni canali: {channels}. Per favore controllali manualmente~",
+  "error_generic": "**{user}**, uff! Si è verificato un problema e non è stato possibile completare la transazione... riprova più tardi~ :c",
+  "command_description": "Bulk message deletion.",
+  "command_guide": "Usa `{prefix}purge <@user|parola-chiave> ; [#channel|all]` per eliminare messaggi di un utente o contenenti una parola chiave."
+}

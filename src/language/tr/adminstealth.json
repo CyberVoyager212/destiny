@@ -1,0 +1,12 @@
+{
+  "command_description": "Yetkili kullanıcıya geçici gizli mod verir.",
+  "error_invalid_duration": "Geçerli bir süre girmen lazım~ ⏱ Örnek: 10s, 10 saniye, 2m, 2 dakika, 1h, 1 saat :3",
+  "error_hierarchy": "Rol hiyerarşisinde senin rollerin benim üzerimde veya benimle eşit olduğu için seni gizli moda alamıyorum~ 😭",
+  "error_role_create": "Gizli rol oluşturulamadı~ 😵",
+  "error_role_set": "Roller ayarlanırken bir sorun çıktı~ 😢",
+  "success_activated": "Gizli mod aktif! Artık kanallardan gizlendin~ Discord durumunu \"Görünmez\" yapmayı unutma! ({duration} boyunca aktif uwu ✨)",
+  "error_restore_hierarchy": "Gizli mod süren bitti fakat rol sıralamam senin rollerini geri yüklemeye yetmiyor (Hiyerarşi hatası)! 😵",
+  "success_restored": "Gizli mod sona erdi~ roller geri yüklendi! >_<",
+  "error_restore_failed": "Gizli mod sona erdi fakat bilinmeyen bir hata yüzünden roller geri yüklenemedi~ uwu 😵",
+  "command_guide": "Kullanım: {prefix}adminstealth [süre]. Örnek: {prefix}adminstealth 10m. Kanallarınız süre boyunca görünmez olur ve bitince eski görünüm geri yüklenir."
+}

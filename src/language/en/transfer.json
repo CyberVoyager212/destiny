@@ -1,0 +1,15 @@
+{
+  "error_no_member": "**{user}**, please mention the person or enter their ID~",
+  "error_invalid_amount": "Enter a valid positive amount pls~",
+  "error_has_loan": "You cannot transfer while you have debt qwq~ Please pay it first.",
+  "error_insufficient_balance": "Insufficient balance~",
+  "success": "**{user}**, {emoji} **{amount}** transferred to **{target}**! Click ✅ to confirm, ❌ to cancel~",
+  "confirm": "Transfer successfully confirmed! 🎉",
+  "cancel": "Transfer cancelled qwq~",
+  "timeout": "⏱ Time's up, transfer not confirmed~",
+  "error_generic": "An error occurred qwq~ please try again.",
+  "btn_confirm": "Confirm ✅",
+  "btn_cancel": "Cancel ❌",
+  "command_description": "Transfers money to the specified user.",
+  "command_guide": "Usage: {prefix}transfer <member> <amount>. Example: {prefix}transfer @Alice 250 — sends 250 money to Alice."
+}

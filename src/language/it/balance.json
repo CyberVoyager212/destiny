@@ -1,0 +1,9 @@
+{
+  "command_description": "Mostra il saldo e il grado dell'utente.",
+  "title": "💰 **Informazioni sul saldo**",
+  "user_label": "📌 **Utente:** <@{userId}>",
+  "balance_label": "💳 **Saldo:** `{balance}` {emoji}",
+  "rank_label": "🏆 **Ordinamento:** `{position}`",
+  "error_generic": "Si è verificato un errore nel recupero del saldo~ Sii paziente e riprova :c",
+  "command_guide": "Esegui `{prefix}balance [@user]` per vedere il saldo tuo o di un altro utente."
+}

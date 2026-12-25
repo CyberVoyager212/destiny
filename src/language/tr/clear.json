@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "Lütfen geçerli bir sayı giriniz~",
+  "error_old_messages_confirm": "**{user}**, {count} mesaj 14 günden eski olduğu için topluca silinemiyor~\nTek tek silmek için \"onaylıyorum\", iptal için \"onaylamıyorum\" yazın.",
+  "timeout": "Zaman doldu, işlem iptal edildi~ :c",
+  "success_old_deleted": "{count} eski mesaj tek tek silindi~ ✨",
+  "cancelled": "İşlem iptal edildi~ :c",
+  "success": "Toplam {count} mesaj silindi~ ✨",
+  "error_generic": "**{user}**, bir hata oluştu~ tekrar deneyin :c",
+  "confirm_word": "onaylıyorum",
+  "cancel_word": "onaylamıyorum",
+  "command_description": "Belirtilen sayıda mesajı siler.",
+  "command_guide": "Kullanım: {prefix}clear <adet>. Örnek: {prefix}clear 10 — son 10 mesajı siler."
+}

@@ -1,0 +1,18 @@
+{
+  "success_vip": "👑 **[VIP]** | Unser geschätztes VIP-Mitglied **{user}**, Sie haben als Ihr besonderer Job **{job}** gearbeitet und hohe VIP-Einnahmen erhalten~ ✨👑\n> Gewonnener VIP-Betrag: **{amount}** {amountEmoji}\n> Ihr Gesamtguthaben: **{balance}** {balanceEmoji}",
+  "success_regular": "**{user}**, Sie haben als {job} gearbeitet und Ihr Verdienst wurde angegeben~ ✨\n> Betrag, den Sie erhalten: **{amount}** {amountEmoji}\n> Ihr Gesamtbetrag jetzt: **{balance}** {balanceEmoji}\n\n💡 *Wussten Sie, dass Sie durch die Arbeit als VIP-Mitglied das 2-3-fache Ihres Gehalts verdienen können?*",
+  "error_generic": "**{user}**, beim Bearbeiten von qwq~ ist ein Fehler aufgetreten\n> Fehler: `{error}`",
+  "job_software_developer": "Programmierer",
+  "job_cashier": "Kassierer",
+  "job_courier": "Bote",
+  "job_graphic_designer": "Grafiker",
+  "job_video_editor": "Video-Editor",
+  "job_tea_maker": "Teeladen",
+  "job_web_designer": "Webdesigner",
+  "job_animator": "Animator",
+  "job_intern": "Praktikant",
+  "job_surveyor": "Meinungsforscher",
+  "job_translator": "Übersetzer",
+  "command_guide": "Arbeite, um Geld zu verdienen. Beachte die Abklingzeit zwischen den Einsätzen. Beispiel: {prefix}work",
+  "command_description": "Arbeite, um Geld zu verdienen."
+}

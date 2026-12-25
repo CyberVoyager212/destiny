@@ -1,0 +1,15 @@
+{
+  "command_description": "与指定用户决斗",
+  "error_no_mention": "**请标记用户！**",
+  "error_invalid_user": "**请输入有效用户！**",
+  "error_bot": "**你不能与机器人决斗！**",
+  "error_self": "**你不能与自己决斗！**",
+  "error_game_active": "**请等待当前游戏‘{game}’结束！**",
+  "challenge_prompt": "**{opponent}，你接受这个挑战吗？**",
+  "challenge_declined": "**看起来 {opponent}不想玩！**",
+  "get_ready": "**做好准备，比赛随时可以开始！**",
+  "type_fast": "**快点！写“{word}”！**",
+  "no_winner": "**没有人获胜！**",
+  "winner": "**获胜者：{winner}！**",
+  "command_guide": "与指定用户决斗：{prefix}gunfight [@用户]，不填则随机匹配。"
+}

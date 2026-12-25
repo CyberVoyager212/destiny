@@ -1,0 +1,10 @@
+{
+  "command_description": "Envía la imagen del mapa de la ubicación especificada vía DM",
+  "error_no_location": "**{user}**, especifica una ubicación~ :c",
+  "loading_message": "⏳ | **{user}**, el mapa se está preparando ~ Se enviará por DM 📬",
+  "error_no_map": "**{user}**, no se recibió ningún mapa de esta ubicación~ :c",
+  "error_dm_closed": "**{user}**, hubo un error al recuperar el mapa~ :c\n> ¡Es posible que tu casilla de DM esté cerrada!",
+  "dm_map_message": "Mapa de **{location}** 🗺️",
+  "success_sent": "**{user}**, mapa enviado a tu DM~ 📬✨",
+  "command_guide": "Envía por MD una imagen de mapa del lugar indicado.\nEjemplo: {prefix}map Madrid"
+}

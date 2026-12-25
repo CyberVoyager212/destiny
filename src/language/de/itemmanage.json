@@ -1,0 +1,14 @@
+{
+  "command_description": "Fügt Artikel zum Inventar des Benutzers hinzu bzw. entfernt ihn daraus (Admin).",
+  "error_invalid_sub": "**{user}**, geben Sie einen gültigen Unterbefehl ein~\n📌 Verwendung:\n`add itemnet @user <name> <emoji> <value>`\n`Element@Benutzer <Name> löschen`",
+  "error_no_user": "**{user}**, Sie müssen einen Benutzer markieren~ :c",
+  "error_no_name": "**{user}**, Sie haben vergessen, den Namen des Artikels anzugeben~\nBeispiel: „add itemitem @user Diamonds 💎 1000“.",
+  "error_no_emoji": "**{user}**, füge das Emoji des Artikels hinzu~\nBeispiel: „add itemitem @user Diamonds 💎 1000“.",
+  "error_no_value": "**{user}**, geben Sie den korrekten Wert des Elements ein~\nBeispiel: „add itemitem @user Diamonds 💎 1000“.",
+  "success_added": "Neuer Artikel für **{username}** hinzugefügt!\n🆕 **Artikel:** {emoji} {name}\n💰 **Wert:** {value}",
+  "error_add": "**{user}**, beim Hinzufügen des Artikels ist ein Fehler aufgetreten~ :c",
+  "error_no_remove_name": "**{user}**, geben Sie an, welches Element Sie löschen möchten~\nBeispiel: „Element@Benutzer Elmas löschen“.",
+  "error_item_not_found": "**{user}**, ein Gegenstand mit dem Namen „{name}“ befindet sich nicht im Inventar von {username}~",
+  "success_removed": "Artikel erfolgreich aus **{username}**~ entfernt\n🗑️ **Gelöschtes Element:** {emoji} {name}",
+  "error_remove": "**{user}**, beim Löschen des Elements ist ein Fehler aufgetreten~ :c"
+}

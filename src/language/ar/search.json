@@ -1,0 +1,15 @@
+{
+  "command_description": "يقوم بالبحث في جوجل ويظهر النتائج.",
+  "error_no_query": "اكتب الكلمة التي تريد البحث عنها ~ :c",
+  "searching": "البحث عن `{query}'...",
+  "error_no_results": "لا توجد نتائج لـ `{query}`~ 😢",
+  "title": "نتائج البحث عن \"{query}\"",
+  "footer": "الصفحة {current}/{total}• بحث Google • {username}",
+  "quick_answer": "** الرد السريع **\n>{answer}",
+  "knowledge_graph": "**{title}** — {type}>{description}",
+  "button_prev": "◀ السابق",
+  "button_close": "✕ إغلاق",
+  "button_next": "التالي ◀",
+  "error_generic": "حدث خطأ أثناء البحث ~ :c",
+  "command_guide": "البحث في Google وعرض النتائج: {prefix}search <الكلمة>، مثلاً {prefix}search طقس."
+}

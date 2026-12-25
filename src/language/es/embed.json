@@ -1,0 +1,11 @@
+{
+  "command_description": "Crea un mensaje incrustado en el canal dado.",
+  "error_no_channel": "ℹ**{user}**, etiqueta el canal al que deseas enviar el mensaje para insertar~",
+  "question_title": "**{user}**, ingresa un título para la inserción. _(puedes escribir 'cancelar' para cancelar)_",
+  "question_description": "**{user}**, ingresa la descripción ahora. _(puedes escribir 'cancelar' para cancelar)_",
+  "info_cancelled": "Transacción cancelada~",
+  "success_sent": "**{user}**, ¡la inserción se envió correctamente al canal {channel}!",
+  "error_generic": "**{user}**, se produjo un error o se agotó el tiempo de espera de la operación~ Inténtelo de nuevo :c",
+  "embed_footer": "Creado por: {user}",
+  "command_guide": "Crea un mensaje embed en el canal indicado.\nEjemplo: {prefix}embed #channel"
+}

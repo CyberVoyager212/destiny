@@ -1,0 +1,9 @@
+{
+  "command_description": "Shows a user's balance.",
+  "title": "💰 **Balance Information**",
+  "user_label": "📌 **User:** <@{userId}>",
+  "balance_label": "💳 **Balance:** `{balance}` {emoji}",
+  "rank_label": "🏆 **Rank:** `{position}`",
+  "error_generic": "An error occurred while fetching balance~ Please be patient and try again :c",
+  "command_guide": "Usage: {prefix}balance [@user]. Example: {prefix}balance or {prefix}balance @Alice — shows your balance or the specified user's."
+}

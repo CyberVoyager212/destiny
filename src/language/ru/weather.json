@@ -1,0 +1,11 @@
+{
+  "command_description": "Показывает прогноз погоды на 7 дней.",
+  "error_no_city": "**{user}**, введите название города~ :c",
+  "error_city_notfound": "**{user}**, город \"{city}\" не найден~ :c",
+  "error_fetch": "**{user}**, возникла проблема с прогнозом погоды~ :c",
+  "embed_title": "{icon}{name}, {country}— Погода",
+  "current_weather": "**Текущий:** `{temp}°C` 💨 `{wind}км/ч {dir}`",
+  "forecast_title": "📅 Прогноз на 7 дней",
+  "embed_footer": "Запрошено: {requester}• Open-Meteo",
+  "command_guide": "Run `{prefix}weather <city>` to see a 7-day forecast."
+}

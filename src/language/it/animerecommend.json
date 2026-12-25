@@ -1,0 +1,21 @@
+{
+  "command_description": "Consiglia anime dal pool di server.",
+  "error_no_system": "Non esiste un sistema di raccomandazione degli anime già installato sul server! 😵",
+  "success_system_deleted": "Sistema di consigli sugli anime e pool eliminati con successo! ✨",
+  "setup_title": "⚙️ Configurazione del Sistema di Raccomandazione Anime",
+  "setup_description": "Non sono riuscito a trovare un canale anime impostato sul server. Vorresti che fosse creato un nuovo canale **🔥┃anime・raccomandazione** e che l'**anime {count}predefinito** fosse aggiunto al pool?",
+  "setup_button_yes": "Sì, installa",
+  "setup_button_no": "Annulla",
+  "setup_success_title": "Installazione riuscita!",
+  "setup_success_description": "Canale creato con successo: {channel}🎬 **Quantità {count}** è stata aggiunta al pool di server anime leggendari predefiniti! I membri possono aggiungerne di nuovi scrivendo al canale.",
+  "setup_error": "Si è verificato un errore durante la creazione del canale!",
+  "setup_cancelled": "Il processo di installazione è stato annullato.",
+  "setup_timeout": "Il tempo di installazione è scaduto.",
+  "error_empty_pool": "Non ci sono ancora anime in piscina! Aggiungi prima i nomi degli anime al canale <#{channelId}>.",
+  "error_all_watched": "**Wow!** Hai esaurito tutti gli anime nel pool di server~ Non ci sono più nuovi anime da mostrare! 😵",
+  "recommend_title": "🎬 | Ho un ottimo consiglio sull'anime per te!",
+  "recommend_description": "Il tuo anime fortunato di oggi: **{anime}** ✨",
+  "recommend_footer": "{botName}| Anime che non hai guardato in piscina: {remaining}",
+  "error_generic": "Si è verificato un errore tecnico durante il suggerimento~ 😢",
+  "command_guide": "Usa `{prefix}animerecommend [remove]` per ricevere un'anime casuale dal pool del server o rimuoverne uno."
+}

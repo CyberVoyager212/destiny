@@ -1,0 +1,7 @@
+{
+  "error_no_permission": "**{user}**, mir wurde die Berechtigung „Webhooks verwalten“ nicht erteilt :c",
+  "error_no_message": "**{user}**, bitte schreiben Sie die zu sendende Nachricht: `webhookat <message>` owo",
+  "error_create_webhook": "**{user}**, Webhook-Erstellung fehlgeschlagen qwq~\n> Fehler: `{error}`",
+  "success": "**{user}**, Nachricht anonym gesendet~",
+  "error_generic": "**{user}**, beim Senden der Webhook-Nachricht qwq~ ist ein Fehler aufgetreten\n> Fehler: `{error}`"
+}

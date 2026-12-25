@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}, this command can only be used in a server!",
+  "error_no_owner": "{user}, could not fetch the server owner.",
+  "embed_title": "Server Info — {guild}",
+  "field_id": "Server ID",
+  "field_owner": "Owner",
+  "field_members": "Members",
+  "field_created": "Created",
+  "field_roles": "Roles",
+  "field_boost": "Boosts",
+  "error_send_embed": "{user}, failed to send the info embed.",
+  "error_generic": "{user}, an error occurred: {error}",
+  "command_description": "Displays server basic information.",
+  "command_guide": "Usage: {prefix}serverinfo. Example: {prefix}serverinfo — shows member count, channel count and more."
+}

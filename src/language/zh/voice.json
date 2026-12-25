@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}，此机器人未安装语音模块。",
+  "status_active": "自动语音已在频道 **{channel}** 激活。",
+  "status_inactive": "自动语音当前未激活。",
+  "error_invalid_subcommand": "无效的子命令！用法：`voice <join|leave|status>`",
+  "error_not_in_voice": "您必须在语音频道中才能使用此命令！",
+  "success_join": "机器人已加入语音频道 **{channel}** 并将保持连接。",
+  "error_join": "无法加入语音频道。",
+  "success_leave": "机器人已离开语音频道。",
+  "error_leave": "无法离开语音频道。",
+  "error_generic": "发生错误：{error}",
+  "command_description": "持久语音频道加入系统。",
+  "command_guide": "语音频道管理：{prefix}voice <join|leave|status>，让机器人加入、离开语音频道或查看连接状态。"
+}

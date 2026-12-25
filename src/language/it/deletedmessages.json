@@ -1,0 +1,19 @@
+{
+  "command_description": "Mostra i messaggi eliminati di recente con l'ora in cui sono stati eliminati oppure puoi eliminare record specifici",
+  "error_guild_only": "Aa~ questo comando può essere utilizzato solo sui server, **{user}** :c",
+  "error_no_messages": "Hmm~ nessun messaggio eliminato trovato, **{user}**!",
+  "success_download": "Ecco tutti i messaggi eliminati, **{user}**~",
+  "error_no_permission": "Spiacenti, **{user}**, non sei autorizzato a utilizzare questo comando~",
+  "error_invalid_number": "Numero di messaggio non valido!",
+  "success_deleted_single": "Messaggio #{num}eliminato con successo!",
+  "error_user_not_found": "Nessun messaggio eliminato trovato per l'utente specificato.",
+  "success_deleted_user": "Il messaggio di **{username}** {count}è stato cancellato!",
+  "error_no_target": "Specifica un numero o un nome utente da eliminare! Utilizzo: elimina dmsgs <numero> o elimina dmsgs <utente>",
+  "page_header": "Ecco gli ultimi messaggi eliminati, **{user}**~ (Pagina {current}/{total}, Totale: {count})",
+  "usage_info": "💡 Utilizzo:\n• `delete dmsgs <numero>` - Elimina il messaggio\n• `delete dmsgs <user>` - Elimina tutti i messaggi dell'utente",
+  "button_first": "⏪ Primo",
+  "button_prev": "◀️ Precedente",
+  "button_next": "Avanti ▶️",
+  "button_last": "Ultimo ⏩",
+  "command_guide": "Usa `{prefix}deletedmessages` per vedere le eliminazioni recenti, `delete <user> [time]` per rimuovere i record o `download` per esportare."
+}

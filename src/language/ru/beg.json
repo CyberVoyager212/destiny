@@ -1,0 +1,7 @@
+{
+  "command_description": "Его используют для того, чтобы попросить о помощи.",
+  "success_vip": "👑 **[VIP]** | Наш щедрый филантроп **{user}** пожертвовал **{amount}** нашему уважаемому VIP-участнику! ✨👑\nВаш новый общий баланс: **{total}** {emoji}.",
+  "success_normal": "**{user}** пожертвовал вам **{amount}**!\nВсего у вас сейчас **{total}** {emoji}~",
+  "error_generic": "Во время процесса запроса возникла проблема~ Пожалуйста, попробуйте еще раз :c",
+  "command_guide": "Run `{prefix}beg` to ask for money and receive a small random reward."
+}

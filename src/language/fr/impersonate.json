@@ -1,0 +1,7 @@
+{
+  "command_description": "Envoie un message au nom de l'utilisateur spécifié",
+  "error_no_user": "**{user}**, veuillez identifier l'utilisateur pour qu'il se fasse passer pour ! >>///<",
+  "error_no_message": "**{user}**, on dirait que tu as oublié d'écrire le message~ qwq",
+  "error_generic": "Huuu~ une erreur s'est produite **{user}** :c Veuillez réessayer !",
+  "command_guide": "Envoie un message au nom de l'utilisateur indiqué.\nExemple : {prefix}impersonate @user Texte du message"
+}

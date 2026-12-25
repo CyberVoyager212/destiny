@@ -1,0 +1,14 @@
+{
+  "command_description": "Shows real-time clocks from cities around the world.",
+  "embed_title": "World Times 🌍",
+  "embed_footer": "Requested by {requester}",
+  "error_fetch": "Oyy~ **{user}**, an error occurred while fetching world times :c Please try again!",
+  "city_istanbul": "🇹🇷 Istanbul",
+  "city_newyork": "🇺🇸 New York",
+  "city_london": "🇬🇧 London",
+  "city_tokyo": "🇯🇵 Tokyo",
+  "city_sydney": "🇦🇺 Sydney",
+  "city_berlin": "🇩🇪 Berlin",
+  "city_saopaulo": "🇧🇷Sao Paulo",
+  "command_guide": "Usage: {prefix}worldtime. Example: {prefix}worldtime — lists current times in various cities."
+}

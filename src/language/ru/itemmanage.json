@@ -1,0 +1,14 @@
+{
+  "command_description": "Добавляет/удаляет предметы в инвентарь пользователя (Администратор)",
+  "error_invalid_sub": "**{user}**, введите правильную подкоманду~\n📌Использование:\n`add itemnet @user <имя> <эмоджи> <значение>`\n`удалить элемент@пользователь <имя>`",
+  "error_no_user": "**{user}**, вы должны отметить пользователя~ :c",
+  "error_no_name": "**{user}**, ты забыл написать название предмета~\nПример: `add itemitem @user Diamonds 💎 1000`",
+  "error_no_emoji": "**{user}**, добавьте смайлик предмета~\nПример: `add itemitem @user Diamonds 💎 1000`",
+  "error_no_value": "**{user}**, введите правильное значение предмета~\nПример: `add itemitem @user Diamonds 💎 1000`",
+  "success_added": "Добавлен новый предмет для **{username}**!\n🆕 **Предмет:** {emoji} {name}\n💰 **Значение:** {value}",
+  "error_add": "**{user}**, что-то пошло не так при добавлении предмета~ :c",
+  "error_no_remove_name": "**{user}**, укажите, какой элемент вы хотите удалить~\nПример: `delete item@user Elmas`",
+  "error_item_not_found": "**{user}**, предмета с именем `{name}` нет в инвентаре {username}~",
+  "success_removed": "Элемент успешно удален из **{username}**~\n🗑️ **Удаленный элемент:** {emoji} {name}",
+  "error_remove": "**{user}**, при удалении элемента произошла ошибка~ :c"
+}

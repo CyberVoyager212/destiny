@@ -1,0 +1,8 @@
+{
+  "command_description": "Expulse massivement les utilisateurs spécifiés du serveur",
+  "error_no_permission": "Auw~ Je n'ai pas non plus l'autorisation **Rejeter les membres**... Je ne peux pas le faire, peu importe mes efforts :c",
+  "error_no_users": "**{user}**, si tu ne me dis pas qui je dois jeter, je me contenterai de regarder... :<",
+  "success_message": "**{user}**, transaction terminée !\n👢 **Lancé avec succès :** {success} personnes\n{error_emoji} **Ceux qui ont échoué :** {failed} personne ~ Je pense qu'ils se sont avérés un peu grincheux :c",
+  "kick_reason": "Élimination massive - Autorisée : {moderator}",
+  "command_guide": "Expulse plusieurs utilisateurs en une fois. Mentionnez tous les utilisateurs à expulser.\nExemple : {prefix}masskick @user1 @user2"
+}

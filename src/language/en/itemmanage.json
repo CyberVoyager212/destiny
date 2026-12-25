@@ -1,0 +1,14 @@
+{
+  "command_description": "Adds/removes items from user's inventory (Admin)",
+  "error_invalid_sub": "**{user}**, enter a valid subcommand~\n📌 Usage:\n`itemmanage add @user <name> <emoji> <value>`\n`itemmanage remove @user <name>`",
+  "error_no_user": "**{user}**, you need to mention a user~ :c",
+  "error_no_name": "**{user}**, you forgot to write the item name~\nExample: `itemmanage add @user Diamond 💎 1000`",
+  "error_no_emoji": "**{user}**, add the item emoji too~\nExample: `itemmanage add @user Diamond 💎 1000`",
+  "error_no_value": "**{user}**, enter the item value correctly~\nExample: `itemmanage add @user Diamond 💎 1000`",
+  "success_added": "**{username}** got a new item!\n🆕 **Item:** {emoji} {name}\n💰 **Value:** {value}",
+  "error_add": "**{user}**, something went wrong while adding the item~ :c",
+  "error_no_remove_name": "**{user}**, specify which item you want to remove~\nExample: `itemmanage remove @user Diamond`",
+  "error_item_not_found": "**{user}**, there's no item named `{name}` in {username}'s inventory~",
+  "success_removed": "**{username}** had an item successfully removed~\n🗑️ **Removed Item:** {emoji} {name}",
+  "error_remove": "**{user}**, an error occurred while removing the item~ :c"
+}

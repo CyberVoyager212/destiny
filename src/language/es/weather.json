@@ -1,0 +1,11 @@
+{
+  "command_description": "Muestra el pronóstico del tiempo de 7 días.",
+  "error_no_city": "**{user}**, ingresa el nombre de una ciudad~ :c",
+  "error_city_notfound": "**{user}**, ciudad \"{city}\" no encontrada~ :c",
+  "error_fetch": "**{user}**, hubo un problema al obtener el pronóstico del tiempo~ :c",
+  "embed_title": "{icon}{name}, {country}— El tiempo",
+  "current_weather": "**Actual:** `{temp}°C` 💨 `{wind}km/h {dir}`",
+  "forecast_title": "📅 Pronóstico de 7 días",
+  "embed_footer": "Solicitado por: {requester}• Open-Meteo",
+  "command_guide": "Muestra el pronóstico del tiempo a 7 días para la ciudad indicada.\nEjemplo: {prefix}weather Madrid"
+}

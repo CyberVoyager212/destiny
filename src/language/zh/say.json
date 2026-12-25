@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**，请写一条消息~不能发送空消息:c",
+  "success": "**{user}**，您的消息已成功发送！ ✨",
+  "error_generic": "**{user}**，呃！发送消息时出现问题~重试:c",
+  "command_description": "向服务器广播指定消息。",
+  "command_guide": "让机器人代发消息：{prefix}say <消息>，例如 {prefix}say 服务器十分钟后维护。"
+}

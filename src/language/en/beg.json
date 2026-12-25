@@ -1,0 +1,7 @@
+{
+  "command_description": "Beg for money to earn a random amount.",
+  "success_vip": "👑 **[VIP]** | Our generous benefactor **{user}** donated **{amount}** to you, valued VIP member! ✨👑\nYour new total balance: **{total}** {emoji}",
+  "success_normal": "**{user}** donated **{amount}** to you!\nYou now have **{total}** {emoji} in total~",
+  "error_generic": "A problem occurred during beg~ Please try again :c",
+  "command_guide": "Usage: {prefix}beg. Example: {prefix}beg — you beg and receive a random amount of money."
+}

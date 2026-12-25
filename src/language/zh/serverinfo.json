@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}，此命令只能在服务器中使用！",
+  "error_no_owner": "{user}，无法获取服务器所有者。",
+  "embed_title": "服务器信息 — {guild}",
+  "field_id": "服务器 ID",
+  "field_owner": "所有者",
+  "field_members": "成员",
+  "field_created": "创建时间",
+  "field_roles": "角色",
+  "field_boost": "助推",
+  "error_send_embed": "{user}，发送信息卡片失败。",
+  "error_generic": "{user}，发生错误：{error}",
+  "command_description": "显示服务器基本信息。",
+  "command_guide": "查看服务器基本信息：{prefix}serverinfo。"
+}

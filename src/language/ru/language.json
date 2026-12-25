@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 Настройки языка",
+  "embed_description": "Выберите предпочитаемый язык для взаимодействия с ботом. Команды останутся на английском, но ответы будут на выбранном вами языке.",
+  "embed_footer": "Ваш выбор сохраняется навсегда",
+  "current_language": "Текущий язык",
+  "select_placeholder": "Выберите язык...",
+  "success_changed": "Язык успешно изменён на **{language}**!",
+  "preview_title": "Предпросмотр",
+  "preview_message": "Здравствуйте! Так будут выглядеть сообщения на {language}.",
+  "command_description": "Change bot language.",
+  "command_guide": "Run `{prefix}language` to pick and save your preferred language for bot replies."
+}

@@ -1,0 +1,19 @@
+{
+  "command_description": "Он устанавливает систему ролевых игр с эмодзи.",
+  "error_usage": "Использование: `setup buttonrole @role ; смайлики; @ роль2; эмодзи` или `кнопка удаления`",
+  "error_min_pairs": "У вас должна быть хотя бы одна роль и смайлик!",
+  "error_role_not_found": "Роль не найдена: {role}",
+  "error_no_pairs": "Действительных совпадений ролей и смайликов не найдено.",
+  "error_not_setup": "Он еще не установлен.",
+  "menu_title": "🎭 Меню выбора роли",
+  "menu_description": "Вы можете получить нужные роли, нажав кнопки ниже.\n\n{pairs}",
+  "success_setup": "Ролевая система кнопок установлена!",
+  "success_removed": "Сообщение о роли кнопки было удалено.",
+  "usage_setup": "setup",
+  "usage_remove": "remove",
+  "usage_role": "@role",
+  "usage_emoji": "emoji",
+  "usage_role2": "@role2",
+  "usage_emoji2": "emoji",
+  "command_guide": "Set up `{prefix}buttonrole setup @role ; emoji ; @role2 ; emoji2`; use `{prefix}buttonrole remove` to delete it."
+}

@@ -1,0 +1,19 @@
+{
+  "command_description": "Shows recently deleted messages or manages records.",
+  "error_guild_only": "Oops~ this command can only be used in servers, **{user}** :c",
+  "error_no_messages": "Hmm~ no deleted messages found, **{user}**!",
+  "success_download": "Here are all deleted messages, **{user}**~",
+  "error_no_permission": "Sorry, **{user}**, you don't have permission to use this command~",
+  "error_invalid_number": "Invalid message number!",
+  "success_deleted_single": "Message #{num} successfully deleted!",
+  "error_user_not_found": "No deleted messages found for the specified user",
+  "success_deleted_user": "{count} messages from **{username}** deleted!",
+  "error_no_target": "Specify a number or username to delete! Usage: dmsgs delete <number> or dmsgs delete <user>",
+  "page_header": "Here are the recent deleted messages, **{user}**~ (Page {current}/{total}, Total: {count})",
+  "usage_info": "💡 Usage:\n• `dmsgs delete <number>` - Delete message\n• `dmsgs delete <user>` - Delete all messages from user",
+  "button_first": "⏪ First",
+  "button_prev": "◀️ Previous",
+  "button_next": "Next ▶️",
+  "button_last": "Last ⏩",
+  "command_guide": "Usage: {prefix}deletedmessages or {prefix}dmsgs delete <user> [time] / {prefix}dmsgs download. Example: {prefix}deletedmessages — lists deleted messages with deletion times."
+}

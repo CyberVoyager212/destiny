@@ -1,0 +1,14 @@
+{
+  "command_description": "يظهر الأوقات الحالية لمدن مختلفة",
+  "embed_title": "التوقيت العالمي 🌍",
+  "embed_footer": "المطلوب بواسطة: {requester}",
+  "error_fetch": "عفوًا~ **{user}**، حدث خطأ أثناء استرداد التوقيت العالمي :c يرجى المحاولة مرة أخرى!",
+  "city_istanbul": "🇹🇷 اسطنبول",
+  "city_newyork": "🇺🇸 نيويورك",
+  "city_london": "🇬🇧 لندن",
+  "city_tokyo": "🇯🇵 طوكيو",
+  "city_sydney": "🇦🇺 سيدني",
+  "city_berlin": "🇩🇪 برلين",
+  "city_saopaulo": "🇧🇷ساو باولو",
+  "command_guide": "عرض ساعات العالم الحية من مدن مختلفة: {prefix}worldtime."
+}

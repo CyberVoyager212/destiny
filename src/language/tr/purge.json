@@ -1,0 +1,10 @@
+{
+  "error_no_args": "**{user}**, lütfen silinecek kullanıcıyı veya kelimeyi gir! Örnek: `purge @user ; #kanal` veya `purge kelime ; all`",
+  "error_empty_search": "**{user}**, arama terimi boş olamaz~ :c",
+  "error_no_messages": "**{user}**, silinecek uygun mesaj bulunamadı~ belki çok eski veya zaten temizlenmişler :c",
+  "success": "**{user}**, başarıyla toplam **{count}** mesaj temizlendi! ✨",
+  "error_channels": "Bazı kanallarda silme sırasında hata oluştu: {channels}. Bunları manuel kontrol et lütfen~",
+  "error_generic": "**{user}**, uf! Bir sorun çıktı ve işlem tamamlanamadı... lütfen sonra tekrar dene~ :c",
+  "command_description": "Kullanıcı veya anahtar kelimeye göre toplu mesaj siler.",
+  "command_guide": "Kullanım: {prefix}purge <@kullanıcı|kelime> [#kanal|all]. Örnek: {prefix}purge @spam all — kullanıcının tüm sunucudaki mesajlarını siler."
+}

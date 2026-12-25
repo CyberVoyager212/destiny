@@ -1,0 +1,14 @@
+{
+  "command_description": "Получайте ежедневные или еженедельные вознаграждения",
+  "error_invalid_subcommand": "Выберите подкоманду: «ежедневно» или «еженедельно».",
+  "weekly_cooldown": "Вы заработали еженедельную награду~ Осталось: **{days}г {hours}с {mins}мин** 😴",
+  "daily_cooldown": "Вы получили ежедневную награду~ Осталось: **{hours}с {mins}мин {secs}сек** 😴",
+  "weekly_vip_message": "👑 **[VIP]** | Ваш еженедельный кредит готов, **{user}**~ 👑✨\n> Вы получаете: **{gained}** {emoji}\n> Всего: **{total}** {total_emoji}{streak}",
+  "weekly_message": "**{user}**, ваш недельный кредит готов~ ✨\n> Вы получаете: **{gained}** {emoji}\n> Всего: **{total}** {total_emoji}{streak}",
+  "daily_vip_message": "👑 **[VIP]** | Ваша ежедневная награда готова, **{user}**~ 🌟✨\n👑 Вы получаете: `{base}` + 🎁 VIP-бонус: `{bonus}`\n💼 Ваш новый баланс: `{total}` {emoji}\n{streak}",
+  "daily_message": "Ваша ежедневная награда готова, **{user}**~ 💖\n{emoji} Вы получаете: `{base}` + 🎁 Бонус: `{bonus}`\n💼 Итого: `{total}` {total_emoji}\n{streak}",
+  "streak_weekly": "🔥 **Еженедельная серия:** `{streak}`. неделя! (Бонус: +{bonus})",
+  "streak_daily": "🔥 **Продолжение серии:** день `{streak}`!",
+  "streak_new": "✨Вы начали новую серию!",
+  "command_guide": "Run `{prefix}reward <daily|weekly>` to claim your daily or weekly money bonus."
+}

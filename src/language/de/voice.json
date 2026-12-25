@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, das Sprachmodul ist auf diesem Bot nicht installiert.",
+  "status_active": "Auto-VC ist im Kanal **{channel}** aktiv.",
+  "status_inactive": "Auto-VC ist derzeit inaktiv.",
+  "error_invalid_subcommand": "Ungültiger Unterbefehl! Nutzung: `voice <join|leave|status>`",
+  "error_not_in_voice": "Du musst in einem Sprachkanal sein, um diesen Befehl zu nutzen!",
+  "success_join": "Bot ist dem Sprachkanal **{channel}** beigetreten und bleibt verbunden.",
+  "error_join": "Sprachkanal konnte nicht betreten werden.",
+  "success_leave": "Bot hat den Sprachkanal verlassen.",
+  "error_leave": "Sprachkanal konnte nicht verlassen werden.",
+  "error_generic": "Ein Fehler ist aufgetreten: {error}",
+  "command_guide": "Verwaltet den persistenten VC-Beitritt: join verbindet den Bot mit dem Sprachkanal, leave trennt, status zeigt den Zustand.\nBeispiel: {prefix}voice join",
+  "command_description": "Persistentes Sprachkanal-Beitrittsystem."
+}

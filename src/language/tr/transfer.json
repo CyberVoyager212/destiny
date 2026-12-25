@@ -1,0 +1,15 @@
+{
+  "error_no_member": "**{user}**, lütfen kişiyi etiketleyin veya ID'sini girin~",
+  "error_invalid_amount": "Geçerli pozitif bir miktar girin pls~",
+  "error_has_loan": "Borcunuz varken transfer yapamazsınız qwq~ Önce ödeyin lütfen.",
+  "error_insufficient_balance": "Bakiye yetersiz~",
+  "success": "**{user}**, {emoji} **{amount}** miktarı **{target}**'ye transfer edildi! Onaylamak için ✅, iptal için ❌ butonuna tıkla~",
+  "confirm": "Transfer başarıyla onaylandı! 🎉",
+  "cancel": "Transfer iptal edildi qwq~",
+  "timeout": "⏱ Süre doldu, transfer işlemi onaylanmadı~",
+  "error_generic": "Bir hata oluştu qwq~ lütfen tekrar dene.",
+  "btn_confirm": "Onayla ✅",
+  "btn_cancel": "İptal et ❌",
+  "command_description": "Belirtilen kullanıcıya para transferi yapar.",
+  "command_guide": "Kullanım: {prefix}transfer <üye> <miktar>. Örnek: {prefix}transfer @Ahmet 250 — Ahmet'e 250 para gönderir."
+}

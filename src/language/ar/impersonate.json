@@ -1,0 +1,7 @@
+{
+  "command_description": "يرسل رسالة نيابة عن المستخدم المحدد",
+  "error_no_user": "**{user}**، يرجى الإشارة إلى المستخدم لتمثيله! >>///<",
+  "error_no_message": "**{user}**، يبدو أنك نسيت كتابة الرسالة~ qwq",
+  "error_generic": "Huuu~ حدث خطأ **{user}** :c يرجى المحاولة مرة أخرى!",
+  "command_guide": "التحدث باسم مستخدم محدد: {prefix}impersonate @مستخدم <الرسالة>."
+}

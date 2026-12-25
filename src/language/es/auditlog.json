@@ -1,0 +1,18 @@
+{
+  "command_description": "Enumera las últimas 50 pistas de auditoría",
+  "error_guild_only": "Vaya ~ **{user}**, este comando solo se puede usar en servidores 😵",
+  "error_no_logs": "Hmm~ **{user}**, registro de auditoría no encontrado :c",
+  "error_fetch": "Vaya ~ Hubo un error al acceder al registro de auditoría, **{user}** 😵",
+  "embed_title": "📋 Registros de auditoría {guild}",
+  "embed_footer": "Página {current}/{total}",
+  "button_back": "⬅️ Volver",
+  "button_next": "➡️ Siguiente",
+  "button_close": "Cerrar",
+  "log_user": "**👤 Usuario:** {user}",
+  "log_action": "**⚡ Acción:** {action}",
+  "log_target": "**🎯 Objetivo:** {target}",
+  "log_reason": "**📝 Motivo:** {reason}",
+  "reason_none": "Razón no indicada",
+  "embed_expires": "⏱️ El menú expira: {timestamp}",
+  "command_guide": "Muestra las últimas 50 entradas del registro de auditoría del servidor. Ejemplo: {prefix}auditlog"
+}

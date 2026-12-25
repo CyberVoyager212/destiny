@@ -1,0 +1,14 @@
+{
+  "command_description": "Shows your remaining AI token rights.",
+  "embed_title": "AI Token Status",
+  "embed_tokens": "Current Tokens",
+  "embed_max_tokens": "Max Capacity",
+  "embed_minute_usage": "Per Minute Usage",
+  "embed_daily_usage": "Daily Usage",
+  "embed_vip": "👑 **VIP Member:** Premium high limits and fast refresh active!",
+  "embed_normal": "💡 **Regular Member:** Standard token limits applied. Upgrade to VIP for higher limits!",
+  "embed_menu_delete": "This menu will automatically close <t:{timestamp}:R>.",
+  "field_next_token": "Next Token In",
+  "field_full_capacity": "⚡ Full Capacity!",
+  "command_guide": "Usage: {prefix}ai. Example: {prefix}ai — displays your remaining AI token quota and refresh time."
+}

@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}, эту команду можно использовать только на сервере!",
+  "error_no_owner": "{user}, не удалось получить владельца сервера.",
+  "embed_title": "Информация о сервере — {guild}",
+  "field_id": "ID сервера",
+  "field_owner": "Владелец",
+  "field_members": "Участники",
+  "field_created": "Создан",
+  "field_roles": "Роли",
+  "field_boost": "Бусты",
+  "error_send_embed": "{user}, не удалось отправить карточку информации.",
+  "error_generic": "{user}, произошла ошибка: {error}",
+  "command_description": "Server information.",
+  "command_guide": "Run `{prefix}serverinfo` to display basic info about the server."
+}

@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}، لا يمكن استخدام هذا الأمر إلا في خادم!",
+  "error_no_owner": "{user}، تعذر جلب مالك الخادم.",
+  "embed_title": "معلومات الخادم — {guild}",
+  "field_id": "معرف الخادم",
+  "field_owner": "المالك",
+  "field_members": "الأعضاء",
+  "field_created": "تاريخ الإنشاء",
+  "field_roles": "الرتب",
+  "field_boost": "التعزيزات",
+  "error_send_embed": "{user}، تعذر إرسال بطاقة المعلومات.",
+  "error_generic": "{user}، حدث خطأ: {error}",
+  "command_description": "عرض المعلومات الأساسية للسيرفر.",
+  "command_guide": "عرض المعلومات الأساسية للسيرفر: {prefix}serverinfo."
+}

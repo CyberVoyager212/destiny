@@ -1,0 +1,12 @@
+{
+  "command_description": "Envoie le lien d'invitation du bot.",
+  "dm_title": "{botName}- Lien d'invitation",
+  "dm_description": "**🎉 Invitez le bot sur votre serveur !**\n\nVous pouvez ajouter le bot à votre propre serveur en cliquant sur le bouton ci-dessous.\n\n🔗 **[Lien d'invitation]({link})**\n\n✨ Sera ajouté avec toutes les autorisations !",
+  "dm_footer": "Merci! ❤️",
+  "success_sent": "**{user}**, lien d'invitation envoyé à votre DM !",
+  "error_dm_closed_title": "DM désactivé",
+  "error_dm_closed_description": "**{username}**, je ne peux pas vous envoyer de message !\n\n⚙️ **Solution :** Activez les DM à partir des paramètres du serveur :\n> Serveur → Paramètres de confidentialité → \"Autoriser les messages directs des membres du serveur\" ✅",
+  "error_generic_title": "Une erreur s'est produite",
+  "error_generic_description": "⚠️ Une erreur est survenue lors de l'envoi du lien d'invitation !\n\nVeuillez réessayer plus tard.",
+  "command_guide": "Envoie le lien d'invitation du bot. Exemple : {prefix}botinvite"
+}

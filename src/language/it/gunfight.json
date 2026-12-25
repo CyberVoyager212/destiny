@@ -1,0 +1,15 @@
+{
+  "command_description": "Duella con l'utente specificato",
+  "error_no_mention": "**Tagga un utente!**",
+  "error_invalid_user": "**Inserisci un utente valido!**",
+  "error_bot": "**Non puoi duellare con i robot!**",
+  "error_self": "**Non puoi duellare da solo!**",
+  "error_game_active": "**Attendere il completamento del gioco corrente `{game}`!**",
+  "challenge_prompt": "**{opponent}, accetti questa sfida?**",
+  "challenge_declined": "**Sembra che {opponent}non voglia giocare!**",
+  "get_ready": "**Preparati, il gioco può iniziare in qualsiasi momento!**",
+  "type_fast": "**SII VELOCE! SCRIVI `{word}`!**",
+  "no_winner": "**Nessuno ha vinto!**",
+  "winner": "**Vincitore: {winner}!**",
+  "command_guide": "Esegui `{prefix}gunfight [@user]` per sfidare qualcuno a un duello."
+}

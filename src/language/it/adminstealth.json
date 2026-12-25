@@ -1,0 +1,12 @@
+{
+  "command_description": "Mette l'amministratore in modalità invisibile, rende i canali invisibili e ripristina i ruoli originali dopo la durata specificata.",
+  "error_invalid_duration": "Devi inserire una durata valida~ ⏱ Esempio: 10s, 10 secondi, 2m, 2 minuti, 1h, 1 ora :3",
+  "error_hierarchy": "Non posso metterti in modalità invisibile perché i tuoi ruoli sono superiori o uguali ai miei nella gerarchia~ 😭",
+  "error_role_create": "Impossibile creare il ruolo invisibile~ 😵",
+  "error_role_set": "Si è verificato un problema durante l'impostazione dei ruoli~ 😢",
+  "success_activated": "Modalità invisibile attiva! Ora sei nascosto dai canali~ Non dimenticare di impostare il tuo stato Discord su \"Invisibile\"! (attivo per {duration} uwu ✨)",
+  "error_restore_hierarchy": "La tua durata invisibile è terminata ma il mio rango di ruolo non è sufficiente per ripristinare i tuoi ruoli (Errore di gerarchia)! 😵",
+  "success_restored": "Modalità invisibile terminata~ ruoli ripristinati! >_<",
+  "error_restore_failed": "La modalità invisibile è terminata ma i ruoli non hanno potuto essere ripristinati a causa di un errore sconosciuto~ uwu 😵",
+  "command_guide": "Esegui `{prefix}adminstealth [duration]` per nascondere i canali e ripristinare i ruoli automaticamente allo scadere del tempo."
+}

@@ -1,0 +1,10 @@
+{
+  "command_description": "Sunucuya özel bir emoji ekler.",
+  "error_no_emoji": "Lütfen eklemek istediğin emojiyi veya emoji linkini gir!",
+  "error_no_name": "Lütfen linkin yanına bir emoji ismi belirtin!\n**Örnek:** `addemoji <link> isim`",
+  "error_invalid": "Geçersiz bir emoji veya link girdiniz!",
+  "success_title": "Emoji Eklendi!",
+  "success_description": "Emoji başarıyla sunucuya eklendi!\n**Adı:** {name}\n[Önizleme]({link})",
+  "error_failed": "Emoji eklenirken bir hata oluştu! Slotlar dolu olabilir, link geçersiz olabilir ya da dosya boyutu çok büyüktür. 😵",
+  "command_guide": "Kullanım: {prefix}addemoji <emoji veya bağlantı> [isim]. Örnek: {prefix}addemoji 😀 emoji_adı. Emoji doğrudan veya görsel bağlantısıyla verilebilir."
+}

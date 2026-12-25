@@ -1,0 +1,18 @@
+{
+  "command_description": "Prendi in prestito, paga o visualizza lo stato attuale del debito.",
+  "borrow_invalid_amount": "Inserisci un importo valido~ 😖",
+  "borrow_existing_loan": "Salda il tuo debito attuale e sottoscrivine uno nuovo~ 😵",
+  "borrow_max_exceeded": "Massimo che puoi ritirare: **{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** trasferito sull'account {emoji}✨\nPunteggio di credito: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** Aggiunto {emoji}✨\nIl tuo punteggio di credito: **{credit}** 💖",
+  "pay_invalid_amount": "Inserisci un importo di pagamento valido~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | Al momento non hai debiti 😎",
+  "pay_no_loan_normal": "Non hai debiti 😎",
+  "pay_insufficient_funds": "Non hai abbastanza soldi 😖",
+  "pay_complete": "Hai saldato per intero il tuo debito! ✨ Il tuo punteggio di credito: **{credit}** 💖",
+  "pay_partial": "**{paid}** pagato 💪\nDebito residuo: **{remaining}** {emoji}Credito: **{credit}** 💖",
+  "status_no_loan": "Al momento sei senza debiti~ Credito: **{credit}** 💎",
+  "status_info": "💸 **Debito corrente:** {amount}{emoji}📅 **Quando ricevuto:** {time}📊 **Il tuo punteggio di credito:** {credit}",
+  "error_invalid_subcommand": "Sottocomandi: `borrow`, `pay`, `status`",
+  "command_guide": "Usa `{prefix}loan borrow <importo>`, `{prefix}loan pay <importo>` o `{prefix}loan status` per gestire il tuo prestito."
+}

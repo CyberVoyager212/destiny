@@ -1,0 +1,17 @@
+{
+  "command_description": "管理员：用户资金管理",
+  "error_no_user": "标签用户~",
+  "error_invalid_amount": "输入有效金额~",
+  "error_generic": "处理资金时出现错误~",
+  "success_add": "添加了 **{amount}** {emoji} 至 **{user}** ✨",
+  "success_remove": "从 **{user}** 中删除了 **{amount}** {emoji} ✨",
+  "success_set": "**{user}** 余额设置为 **{amount}** {emoji} ✨",
+  "resetting_all": "所有余额正在重置... ⏱",
+  "reset_all_title": "所有金币重置！",
+  "reset_all_description": "**{count}** 用户余额已重置 ✨",
+  "reset_user_title": "余额重置",
+  "reset_user_field": "用户",
+  "reset_balance_field": "新百伦",
+  "error_invalid_subcommand": "有效子命令：`add`、`remove`、`set`、`reset`",
+  "command_guide": "管理员调整用户余额：{prefix}money <add|remove|set|reset> @用户 [金额]，例如 {prefix}money add @用户 1000。"
+}

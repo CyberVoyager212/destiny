@@ -1,0 +1,12 @@
+{
+  "command_description": "Zeigt die Bestenliste nach Geld an",
+  "loading_message": "**{user}**, die Bestenliste wird vorbereitet~ bitte haben Sie etwas Geduld >w<",
+  "error_no_members": "**{user}**, ich konnte hier keine Mitglieder finden... Ich fühle mich so einsam :c",
+  "error_no_data": "**{user}**, konnte niemanden zum Ranking finden... schätze, jeder ist arm, qwq",
+  "error_generic": "Autsch~ da ist etwas schiefgelaufen **{user}**... Ich glaube, du hast das System zu stark beansprucht :c",
+  "success_message": "Hier ist die Liste der reichsten Menschen, **{user}**~ lass deine Augen strahlen ✨",
+  "embed_title": "🏆 {guild} | Bestenliste",
+  "embed_footer": "Insgesamt {count} Benutzer aufgelistet.",
+  "unknown_user": "Unbekannter Benutzer",
+  "command_guide": "Zeigt die Geld-Rangliste der Servermitglieder. Beispiel: {prefix}leaderboard"
+}

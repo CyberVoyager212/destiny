@@ -1,0 +1,19 @@
+{
+  "usage": "Кулланым: `privatevoice <создать|удалить|прослушивать|настроить> [имя концентратора] [имя категории]`",
+  "invalid_subcommand": "❌ Неверная подкоманда!Используйте «создать», «удалить», «прослушать» или «настроить».",
+  "default_hub_name": "Частный голос",
+  "default_category_name": "Частные голосовые каналы",
+  "reason_category": "Создание категории частного голоса",
+  "hub_exists": "❌ Хаб-канал с таким названием уже существует!",
+  "reason_hub": "Создание частного канала голосового концентратора",
+  "setup_embed_title": "🎙️ Установлена ​​система приватной голосовой связи.",
+  "setup_embed_desc": "Категория: **{category}**\nКонцентрационный канал: **{hub}**\n\nКогда пользователи присоединяются к хабу, автоматически создается частный канал.",
+  "create_success": "✅ Создан частный голосовой хаб: {channel}",
+  "no_hub_to_delete": "❌ Не найден хаб-канал, который можно удалить.",
+  "reason_delete": "Удаление частного голосового концентратора",
+  "delete_success": "✅ Частная голосовая система и хаб-канал удалены.",
+  "listen_not_found": "❌ Голосовой канал с таким именем или идентификатором не найден.",
+  "listen_success": "✅ Частный голосовой концентратор настроен на {channel}!",
+  "command_description": "Private voice channels.",
+  "command_guide": "Use `{prefix}privatevoice <create|delete|listen|setup> [hub-name] [category-name]` — e.g. `{prefix}privatevoice setup` creates the join-to-create hub."
+}

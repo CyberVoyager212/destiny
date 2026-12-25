@@ -1,0 +1,11 @@
+{
+  "command_description": "Bot API ve istemci gecikmesini ölçer.",
+  "loading_message": "**{user}**, ping ölçülüyor... bana göre biraz yavaş ol :c",
+  "embed_title": "Pong!",
+  "embed_description": "**{user}**, bak işte bu kadar hızlı!",
+  "api_latency": "API Gecikme",
+  "client_latency": "İstemci Gecikme",
+  "footer": "İsteyen: {user}",
+  "error_generic": "**{user}**, ping ölçülemiyor~ 😢 Lütfen biraz sabırlı ol!",
+  "command_guide": "Kullanım: {prefix}ping. Örnek: {prefix}ping — botun API ve istemci ping değerlerini gösterir."
+}

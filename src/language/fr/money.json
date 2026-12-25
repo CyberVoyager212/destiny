@@ -1,0 +1,17 @@
+{
+  "command_description": "Administrateur : gestion de l'argent des utilisateurs",
+  "error_no_user": "Marquer l'utilisateur ~",
+  "error_invalid_amount": "Entrez un montant valide~",
+  "error_generic": "Une erreur s'est produite lors du traitement de l'argent~",
+  "success_add": "Ajout de **{amount}** {emoji} à **{user}** ✨",
+  "success_remove": "**{amount}** {emoji} supprimé de **{user}** ✨",
+  "success_set": "**{user}** solde réglé sur **{amount}** {emoji} ✨",
+  "resetting_all": "Tous les soldes sont réinitialisés... ⏱",
+  "reset_all_title": "Toutes les pièces sont réinitialisées !",
+  "reset_all_description": "**{count}** le solde de l'utilisateur a été réinitialisé ✨",
+  "reset_user_title": "Réinitialisation du solde",
+  "reset_user_field": "Utilisateur",
+  "reset_balance_field": "Nouvel équilibre",
+  "error_invalid_subcommand": "Sous-commandes valides : `add`, `remove`, `set`, `reset`",
+  "command_guide": "Gestion admin de l'argent des utilisateurs : add, remove, set ou reset avec utilisateur et montant.\nExemple : {prefix}money add @user 500"
+}

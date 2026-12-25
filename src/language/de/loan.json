@@ -1,0 +1,18 @@
+{
+  "command_description": "Leihen, bezahlen oder den aktuellen Schuldenstand einsehen.",
+  "borrow_invalid_amount": "Geben Sie einen gültigen Betrag ein~ 😖",
+  "borrow_existing_loan": "Zahlen Sie Ihre aktuellen Schulden ab und nehmen Sie dann eine neue auf ~ 😵",
+  "borrow_max_exceeded": "Maximal können Sie Folgendes abheben: **{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** auf {emoji}-Konto übertragen ✨\nKreditwürdigkeit: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** {emoji}hinzugefügt ✨\nIhre Kreditwürdigkeit: **{credit}** 💖",
+  "pay_invalid_amount": "Geben Sie einen gültigen Zahlungsbetrag ein~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | Du hast derzeit keine Schulden 😎",
+  "pay_no_loan_normal": "Du hast keine Schulden 😎",
+  "pay_insufficient_funds": "Du hast nicht genug Geld 😖",
+  "pay_complete": "Sie haben Ihre Schulden vollständig abbezahlt! ✨ Ihre Kreditwürdigkeit: **{credit}** 💖",
+  "pay_partial": "**{paid}** bezahlt 💪\nRestschuld: **{remaining}** {emoji}Bildnachweis: **{credit}** 💖",
+  "status_no_loan": "Sie sind derzeit schuldenfrei~ Gutschrift: **{credit}** 💎",
+  "status_info": "💸 **Aktuelle Schulden:** {amount}{emoji}📅 **Bei Erhalt:** {time}📊 **Ihre Kreditwürdigkeit:** {credit}",
+  "error_invalid_subcommand": "Unterbefehle: „borrow“, „pay“, „status“.",
+  "command_guide": "Verwaltet Kredite: borrow zum Aufnehmen, pay zum Zurückzahlen, status für den aktuellen Stand.\nBeispiel: {prefix}loan borrow 500"
+}

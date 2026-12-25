@@ -1,0 +1,15 @@
+{
+  "command_description": "Duelo con el usuario especificado.",
+  "error_no_mention": "**¡Etiqueta a un usuario!**",
+  "error_invalid_user": "**¡Ingrese un usuario válido!**",
+  "error_bot": "**¡No puedes batirte en duelo con bots!**",
+  "error_self": "**¡No puedes batirte en duelo contigo mismo!**",
+  "error_game_active": "**¡Espera a que termine el juego actual `{game}`!**",
+  "challenge_prompt": "**{opponent}, ¿aceptas este desafío?**",
+  "challenge_declined": "**¡Parece que {opponent}no quiere jugar!**",
+  "get_ready": "**¡Prepárate, el juego puede comenzar en cualquier momento!**",
+  "type_fast": "** ¡SEA RÁPIDO! ESCRIBE `{word}`!**",
+  "no_winner": "**¡Nadie ganó!**",
+  "winner": "**Ganador: ¡{winner}!**",
+  "command_guide": "Desafía al usuario indicado a un duelo. Ejemplo: {prefix}gunfight @user"
+}

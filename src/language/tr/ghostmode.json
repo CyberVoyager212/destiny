@@ -1,0 +1,8 @@
+{
+  "command_description": "Gönderilen mesajları belirtilen sürede otomatik siler.",
+  "error_invalid_time": "**{user}**, geçerli bir süre girmelisin yaa :c\nÖrn: `ghostmode 5 Bu mesaj 5 saniye sonra silinecek~`",
+  "error_no_message": "**{user}**, mesajını da yazsan çok mutlu olurdum >w<",
+  "success_sent": "**{user}**, mesajın {time} saniye sonra uçup gidecek~ 👻✨",
+  "error_generic": "**{user}**, ayy~ hayalet modda bir sorun çıktı :c\nTekrar denemeyi dener misin? >///<",
+  "command_guide": "Kullanım: {prefix}ghostmode <süre saniye> <mesaj>. Örnek: {prefix}ghostmode 10 Selam! — mesaj 10 saniye sonra kendiliğinden silinir."
+}

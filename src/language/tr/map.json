@@ -1,0 +1,10 @@
+{
+  "command_description": "Belirtilen konumun harita görselini DM ile gönderir.",
+  "error_no_location": "**{user}**, bir konum belirt~ :c",
+  "loading_message": "⏳ | **{user}**, harita hazırlanıyor~ DM ile gönderilecek 📬",
+  "error_no_map": "**{user}**, bu konumdan harita alınamadı~ :c",
+  "error_dm_closed": "**{user}**, harita alınırken bir hata oluştu~ :c\n> DM kutun kapalı olabilir!",
+  "dm_map_message": "**{location}** için harita 🗺️",
+  "success_sent": "**{user}**, harita DM kutuna gönderildi~ 📬✨",
+  "command_guide": "Kullanım: {prefix}map <konum>. Örnek: {prefix}map İstanbul — konum haritasını özel mesaj olarak alırsınız."
+}

@@ -1,0 +1,12 @@
+{
+  "command_description": "切换到 AFK 模式或列出 AFK 用户。",
+  "list_no_users": "目前还没有AFK用户~😢",
+  "list_title": "AFK 用户",
+  "list_footer": "总 AFK：{count}",
+  "list_reason_none": "未指定",
+  "list_error": "检索 AFK 列表时出错~ 😢",
+  "success_afk": "你进入AFK模式了~💤{reason}",
+  "success_afk_reason": "原因：**{reason}**",
+  "error_afk": "切换到 AFK 模式时出错~😢",
+  "command_guide": "设置离开状态：{prefix}afk [原因]；查看所有 AFK 用户：{prefix}afk list。"
+}

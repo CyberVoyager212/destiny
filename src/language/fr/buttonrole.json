@@ -1,0 +1,19 @@
+{
+  "command_description": "Il établit un système de jeu de rôle avec des emoji.",
+  "error_usage": "Utilisation : `configurer le rôle de bouton @role ; émoji ; @role2 ; emoji` ou `supprimer le rôle du bouton`",
+  "error_min_pairs": "Vous devez faire correspondre au moins 1 rôle et emoji !",
+  "error_role_not_found": "Rôle introuvable : {role}",
+  "error_no_pairs": "Aucune correspondance rôle-emoji valide trouvée.",
+  "error_not_setup": "Il n'a pas encore été installé.",
+  "menu_title": "🎭 Menu de sélection des rôles",
+  "menu_description": "Vous pouvez obtenir les rôles que vous souhaitez en appuyant sur les boutons ci-dessous.\n\n{pairs}",
+  "success_setup": "Le système de rôle des boutons a été installé !",
+  "success_removed": "Le message sur le rôle du bouton a été supprimé.",
+  "usage_setup": "setup",
+  "usage_remove": "remove",
+  "usage_role": "@role",
+  "usage_emoji": "emoji",
+  "usage_role2": "@role2",
+  "usage_emoji2": "emoji",
+  "command_guide": "Configure un système de sélection de rôles avec boutons emoji. Format : setup @rôle ; emoji ; @rôle2 … ; utilisez « remove » pour retirer.\nExemple : {prefix}buttonrole setup @VIP ; 😀 ; @Membre ; 🔥"
+}

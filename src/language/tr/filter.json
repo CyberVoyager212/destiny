@@ -1,0 +1,13 @@
+{
+  "command_description": "Kanallarda özel filtreleme sağlar.",
+  "error_invalid_sub": "Hımm~ alt komut yanlış gibi görünüyor, **{user}**! Kullanım: `ekle`, `sil`, `liste`",
+  "error_no_filters": "Hımm~ en az bir filtre girmelisin, **{user}** :c",
+  "success_added": "Başarılı! {channel} için filtreler kaydedildi:\n`{filters}`",
+  "error_no_channel_filters": "Hımm~ {channel} için herhangi bir filtre ayarlı değil, **{user}**.",
+  "success_removed": "Tamam oldu~ {channel} için silme işlemi başarıyla tamamlandı!",
+  "error_no_channel_list": "Hımm~ {channel} için hiçbir filtre bulunmuyor.",
+  "success_channel_list": "{channel} filtreleri:\n`{filters}`",
+  "error_no_server_filters": "Şu an sunucuda hiç filtre ayarlı değil~",
+  "success_server_list": "Sunucu filtreleri:\n{filters}",
+  "command_guide": "Kullanım: {prefix}filter <add|remove|list> [#kanal] [filtre1,filtre2,…]. Örnek: {prefix}filter add #genel reklam,spam — bu kelimeleri içeren mesajlar engellenir."
+}

@@ -1,0 +1,12 @@
+{
+  "command_description": "Enters AFK mode or lists AFK users.",
+  "list_no_users": "No AFK users at the moment~ 😢",
+  "list_title": "AFK Users",
+  "list_footer": "Total AFK: {count}",
+  "list_reason_none": "Not specified",
+  "list_error": "An error occurred while fetching the AFK list~ 😢",
+  "success_afk": "You're now AFK~ 💤{reason}",
+  "success_afk_reason": " Reason: **{reason}**",
+  "error_afk": "An error occurred while entering AFK mode~ 😢",
+  "command_guide": "Usage: {prefix}afk [reason] or {prefix}afk list. Example: {prefix}afk grabbing food. Your AFK status clears automatically when you chat again."
+}

@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, il modulo vocale non è installato su questo bot.",
+  "status_active": "L'Auto-VC è attivo nel canale **{channel}**.",
+  "status_inactive": "L'Auto-VC è attualmente inattivo.",
+  "error_invalid_subcommand": "Sottocomando non valido! Uso: `voice <join|leave|status>`",
+  "error_not_in_voice": "Devi essere in un canale vocale per usare questo comando!",
+  "success_join": "Il bot è entrato nel canale vocale **{channel}** e resterà connesso.",
+  "error_join": "Impossibile entrare nel canale vocale.",
+  "success_leave": "Il bot ha lasciato il canale vocale.",
+  "error_leave": "Impossibile lasciare il canale vocale.",
+  "error_generic": "Si è verificato un errore: {error}",
+  "command_description": "Auto-join voice system.",
+  "command_guide": "Usa `{prefix}voice <join|leave|status>` — es. `{prefix}voice join` fa unire il bot automaticamente a un canale vocale."
+}

@@ -1,0 +1,19 @@
+{
+  "command_description": "إنه ينشئ نظام لعب الأدوار باستخدام الرموز التعبيرية.",
+  "error_usage": "الاستخدام: إعداد Buttonrole @role؛ الرموز التعبيرية ; @ الدور2 ; emoji` أو`delete Buttonrole`",
+  "error_min_pairs": "يجب أن تتطابق مع دور واحد ورموز تعبيرية واحدة على الأقل!",
+  "error_role_not_found": "لم يتم العثور على الدور: {role}",
+  "error_no_pairs": "لم يتم العثور على تطابقات صالحة للرموز التعبيرية للأدوار.",
+  "error_not_setup": "لم يتم تثبيته بعد.",
+  "menu_title": "🎭 قائمة اختيار الدور",
+  "menu_description": "يمكنك الحصول على الأدوار التي تريدها بالضغط على الأزرار أدناه.\n\n{pairs}",
+  "success_setup": "تم تثبيت نظام دور الزر!",
+  "success_removed": "تم حذف رسالة دور الزر.",
+  "usage_setup": "setup",
+  "usage_remove": "remove",
+  "usage_role": "@role",
+  "usage_emoji": "emoji",
+  "usage_role2": "@role2",
+  "usage_emoji2": "emoji",
+  "command_guide": "إنشاء نظام رتب بأزرار إيموجي: {prefix}buttonrole setup @رتبة ; 😀 ; @رتبة2 ; 🔥؛ وللحذف استخدم {prefix}buttonrole remove."
+}

@@ -1,0 +1,18 @@
+{
+  "success_vip": "👑 **[VIP]** | عضونا المحترم VIP **{user}**، لقد عملت كوظيفتك الخاصة **{job}** وحصلت على أرباح VIP عالية ~ ✨👑\n> المبلغ الذي تم ربحه لكبار الشخصيات: **{amount}** {amountEmoji}\n> رصيدك الإجمالي: **{balance}** {balanceEmoji}",
+  "success_regular": "**{user}**، لقد عملت كـ {job} وحصلت على أرباحك~ ✨\n> المبلغ الذي تحصل عليه: **{amount}** {amountEmoji}\n> إجمالي أموالك الآن: **{balance}** {balanceEmoji}\n\n💡 *هل تعلم أنه يمكنك كسب 2-3 أضعاف الراتب من خلال العمل كعضو VIP؟*",
+  "error_generic": "**{user}**، حدث خطأ ما أثناء العمل qwq~\n> خطأ: `{error}`",
+  "job_software_developer": "مبرمج",
+  "job_cashier": "أمين الصندوق",
+  "job_courier": "رسول",
+  "job_graphic_designer": "فنان جرافيك",
+  "job_video_editor": "محرر الفيديو",
+  "job_tea_maker": "متجر الشاي",
+  "job_web_designer": "مصمم الويب",
+  "job_animator": "الرسوم المتحركة",
+  "job_intern": "المتدرب",
+  "job_surveyor": "استطلاع",
+  "job_translator": "مترجم",
+  "command_description": "العمل لكسب المال.",
+  "command_guide": "العمل لكسب عملات: {prefix}work، وقد يكون هناك وقت انتظار بين كل عمل."
+}

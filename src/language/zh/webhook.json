@@ -1,0 +1,7 @@
+{
+  "error_no_permission": "**{user}**，我没有被授予“管理 Webhooks”权限：c",
+  "error_no_message": "**{user}**，请写下要发送的消息：`webhookat <message>` owo",
+  "error_create_webhook": "**{user}**，webhook创建失败qwq~\n> 错误：`{error}`",
+  "success": "**{user}**，匿名发送的消息~",
+  "error_generic": "**{user}**，发送webhook消息时出错qwq~\n> 错误：`{error}`"
+}

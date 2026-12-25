@@ -1,0 +1,8 @@
+{
+  "command_description": "Löscht gesendete Nachrichten nach einer bestimmten Zeit automatisch",
+  "error_invalid_time": "**{user}**, Sie müssen eine gültige Zeit eingeben :c\nBeispiel: „Ghostmode 5 Diese Nachricht wird nach 5 Sekunden gelöscht~“.",
+  "error_no_message": "**{user}**, ich würde mich sehr freuen, wenn Du Deine Nachricht >w< schreibst",
+  "success_sent": "**{user}**, Ihre Nachricht wird in {time}Sekunden wegfliegen~ 👻✨",
+  "error_generic": "**{user}**, ups~ beim Geistermodus ist ein Fehler aufgetreten :c\nKönnen Sie es noch einmal versuchen? >>///<",
+  "command_guide": "Sendet eine Nachricht, die nach der angegebenen Zeit (in Sekunden) automatisch gelöscht wird.\nBeispiel: {prefix}ghostmode 10 Geheime Nachricht"
+}

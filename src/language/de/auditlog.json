@@ -1,0 +1,18 @@
+{
+  "command_description": "Listet die letzten 50 Prüfpfade auf",
+  "error_guild_only": "Ups~ **{user}**, dieser Befehl kann nur auf Servern verwendet werden 😵",
+  "error_no_logs": "Hmm~ **{user}**, Prüfdatensatz nicht gefunden :c",
+  "error_fetch": "Ups~ Beim Zugriff auf das Prüfprotokoll ist ein Fehler aufgetreten, **{user}** 😵",
+  "embed_title": "📋 {guild}-Überwachungsprotokolle",
+  "embed_footer": "Seite {current}/{total}",
+  "button_back": "⬅️ Zurück",
+  "button_next": "➡️ Weiter",
+  "button_close": "Schließen",
+  "log_user": "**👤 Benutzer:** {user}",
+  "log_action": "**⚡ Aktion:** {action}",
+  "log_target": "**🎯 Ziel:** {target}",
+  "log_reason": "**📝 Grund:** {reason}",
+  "reason_none": "Grund nicht angegeben",
+  "embed_expires": "⏱️ Menü läuft ab: {timestamp}",
+  "command_guide": "Listet die letzten 50 Einträge des Server-Audit-Logs. Beispiel: {prefix}auditlog"
+}

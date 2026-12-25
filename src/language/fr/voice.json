@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, le module vocal n'est pas installé sur ce bot.",
+  "status_active": "L'Auto-VC est actif dans le salon **{channel}**.",
+  "status_inactive": "L'Auto-VC est actuellement inactif.",
+  "error_invalid_subcommand": "Sous-commande invalide ! Usage : `voice <join|leave|status>`",
+  "error_not_in_voice": "Vous devez être dans un salon vocal pour utiliser cette commande !",
+  "success_join": "Le bot a rejoint le salon vocal **{channel}** et restera connecté.",
+  "error_join": "Impossible de rejoindre le salon vocal.",
+  "success_leave": "Le bot a quitté le salon vocal.",
+  "error_leave": "Impossible de quitter le salon vocal.",
+  "error_generic": "Une erreur s'est produite : {error}",
+  "command_guide": "Gère la connexion vocale persistante : join connecte le bot au salon vocal, leave déconnecte, status affiche l'état.\nExemple : {prefix}voice join",
+  "command_description": "Système persistant de connexion aux salons vocaux."
+}

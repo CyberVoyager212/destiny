@@ -1,0 +1,21 @@
+{
+  "dm_title": "{botName} - VIP Satın Al",
+  "dm_welcome": "**👑 VIP Ayrıcalıklarına Hoş Geldin!**",
+  "dm_description": "{botName} sunucumuzda **VIP** avantajlarından faydalanmak için aşağıdaki destek sunucumuza katılabilirsin.\n\n🔗 **[Destek Sunucusuna Katıl]({invite})**",
+  "dm_advantages_title": "**💎 VIP Avantajları:**",
+  "dm_advantage_1": "├─ 🎁 Çift ödül (günlük/haftalık)",
+  "dm_advantage_2": "├─ 🎰 Kumarhane oyunlarında **%50 indirim**",
+  "dm_advantage_3": "├─ 🍀 Oyunlarda **şans artışı**",
+  "dm_advantage_4": "├─ 👑 **VIP rozetli** görünüm",
+  "dm_advantage_5": "├─ 🎨 Özel komut temaları",
+  "dm_advantage_6": "└─ ⚡ VIP AI limitleri",
+  "dm_footer_text": "Destek sunucusuna katıldıktan sonra VIP satın alma işlemlerini tamamlayabilirsin!",
+  "dm_footer": "✨ {botName} VIP Ayrıcalıkları",
+  "success": "✅ **{user}**, VIP bilgileri DM'ine gönderildi!",
+  "error_dm_closed_title": "DM Kapalı",
+  "error_dm_closed": "**{username}**, sana DM gönderemiyorum!\n\n⚙️ **Çözüm:** Sunucu ayarlarından DM'leri aç:\n> Sunucu → Gizlilik Ayarları → \"Sunucu üyelerinden gelen direkt mesajlara izin ver\" ✅",
+  "error_generic_title": "Hata Oluştu",
+  "error_generic": "⚠️ VIP bilgileri gönderilirken hata oluştu!\n\nLütfen daha sonra tekrar dene.",
+  "command_description": "VIP satın alma talimatlarını ve destek sunucusu davetini gösterir.",
+  "command_guide": "Kullanım: {prefix}buyvip. Örnek: {prefix}buyvip — VIP satın alma adımlarını ve destek sunucusu bağlantısını gösterir."
+}

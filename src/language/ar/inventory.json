@@ -1,0 +1,16 @@
+{
+  "command_description": "يسرد العناصر الموجودة في المخزون الخاص بك",
+  "empty_title": "المخزون فارغ",
+  "empty_desc": "**{user}**، مخزونك فارغ!\n\n💡 اصطد الحيوانات باستخدام أمر \"حديقة الحيوان\" أو اكسب العناصر باستخدام أوامر الاقتصاد.",
+  "title": "{user} - المخزون",
+  "title_page": "{user} - المخزون ({page}/{total})",
+  "description": "**🎒 العناصر الموجودة في المخزون الخاص بك**",
+  "quantity": "الكمية: **{count}**",
+  "total_value": "القيمة الإجمالية",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "◀️",
+  "error_title": "حدث خطأ",
+  "error_desc": "⚠️ **خطأ:**\n```{error}```\n\nيرجى المحاولة مرة أخرى لاحقا!",
+  "item_unknown": "مجهول"
+}

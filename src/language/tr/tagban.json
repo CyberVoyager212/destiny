@@ -1,0 +1,21 @@
+{
+  "command_description": "Kullanıcılar ve roller için etiket yasağını menüden yönetir.",
+  "embed_title": "Etiket Yasaklama Sistemi",
+  "embed_description": "**Yasaklı Etiket Sayısı:** {count}\n\nKullanıcı veya rollerin etiketlenmesini engelleyebilirsiniz.\n\n> Menü <t:{timestamp}:R> silinecek",
+  "button_ban": "🚫 Etiket Yasakla",
+  "button_unban": "Etiket Aç",
+  "button_list": "📋 Liste",
+  "prompt_ban": "Yasaklamak istediğiniz kullanıcı veya rolü etiketleyin/ID girin:",
+  "prompt_unban": "Yasaklamasını kaldırmak istediğiniz kullanıcı veya rolü etiketleyin/ID girin:",
+  "error_timeout": "Zaman aşımı! Tekrar deneyin.",
+  "error_not_found": "Kullanıcı veya rol bulunamadı~",
+  "success_banned": "**{name}** ({type}) etiketlenemez olarak işaretlendi!",
+  "success_unbanned": "**{name}** ({type}) artık etiketlenebilir!",
+  "list_title": "📋 Yasaklı Etiketler",
+  "list_empty": "Liste boş",
+  "list_note": "İlk 25 öğe gösteriliyor.",
+  "type_user": "kullanıcı",
+  "type_role": "rol",
+  "list_total": "Toplam: {count}",
+  "command_guide": "Kullanım: {prefix}tagban. Örnek: {prefix}tagban — açılan menüden etiket yasağı ayarlarını yönetirsiniz."
+}

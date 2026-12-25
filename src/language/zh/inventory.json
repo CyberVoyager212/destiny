@@ -1,0 +1,16 @@
+{
+  "command_description": "列出您库存中的物品",
+  "empty_title": "库存已空",
+  "empty_desc": "**{user}**，您的库存已空！\n\n💡 使用“动物园”命令捕捉动物，或使用经济命令赚取物品。",
+  "title": "{user} - 库存",
+  "title_page": "{user} - 库存 ({page}/{total})",
+  "description": "**🎒 库存中的物品**",
+  "quantity": "数量：**{count}**",
+  "total_value": "总价值",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "▶️",
+  "error_title": "发生错误",
+  "error_desc": "⚠️ **错误：**\n```{error}```\n\n请稍后再试！",
+  "item_unknown": "未知"
+}

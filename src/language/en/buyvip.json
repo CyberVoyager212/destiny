@@ -1,0 +1,21 @@
+{
+  "dm_title": "{botName} - Buy VIP",
+  "dm_welcome": "**👑 Welcome to VIP Privileges!**",
+  "dm_description": "To benefit from **VIP** advantages on {botName} server, you can join our support server below.\n\n🔗 **[Join Support Server]({invite})**",
+  "dm_advantages_title": "**💎 VIP Advantages:**",
+  "dm_advantage_1": "├─ 🎁 Double rewards (daily/weekly)",
+  "dm_advantage_2": "├─ 🎰 **50% discount** on casino games",
+  "dm_advantage_3": "├─ 🍀 **Luck boost** in games",
+  "dm_advantage_4": "├─ 👑 **VIP badged** appearance",
+  "dm_advantage_5": "├─ 🎨 Special command themes",
+  "dm_advantage_6": "└─ ⚡ VIP AI limits",
+  "dm_footer_text": "After joining the support server, you can complete VIP purchase!",
+  "dm_footer": "✨ {botName} VIP Privileges",
+  "success": "✅ **{user}**, VIP information sent to your DM!",
+  "error_dm_closed_title": "DM Closed",
+  "error_dm_closed": "**{username}**, I can't send you a DM!\n\n⚙️ **Solution:** Enable DMs from server settings:\n> Server → Privacy Settings → \"Allow direct messages from server members\" ✅",
+  "error_generic_title": "Error Occurred",
+  "error_generic": "⚠️ An error occurred while sending VIP information!\n\nPlease try again later.",
+  "command_description": "Shows VIP purchase instructions and the support server invite.",
+  "command_guide": "Usage: {prefix}buyvip. Example: {prefix}buyvip — displays VIP purchase steps and the support server link."
+}

@@ -1,0 +1,19 @@
+{
+  "usage": "Uso: `privatevoice <create|delete|listen|setup> [hub-name] [category-name]`",
+  "invalid_subcommand": "❌ ¡Subcomando inválido! Usa `create`, `delete`, `listen` o `setup`.",
+  "default_hub_name": "Voz Privada",
+  "default_category_name": "Canales de Voz Privada",
+  "reason_category": "Creando categoría de voz privada",
+  "hub_exists": "❌ ¡Ya existe un canal hub con ese nombre!",
+  "reason_hub": "Creando canal hub de voz privada",
+  "setup_embed_title": "🎙️ Sistema de Voz Privada instalado",
+  "setup_embed_desc": "Categoría: **{category}**\nCanal hub: **{hub}**\n\nCuando los usuarios se unan al hub, se creará un canal privado automáticamente.",
+  "create_success": "✅ Hub de voz privada creado: {channel}",
+  "no_hub_to_delete": "❌ No se encontró ningún canal hub para eliminar.",
+  "reason_delete": "Eliminando hub de voz privada",
+  "delete_success": "✅ Sistema de voz privada y canal hub eliminados.",
+  "listen_not_found": "❌ No se encontró ningún canal de voz con ese nombre o ID.",
+  "listen_success": "✅ Hub de voz privada configurado en {channel}!",
+  "command_guide": "Gestiona canales de voz privados: create/setup configuran el hub y la categoría, delete los elimina, listen activa la escucha.\nEjemplo: {prefix}privatevoice setup Lobby General",
+  "command_description": "Gestiona el sistema de canales de voz privados."
+}

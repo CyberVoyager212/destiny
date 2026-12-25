@@ -1,0 +1,14 @@
+{
+  "command_description": "Agrega múltiples prefijos al servidor.",
+  "info_current": "**Prefijos activos:** {prefixes}\n✨ Para agregar nuevo: `{prefix}prefix <nuevo>`",
+  "success_reset": "Se han eliminado todos los prefijos personalizados. Predeterminado: `{prefix}` ✨",
+  "error_no_prefix": "Especifique el prefijo para eliminar ~",
+  "error_cannot_delete_default": "El prefijo predeterminado `{prefix}` no se puede eliminar ~",
+  "error_not_in_list": "`{prefix}` no está en tu lista de prefijos~",
+  "success_remove": "Se eliminó el prefijo `{prefix}` ✨\n📋 Prefijos activos: {remaining}",
+  "error_too_long": "El prefijo puede tener un máximo de **5 caracteres**~ :c",
+  "error_already_exists": "`{prefix}` ya está en la lista de prefijos activos~ :c",
+  "success_add": "¡`{prefix}` agregado como prefijo! ✨\n📋 **Prefijos activos:** {all}\n> Puedes ver los comandos con `{prefix}help` o `{default}help`~",
+  "error_generic": "Se produjo un error al configurar el prefijo ~ 😢",
+  "command_guide": "Gestiona los prefijos del servidor: new para añadir, remove para quitar, reset para restablecer.\nEjemplo: {prefix}prefix new !"
+}

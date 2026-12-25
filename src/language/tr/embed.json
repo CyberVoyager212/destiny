@@ -1,0 +1,11 @@
+{
+  "command_description": "Belirtilen kanala gömülü mesaj (embed) oluşturur.",
+  "error_no_channel": "ℹ**{user}**, lütfen embed mesajını göndermek istediğin kanalı etiketle~",
+  "question_title": "**{user}**, embed için bir başlık gir. _(iptal için 'iptal' yazabilirsin)_",
+  "question_description": "**{user}**, şimdi açıklamayı gir. _(iptal için 'iptal' yazabilirsin)_",
+  "info_cancelled": "İşlem iptal edildi~",
+  "success_sent": "**{user}**, embed başarıyla {channel} kanalına gönderildi!",
+  "error_generic": "**{user}**, bir hata oluştu veya işlem zaman aşımına uğradı~ Lütfen tekrar dene :c",
+  "embed_footer": "Oluşturan: {user}",
+  "command_guide": "Kullanım: {prefix}embed #kanal. Örnek: {prefix}embed #duyuru — kanalda embed oluşturma adımlarını başlatır."
+}

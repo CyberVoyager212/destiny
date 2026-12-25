@@ -1,0 +1,19 @@
+{
+  "command_description": "Son silinen mesajları gösterir veya kayıtları yönetir.",
+  "error_guild_only": "Aa~ bu komut sadece sunucularda kullanılabilir, **{user}** :c",
+  "error_no_messages": "Hımm~ hiç silinen mesaj bulunamadı, **{user}**!",
+  "success_download": "İşte tüm silinen mesajlar, **{user}**~",
+  "error_no_permission": "Üzgünüm, **{user}**, bu komutu kullanma yetkin yok~",
+  "error_invalid_number": "Geçersiz mesaj numarası!",
+  "success_deleted_single": "Mesaj #{num} başarıyla silindi!",
+  "error_user_not_found": "Belirtilen kullanıcıya ait silinen mesaj bulunamadı",
+  "success_deleted_user": "**{username}** kullanıcısının {count} mesajı silindi!",
+  "error_no_target": "Silmek için bir numara veya kullanıcı adı belirtin! Kullanım: dmsgs sil <numara> veya dmsgs sil <kullanıcı>",
+  "page_header": "İşte son silinen mesajlar, **{user}**~ (Sayfa {current}/{total}, Toplam: {count})",
+  "usage_info": "💡 Kullanım:\n• `dmsgs sil <numara>` - Mesajı sil\n• `dmsgs sil <kullanıcı>` - Kullanıcının tüm mesajlarını sil",
+  "button_first": "⏪ İlk",
+  "button_prev": "◀️ Önceki",
+  "button_next": "Sonraki ▶️",
+  "button_last": "Son ⏩",
+  "command_guide": "Kullanım: {prefix}deletedmessages veya {prefix}dmsgs delete <kullanıcı> [süre] / {prefix}dmsgs download. Örnek: {prefix}deletedmessages — son silinen mesajları ve silinme sürelerini listeler."
+}

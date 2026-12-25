@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**, отметьте роль или введите идентификатор~ `whohasrole @Role`",
+  "error_role_not_found": "**{user}**, я не смог найти указанную роль~ убедитесь, что вы отметили ее правильно :c",
+  "error_no_members": "**{user}**, похоже, на эту роль никого нет ууу~",
+  "embed_title": "Пользователи с ролью {role}",
+  "more_members": "...и **{count}** ещё",
+  "footer": "Запросил: {user}",
+  "error_generic": "**{user}**, что-то пошло не так qwq~\n> Ошибка: `{error}`",
+  "command_description": "Lists users with a role.",
+  "command_guide": "Run `{prefix}whohasrole @Role` to see everyone who has that role."
+}

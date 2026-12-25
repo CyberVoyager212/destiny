@@ -1,0 +1,15 @@
+{
+  "error_not_guild": "{user}, cette commande ne peut être utilisée que sur un serveur !",
+  "error_no_owner": "{user}, impossible de récupérer le propriétaire du serveur.",
+  "embed_title": "Infos serveur — {guild}",
+  "field_id": "ID serveur",
+  "field_owner": "Propriétaire",
+  "field_members": "Membres",
+  "field_created": "Créé le",
+  "field_roles": "Rôles",
+  "field_boost": "Boosts",
+  "error_send_embed": "{user}, impossible d'envoyer l'embed d'infos.",
+  "error_generic": "{user}, une erreur s'est produite : {error}",
+  "command_guide": "Affiche le nom, les membres, les salons et autres données de base du serveur. Exemple : {prefix}serverinfo",
+  "command_description": "Affiche les informations de base du serveur."
+}

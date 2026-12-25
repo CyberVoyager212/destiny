@@ -1,0 +1,11 @@
+{
+  "command_description": "在给定频道中创建嵌入消息",
+  "error_no_channel": "ℹ**{user}**，请标记您要发送嵌入消息的频道~",
+  "question_title": "**{user}**，输入嵌入的标题。 _（您可以写“取消”来取消）_",
+  "question_description": "**{user}**，现在输入描述。 _（您可以写“取消”来取消）_",
+  "info_cancelled": "交易取消~",
+  "success_sent": "**{user}**，嵌入成功发送到通道 {channel}！",
+  "error_generic": "**{user}**，发生错误或操作超时~请重试:c",
+  "embed_footer": "创建者： {user}",
+  "command_guide": "在指定频道创建嵌入式消息面板：{prefix}embed #频道。"
+}

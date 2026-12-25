@@ -1,0 +1,18 @@
+{
+  "command_description": "Kredi alır, öder veya durumunu görüntüler.",
+  "borrow_invalid_amount": "Geçerli bir miktar gir~ 😖",
+  "borrow_existing_loan": "Mevcut borcunu öde, sonra yeni borç al~ 😵",
+  "borrow_max_exceeded": "Maksimum çekebileceğin: **{max}** {emoji} 😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** {emoji} hesabına aktarıldı ✨\nKredi puanı: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** {emoji} eklendi ✨\nKredi puanın: **{credit}** 💖",
+  "pay_invalid_amount": "Geçerli ödeme miktarı gir~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | Şu anda borcunuz yok 😎",
+  "pay_no_loan_normal": "Borcun yok 😎",
+  "pay_insufficient_funds": "Yeterli paran yok 😖",
+  "pay_complete": "Borcunu tamamen ödedin! ✨ Kredi puanın: **{credit}** 💖",
+  "pay_partial": "**{paid}** ödendi 💪\nKalan borç: **{remaining}** {emoji}\nKredi: **{credit}** 💖",
+  "status_no_loan": "Şu anda borcun yok~ Kredi: **{credit}** 💎",
+  "status_info": "💸 **Mevcut Borcun:** {amount} {emoji}\n📅 **Alındığı zaman:** {time}\n📊 **Kredi Puanın:** {credit}",
+  "error_invalid_subcommand": "Alt komutlar: `borrow`, `pay`, `status`",
+  "command_guide": "Kullanım: {prefix}loan borrow <miktar> | {prefix}loan pay <miktar> | {prefix}loan status. Örnek: {prefix}loan borrow 500 — 500 kredi çeker."
+}

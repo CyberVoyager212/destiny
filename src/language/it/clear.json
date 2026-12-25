@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "Inserisci un numero valido~",
+  "error_old_messages_confirm": "**{user}**, {count} non possono essere eliminati collettivamente perché il messaggio è più vecchio di 14 giorni~\nDigita \"Approvo\" per eliminare uno per uno, oppure \"Non approvo\" per annullare.",
+  "timeout": "Il tempo è scaduto, transazione annullata~ :c",
+  "success_old_deleted": "{count} vecchio messaggio eliminato uno per uno~ ✨",
+  "cancelled": "Transazione annullata~ :c",
+  "success": "Totale {count} messaggi eliminati~ ✨",
+  "error_generic": "**{user}**, si è verificato un errore~ riprova :c",
+  "confirm_word": "conferma",
+  "cancel_word": "annulla",
+  "command_description": "Deletes messages.",
+  "command_guide": "Esegui `{prefix}clear <amount>` per eliminare messaggi in blocco, es. `{prefix}clear 20`."
+}

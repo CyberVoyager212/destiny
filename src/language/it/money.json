@@ -1,0 +1,17 @@
+{
+  "command_description": "Admin: gestione del denaro degli utenti",
+  "error_no_user": "Tagga l'utente~",
+  "error_invalid_amount": "Inserisci un importo valido~",
+  "error_generic": "Si è verificato un errore durante l'elaborazione del denaro~",
+  "success_add": "Aggiunto **{amount}** {emoji} a **{user}** ✨",
+  "success_remove": "Rimosso **{amount}** {emoji} da **{user}** ✨",
+  "success_set": "**{user}** saldo impostato su **{amount}** {emoji} ✨",
+  "resetting_all": "Tutti i saldi sono in fase di ripristino... ⏱",
+  "reset_all_title": "Tutte le monete vengono ripristinate!",
+  "reset_all_description": "**{count}** il saldo dell'utente è stato ripristinato ✨",
+  "reset_user_title": "Reimpostazione del saldo",
+  "reset_user_field": "Utente",
+  "reset_balance_field": "Nuovo equilibrio",
+  "error_invalid_subcommand": "Sottocomandi validi: `add`, `remove`, `set`, `reset`",
+  "command_guide": "Usa `{prefix}money <add|remove|set|reset> @user [importo]` per gestire i saldi, es. `{prefix}money add @user 100`."
+}

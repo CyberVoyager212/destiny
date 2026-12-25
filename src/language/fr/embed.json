@@ -1,0 +1,11 @@
+{
+  "command_description": "Crée un message intégré dans le canal donné",
+  "error_no_channel": "ℹ**{user}**, veuillez identifier la chaîne à laquelle vous souhaitez envoyer le message intégré~",
+  "question_title": "**{user}**, saisissez un titre pour l'intégration. _(vous pouvez écrire 'annuler' pour annuler)_",
+  "question_description": "**{user}**, saisissez la description maintenant. _(vous pouvez écrire 'annuler' pour annuler)_",
+  "info_cancelled": "Transaction annulée~",
+  "success_sent": "**{user}**, intégration envoyée avec succès au canal {channel}!",
+  "error_generic": "**{user}**, une erreur s'est produite ou l'opération a expiré~ Veuillez réessayer :c",
+  "embed_footer": "Créé par: {user}",
+  "command_guide": "Crée un message embed dans le salon indiqué.\nExemple : {prefix}embed #channel"
+}

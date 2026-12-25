@@ -1,0 +1,12 @@
+{
+  "command_description": "Para sıralamasını gösterir.",
+  "loading_message": "**{user}**, liderlik tablosu hazırlanıyor~ biraz sabırlı ol lütfen >w<",
+  "error_no_members": "**{user}**, burada hiç üye bulamadım... çok yalnız hissediyorum :c",
+  "error_no_data": "**{user}**, sıralayacak kimseyi bulamadım... sanırım herkes fakir qwq",
+  "error_generic": "Auu~ bir şeyler ters gitti **{user}**... sistemi fazla zorladın sanırım :c",
+  "success_message": "İşte en zenginler listesi geldi, **{user}**~ gözlerin parlasın ✨",
+  "embed_title": "🏆 {guild} | Liderlik Tablosu",
+  "embed_footer": "Toplam {count} kullanıcı listelendi.",
+  "unknown_user": "Bilinmeyen Kullanıcı",
+  "command_guide": "Kullanım: {prefix}leaderboard. Örnek: {prefix}leaderboard — en zengin kullanıcıların sıralamasını listeler."
+}

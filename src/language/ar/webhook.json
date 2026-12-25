@@ -1,0 +1,7 @@
+{
+  "error_no_permission": "**{user}**، لم يتم منحي إذن \"إدارة الخطافات عبر الويب\" :c",
+  "error_no_message": "**{user}**، يرجى كتابة الرسالة المراد إرسالها: `webhookat <message>` owo",
+  "error_create_webhook": "**{user}**، فشل إنشاء خطاف الويب qwq~\n> خطأ: `{error}`",
+  "success": "**{user}**، تم إرسال الرسالة بشكل مجهول ~",
+  "error_generic": "**{user}**، حدث خطأ أثناء إرسال رسالة webhook qwq~\n> خطأ: `{error}`"
+}

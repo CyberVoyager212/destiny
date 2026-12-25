@@ -1,0 +1,16 @@
+{
+  "command_description": "Répertorie les articles de votre inventaire",
+  "empty_title": "L'inventaire est vide",
+  "empty_desc": "**{user}**, votre inventaire est vide !\n\n💡 Attrapez des animaux avec la commande « zoo » ou gagnez des objets avec les commandes d'économie.",
+  "title": "{user} - Inventaire",
+  "title_page": "{user} - Inventaire ({page}/{total})",
+  "description": "**🎒 Articles dans votre inventaire**",
+  "quantity": "Quantité : **{count}**",
+  "total_value": "Valeur totale",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "▶️",
+  "error_title": "Une erreur s'est produite",
+  "error_desc": "⚠️ **Erreur :**\n```{error}```\n\nVeuillez réessayer plus tard !",
+  "item_unknown": "Inconnu"
+}

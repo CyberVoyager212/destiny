@@ -1,0 +1,15 @@
+{
+  "command_description": "Duel with the specified user.",
+  "error_no_mention": "**Please mention a user!**",
+  "error_invalid_user": "**Please enter a valid user!**",
+  "error_bot": "**You cannot duel with bots!**",
+  "error_self": "**You cannot duel with yourself!**",
+  "error_game_active": "**Please wait for the current `{game}` game to finish!**",
+  "challenge_prompt": "**{opponent}, do you accept this challenge?**",
+  "challenge_declined": "**Looks like {opponent} doesn't want to play!**",
+  "get_ready": "**Get ready, the game can start anytime!**",
+  "type_fast": "**BE FAST! TYPE `{word}`!**",
+  "no_winner": "**Nobody won!**",
+  "winner": "**Winner: {winner}!**",
+  "command_guide": "Usage: {prefix}gunfight [@user]. Example: {prefix}gunfight @Alice — the fight starts if they accept."
+}

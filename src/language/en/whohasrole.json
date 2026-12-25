@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**, please mention a role or enter ID~ `whohasrole @Role`",
+  "error_role_not_found": "**{user}**, couldn't find the specified role~ make sure you tagged it correctly :c",
+  "error_no_members": "**{user}**, looks like nobody has this role uwu~",
+  "embed_title": "Users with {role} role",
+  "more_members": "... and **{count}** more",
+  "footer": "Requested by: {user}",
+  "error_generic": "**{user}**, something went wrong qwq~\n> Error: `{error}`",
+  "command_description": "Lists users with the specified role.",
+  "command_guide": "Usage: {prefix}whohasrole @Role. Example: {prefix}whohasrole @VIP — lists all members holding that role."
+}

@@ -1,0 +1,10 @@
+{
+  "command_description": "将自定义表情符号添加到服务器。",
+  "error_no_emoji": "请输入您要添加的表情符号或表情符号链接！",
+  "error_no_name": "请在链接旁边指定表情符号名称！\n**示例：** `adddemoji <链接> 名称`",
+  "error_invalid": "您输入了无效的表情符号或链接！",
+  "success_title": "添加了表情符号！",
+  "success_description": "表情符号已成功添加到服务器！\n**名称：** {name}[预览]({link})",
+  "error_failed": "添加表情符号时出错！插槽可能已满、链接可能无效或文件大小太大。 😵",
+  "command_guide": "将自定义表情符号添加到服务器。用法：{prefix}addemoji <表情符号或链接> [名称]，可以直接粘贴已有表情或上传图片链接。"
+}

@@ -1,0 +1,14 @@
+{
+  "command_description": "Dünyanın farklı şehirlerinden gerçek zamanlı saatleri gösterir.",
+  "embed_title": "Dünya Saatleri 🌍",
+  "embed_footer": "İsteyen: {requester}",
+  "error_fetch": "Oyy~ **{user}**, dünya saatlerini alırken bir hata oluştu :c Lütfen tekrar dene!",
+  "city_istanbul": "🇹🇷 İstanbul",
+  "city_newyork": "🇺🇸 New York",
+  "city_london": "🇬🇧 Londra",
+  "city_tokyo": "🇯🇵 Tokyo",
+  "city_sydney": "🇦🇺 Sydney",
+  "city_berlin": "🇩🇪 Berlin",
+  "city_saopaulo": "🇧🇷 Sao Paulo",
+  "command_guide": "Kullanım: {prefix}worldtime. Örnek: {prefix}worldtime — çeşitli şehirlerin güncel saatlerini listeler."
+}

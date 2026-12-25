@@ -1,0 +1,18 @@
+{
+  "command_description": "Pedir prestado, pagar o ver el estado actual de la deuda.",
+  "borrow_invalid_amount": "Ingresa una cantidad válida~ 😖",
+  "borrow_existing_loan": "Paga tu deuda actual y luego saca una nueva ~ 😵",
+  "borrow_max_exceeded": "Máximo que puedes retirar: **{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** transferido a la cuenta {emoji}✨\nPuntaje de crédito: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** {emoji}agregado ✨\nSu puntaje de crédito: **{credit}** 💖",
+  "pay_invalid_amount": "Ingrese el monto de pago válido ~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | Actualmente no tienes deuda 😎",
+  "pay_no_loan_normal": "No tienes deuda 😎",
+  "pay_insufficient_funds": "No tienes suficiente dinero 😖",
+  "pay_complete": "¡Ha pagado su deuda en su totalidad! ✨ Tu puntaje crediticio: **{credit}** 💖",
+  "pay_partial": "**{paid}** pagado 💪\nDeuda restante: **{remaining}** {emoji}Crédito: **{credit}** 💖",
+  "status_no_loan": "Actualmente estás libre de deudas ~ Crédito: **{credit}** 💎",
+  "status_info": "💸 **Deuda actual:** {amount}{emoji}📅 **Cuando se recibió:** {time}📊 **Su puntaje crediticio:** {credit}",
+  "error_invalid_subcommand": "Subcomandos: `borrow`, `pay`, `status`",
+  "command_guide": "Gestiona préstamos: borrow para pedir, pay para pagar, status para el estado actual.\nEjemplo: {prefix}loan borrow 500"
+}

@@ -1,0 +1,14 @@
+{
+  "command_description": "Kalan yapay zeka token hakkınızı gösterir.",
+  "embed_title": "AI Token Durumu",
+  "embed_tokens": "Mevcut Token",
+  "embed_max_tokens": "Maksimum Kapasite",
+  "embed_minute_usage": "Dakikalık Kullanım",
+  "embed_daily_usage": "Günlük Kullanım",
+  "embed_vip": "👑 **VIP Üye:** Özel yüksek limitler ve hızlı yenilenme aktif!",
+  "embed_normal": "💡 **Normal Üye:** Standart token limitleri uygulanıyor. VIP alarak limitleri artırabilirsin!",
+  "embed_menu_delete": "Bu menü <t:{timestamp}:R> otomatik kapanacaktır.",
+  "field_next_token": "Sonraki Token",
+  "field_full_capacity": "⚡ Kapasite Tam Dolu!",
+  "command_guide": "Kullanım: {prefix}ai. Örnek: {prefix}ai — kalan AI token hakkınızı ve yenilenme süresini gösterir."
+}

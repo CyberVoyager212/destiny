@@ -1,0 +1,9 @@
+{
+  "command_description": "显示用户的余额和等级。",
+  "title": "💰 **余额信息**",
+  "user_label": "📌 **用户：** <@{userId}>",
+  "balance_label": "💳 **余额：** `{balance}` {emoji}",
+  "rank_label": "🏆 **排序：** `{position}`",
+  "error_generic": "获取余额时出错~请耐心重试:c",
+  "command_guide": "查看余额与等级：{prefix}balance 或 {prefix}balance @用户 查看他人。"
+}

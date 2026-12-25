@@ -1,0 +1,21 @@
+{
+  "command_description": "L'utilisateur/le rôle gère l'interdiction des balises à partir du menu",
+  "embed_title": "Système d'interdiction de balises",
+  "embed_description": "**Nombre de balises interdites :** {count}Vous pouvez empêcher le marquage des utilisateurs ou des rôles.\n\n> Le menu <t:{timestamp}:R> sera supprimé",
+  "button_ban": "🚫 Balise d'interdiction",
+  "button_unban": "Balise ouverte",
+  "button_list": "📋 Liste",
+  "prompt_ban": "Marquez/entrez l'ID de l'utilisateur ou du rôle que vous souhaitez bannir :",
+  "prompt_unban": "Marquez/saisissez l'ID de l'utilisateur ou du rôle que vous souhaitez débloquer :",
+  "error_timeout": "Temps mort! Essayer à nouveau.",
+  "error_not_found": "Aucun utilisateur ou rôle trouvé ~",
+  "success_banned": "**{name}** ({type}) est marqué comme non étiquetable !",
+  "success_unbanned": "**{name}** ({type}) peut désormais être tagué !",
+  "list_title": "📋 Balises interdites",
+  "list_empty": "la liste est vide",
+  "list_note": "Affichage des 25 meilleurs articles.",
+  "type_user": "utilisateur",
+  "type_role": "rôle",
+  "list_total": "Total : {count}",
+  "command_guide": "Ouvre le menu de gestion des bannissements par tag pour utilisateurs et rôles. Exemple : {prefix}tagban"
+}

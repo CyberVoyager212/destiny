@@ -1,0 +1,14 @@
+{
+  "command_description": "Sunucuya birden fazla önek ekler.",
+  "info_current": "**Aktif prefix'ler:** {prefixes}\n✨ Yeni eklemek için: `{prefix}prefix <yeni>`",
+  "success_reset": "Tüm özel prefix'ler silindi. Varsayılan: `{prefix}` ✨",
+  "error_no_prefix": "Silinecek prefix'i belirt~",
+  "error_cannot_delete_default": "Varsayılan prefix `{prefix}` silinemez~",
+  "error_not_in_list": "`{prefix}` prefix listende yok~",
+  "success_remove": "`{prefix}` prefix'i kaldırıldı ✨\n📋 Aktif prefix'ler: {remaining}",
+  "error_too_long": "Prefix en fazla **5 karakter** olabilir~ :c",
+  "error_already_exists": "`{prefix}` zaten aktif prefix listesinde~ :c",
+  "success_add": "`{prefix}` prefix olarak eklendi! ✨\n📋 **Aktif prefix'ler:** {all}\n> `{prefix}help` veya `{default}help` ile komutları görebilirsin~",
+  "error_generic": "Prefix ayarlanırken bir hata oluştu~ 😢",
+  "command_guide": "Kullanım: {prefix}prefix [new|remove|reset]. Örnek: {prefix}prefix new ! — yeni önek ekler; {prefix}prefix reset önekleri sıfırlar."
+}

@@ -1,0 +1,11 @@
+{
+  "command_description": "测量机器人的 API 和客户端延迟",
+  "loading_message": "**{user}**，正在测量 ping...对我来说放慢速度：c",
+  "embed_title": "乒！",
+  "embed_description": "**{user}**，你看，这速度多快啊！",
+  "api_latency": "API延迟",
+  "client_latency": "客户端延迟",
+  "footer": "请求者：{user}",
+  "error_generic": "**{user}**，无法测量ping值~😢请耐心等待！",
+  "command_guide": "测量机器人 API 与客户端延迟：{prefix}ping。"
+}

@@ -1,0 +1,12 @@
+{
+  "command_description": "按金钱显示排行榜",
+  "loading_message": "**{user}**，排行榜正在准备中~请耐心等待>w<",
+  "error_no_members": "**{user}**，我在这里找不到任何成员...我感到很孤独:c",
+  "error_no_data": "**{user}**，找不到任何人可以排名...猜大家都很穷qwq",
+  "error_generic": "哎哟~出了点问题**{user}**...我认为你把系统推得太紧了:c",
+  "success_message": "这里是首富名单，**{user}**~让你眼前一亮✨",
+  "embed_title": "🏆 {guild} |排行榜",
+  "embed_footer": "列出的用户总数为 {count}。",
+  "unknown_user": "未知用户",
+  "command_guide": "查看金钱排行榜：{prefix}leaderboard。"
+}

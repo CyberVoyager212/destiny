@@ -1,0 +1,11 @@
+{
+  "command_description": "Создает встраиваемое сообщение в указанный канал.",
+  "error_no_channel": "ℹ**{user}**, отметьте канал, на который вы хотите отправить встраиваемое сообщение~",
+  "question_title": "**{user}**, введите заголовок для встраивания. _(вы можете написать «отмена», чтобы отменить)_",
+  "question_description": "**{user}**, введите описание сейчас. _(вы можете написать «отмена», чтобы отменить)_",
+  "info_cancelled": "Транзакция отменена~",
+  "success_sent": "**{user}**, вставка успешно отправлена ​​на канал {channel}!",
+  "error_generic": "**{user}**, произошла ошибка или время ожидания операции истекло~ Повторите попытку :c",
+  "embed_footer": "Создатель: {user}",
+  "command_guide": "Run `{prefix}embed #channel` and follow the prompts to build an embed in that channel."
+}

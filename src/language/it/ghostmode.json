@@ -1,0 +1,8 @@
+{
+  "command_description": "Elimina automaticamente i messaggi inviati dopo un certo periodo di tempo",
+  "error_invalid_time": "**{user}**, è necessario inserire un orario valido :c\nEsempio: `ghostmode 5 Questo messaggio verrà eliminato dopo 5 secondi~`",
+  "error_no_message": "**{user}**, sarei molto felice se scrivessi il tuo messaggio >w<",
+  "success_sent": "**{user}**, il tuo messaggio volerà via in {time}secondi~ 👻✨",
+  "error_generic": "**{user}**, oops~ qualcosa è andato storto con la modalità fantasma :c\nPuoi provare a riprovare? >>///<",
+  "command_guide": "Usa `{prefix}ghostmode <secondi> <messaggio>` per inviare un messaggio che si elimina da solo dopo il tempo indicato."
+}

@@ -1,0 +1,12 @@
+{
+  "command_description": "Passa alla modalità AFK o elenca gli utenti AFK.",
+  "list_no_users": "Al momento non ci sono utenti AFK~ 😢",
+  "list_title": "Utenti AFK",
+  "list_footer": "AFK totale: {count}",
+  "list_reason_none": "Non specificato",
+  "list_error": "Si è verificato un errore durante il recupero dell'elenco AFK~ 😢",
+  "success_afk": "Sei entrato in modalità AFK~ 💤{reason}",
+  "success_afk_reason": "Motivo: **{reason}**",
+  "error_afk": "Si è verificato un errore durante il passaggio alla modalità AFK~ 😢",
+  "command_guide": "Usa `{prefix}afk [reason]` per andare in AFK o `{prefix}afk list` per vedere gli utenti AFK."
+}

@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**, lütfen bir rol etiketle veya ID gir~ `whohasrole @Rol`",
+  "error_role_not_found": "**{user}**, belirtilen rolü bulamadım~ doğru etiketlediğinden emin ol :c",
+  "error_no_members": "**{user}**, bu rolde kimse yok gibi görünüyor uwu~",
+  "embed_title": "{role} rolüne sahip kullanıcılar",
+  "more_members": "... ve **{count}** kişi daha",
+  "footer": "Talep eden: {user}",
+  "error_generic": "**{user}**, bir şeyler ters gitti qwq~\n> Hata: `{error}`",
+  "command_description": "Belirtilen role sahip kullanıcıları listeler.",
+  "command_guide": "Kullanım: {prefix}whohasrole @Rol. Örnek: {prefix}whohasrole @VIP — rolü taşıyan tüm üyeleri listeler."
+}

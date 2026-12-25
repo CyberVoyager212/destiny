@@ -1,0 +1,8 @@
+{
+  "command_description": "Массовый бан определенных пользователей",
+  "error_no_permission": "О~ у меня тоже нет разрешения **Банить участников** **{user}**... что мне делать :c",
+  "error_no_users": "**{user}**, ты должен сказать мне, кого мне следует забанить~ Я не могу просто тупо смотреть на тебя :<",
+  "success_message": "**{user}**, массовый бан завершен!\n🔨 **Успешно заблокировали:** {success} человек.\n{error_emoji} **Неудачные:** {failed} человек ~ извините, возникла небольшая заминка :c",
+  "ban_reason": "Массовый бан – Модератор: {moderator}",
+  "command_guide": "Admins: use `{prefix}massban @user1 @user2 ...` to ban multiple users at once."
+}

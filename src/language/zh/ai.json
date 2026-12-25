@@ -1,0 +1,14 @@
+{
+  "command_description": "显示剩余的 AI Token 额度和刷新时间。",
+  "embed_title": "AI Token 状态",
+  "embed_tokens": "当前 Token",
+  "embed_max_tokens": "最大容量",
+  "embed_minute_usage": "每分钟使用量",
+  "embed_daily_usage": "每日使用量",
+  "embed_vip": "👑 **VIP 特权用户：** 高额额度与快速刷新已激活！",
+  "embed_normal": "💡 **普通用户：** 已应用标准额度。开通 VIP 可提升额度上限！",
+  "embed_menu_delete": "此菜单将在 <t:{timestamp}:R> 自动关闭。",
+  "field_next_token": "下次 Token 恢复",
+  "field_full_capacity": "⚡ 额度已满！",
+  "command_guide": "查看剩余 AI Token 额度与刷新时间：{prefix}ai。"
+}

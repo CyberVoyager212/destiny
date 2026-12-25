@@ -1,0 +1,7 @@
+{
+  "command_description": "删除频道中的所有消息并重置频道",
+  "loading_message": "**{user}**，通道正在清理中...请耐心等待~ >w<",
+  "success_message": "# **被 {username}** 核爆 🎉✨\n通道已经彻底清空了~",
+  "error_generic": "**{user}**，呃！频道出现问题...重试>.<",
+  "command_guide": "删除频道所有消息并重置频道：{prefix}nuke（谨慎使用）。"
+}

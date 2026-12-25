@@ -1,0 +1,7 @@
+{
+  "command_description": "Il est utilisé pour demander de l’aide.",
+  "success_vip": "👑 **[VIP]** | Notre généreux philanthrope **{user}** a fait don de **{amount}** à notre précieux membre VIP ! ✨👑\nVotre nouveau solde total : **{total}** {emoji}",
+  "success_normal": "**{user}** vous a fait don de **{amount}** !\nVous possédez actuellement **{total}** {emoji}au total~",
+  "error_generic": "Il y a eu un problème pendant le processus de demande ~ Veuillez réessayer :c",
+  "command_guide": "Mendie de l'argent pour gagner des récompenses. Exemple : {prefix}beg"
+}

@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**, veuillez écrire un message~ vous ne pouvez pas envoyer de messages vides :c",
+  "success": "**{user}**, votre message a été envoyé avec succès ! ✨",
+  "error_generic": "**{user}**, pouah ! Un problème est survenu lors de l'envoi du message ~ réessayez :c",
+  "command_guide": "Envoie votre message en tant que bot sur le serveur.\nExemple : {prefix}say Bienvenue sur le serveur !",
+  "command_description": "Envoie le message indiqué sur le serveur."
+}

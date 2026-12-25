@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "选择面：`tails`、`heads`或者直接输入金额~qwq",
+  "error_invalid_amount": "**{user}**，输入有效投注~qwq",
+  "error_insufficient_balance": "**{user}**，你的钱不够~ 目前：{balance}",
+  "flipping": "**{user}**，砸钱~🥺💫",
+  "win": "**{user}**，**{result}** 已到达！ ✨\n> 投注：{bet} → 获胜：{winnings}\n> 总计：{balance}",
+  "lose": "**{user}**，**{result}**来了，你输了~😢\n> 你输了：{bet}\n> 余数：{balance}",
+  "error_generic": "**{user}**，出问题了qwq~",
+  "heads": "写作",
+  "tails": "头",
+  "command_description": "押注猜硬币正反面。",
+  "command_guide": "押注猜硬币：{prefix}coinflip <heads|tails> [金额]，例如 {prefix}coinflip heads 100。"
+}

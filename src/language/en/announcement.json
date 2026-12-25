@@ -1,0 +1,11 @@
+{
+  "command_description": "Sends an announcement to all members via DM.",
+  "error_no_message": "**{user}**, please write the announcement you want to send~",
+  "embed_title": "Announcement Sent!",
+  "success_sent": "**Successfully sent:** {count}",
+  "error_failed": "**Failed to send:** {count}",
+  "embed_footer": "Announcement sent by {sender}",
+  "error_send": "**{user}**, an error occurred while sending the announcement~ Please try again :c",
+  "dm_title": "📢 **ANNOUNCEMENT**",
+  "command_guide": "Usage: {prefix}announcement <message>. Example: {prefix}announcement Maintenance tomorrow at 3 PM! Delivered as a DM in each member's preferred language."
+}

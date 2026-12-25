@@ -1,0 +1,14 @@
+{
+  "command_description": "向服务器添加多个前缀",
+  "info_current": "**活动前缀：** {prefixes}\n✨ 添加新的：`{prefix}prefix <new>`",
+  "success_reset": "所有自定义前缀均已删除。默认值：`{prefix}` ✨",
+  "error_no_prefix": "指定要删除的前缀~",
+  "error_cannot_delete_default": "默认前缀 `{prefix}` 不可删除~",
+  "error_not_in_list": "`{prefix}` 不在你的前缀列表中~",
+  "success_remove": "删除了`{prefix}`前缀✨\n📋 活跃前缀：{remaining}",
+  "error_too_long": "前缀最多可以是 **5 个字符**~ :c",
+  "error_already_exists": "`{prefix}` 已经在活动前缀列表中了~ :c",
+  "success_add": "添加“{prefix}”作为前缀！ ✨\n📋 **有效前缀：** {all}\n> 可以通过`{prefix}help`或者`{default}help`查看命令~",
+  "error_generic": "设置前缀时出错~😢",
+  "command_guide": "查看服务器前缀：{prefix}prefix；添加用 new、删除用 remove、恢复默认用 reset。"
+}

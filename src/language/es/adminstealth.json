@@ -1,0 +1,12 @@
+{
+  "command_description": "Pone al administrador en modo sigilo, hace que los canales sean invisibles y restaura los roles originales después de la duración especificada.",
+  "error_invalid_duration": "Debes ingresar una duración válida~ ⏱ Ejemplo: 10s, 10 segundos, 2m, 2 minutos, 1h, 1 hora :3",
+  "error_hierarchy": "No puedo ponerte en modo sigilo porque tus roles están por encima o son iguales a los míos en la jerarquía de roles~ 😭",
+  "error_role_create": "No se pudo crear el rol de sigilo~ 😵",
+  "error_role_set": "Ocurrió un problema al configurar los roles~ 😢",
+  "success_activated": "¡Modo sigilo activo! Ahora estás oculto de los canales~ ¡No olvides cambiar tu estado de Discord a \"Invisible\"! (activo durante {duration} uwu ✨)",
+  "error_restore_hierarchy": "¡Tu tiempo de sigilo ha terminado pero mi rango de rol no es suficiente para restaurar tus roles (Error de jerarquía)! 😵",
+  "success_restored": "Modo sigilo finalizado~ ¡roles restaurados! >_<",
+  "error_restore_failed": "El modo sigilo finalizó pero no se pudieron restaurar los roles debido a un error desconocido~ uwu 😵",
+  "command_guide": "Pone a los admins en modo sigilo: los canales se ocultan y los roles originales se restauran al terminar la duración. Ejemplo: {prefix}adminstealth 1h"
+}

@@ -1,0 +1,16 @@
+{
+  "command_description": "Listet Artikel in Ihrem Inventar auf",
+  "empty_title": "Das Inventar ist leer",
+  "empty_desc": "**{user}**, Ihr Inventar ist leer!\n\n💡 Fange Tiere mit dem „Zoo“-Befehl oder verdiene Gegenstände mit Sparbefehlen.",
+  "title": "{user} – Inventar",
+  "title_page": "{user} – Inventar ({page}/{total})",
+  "description": "**🎒 Artikel in Ihrem Inventar**",
+  "quantity": "Menge: **{count}**",
+  "total_value": "Gesamtwert",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "▶️",
+  "error_title": "Es ist ein Fehler aufgetreten",
+  "error_desc": "⚠️ **Fehler:**\n```{error}```\n\nBitte versuchen Sie es später noch einmal!",
+  "item_unknown": "Unbekannt"
+}

@@ -1,0 +1,11 @@
+{
+  "command_description": "向所有成员发送私人公告消息",
+  "error_no_message": "**{user}**，请写下您要发送的公告~",
+  "embed_title": "公告已发送！",
+  "success_sent": "**发送成功：** {count}",
+  "error_failed": "**无法发送：** {count}",
+  "embed_footer": "公告发布者：{sender}",
+  "error_send": "**{user}**，发送公告消息时出错~请重试:c",
+  "dm_title": "📢 **公告**",
+  "command_guide": "向所有成员发送公告私信：{prefix}announcement <消息>，标题会自动使用每位成员偏好的语言。"
+}

@@ -1,0 +1,14 @@
+{
+  "command_description": "احصل على أموال المكافأة اليومية أو الأسبوعية",
+  "error_invalid_subcommand": "حدد الأمر الفرعي: \"يوميًا\" أو \"أسبوعيًا\".",
+  "weekly_cooldown": "لقد حصلت على مكافأتك الأسبوعية~ المتبقي: **{days}g {hours}s {mins}min** 😴",
+  "daily_cooldown": "لقد استلمت مكافأتك اليومية~ المتبقي: **{hours}ث {mins}دقيقة {secs}ثانية** 😴",
+  "weekly_vip_message": "👑 **[VIP]** | رصيدك الأسبوعي جاهز، **{user}**~ 👑✨\n> تحصل على: **{gained}** {emoji}\n> الإجمالي: **{total}** {total_emoji}{streak}",
+  "weekly_message": "**{user}**، رصيدك الأسبوعي جاهز~ ✨\n> تحصل على: **{gained}** {emoji}\n> الإجمالي: **{total}** {total_emoji}{streak}",
+  "daily_vip_message": "👑 **[VIP]** | مكافأتك اليومية جاهزة، **{user}**~ 🌟✨\n👑 تحصل على: `{base}` + 🎁 مكافأة VIP: `{bonus}`\n💼 رصيدك الجديد: `{total}` {emoji}\n{streak}",
+  "daily_message": "مكافأتك اليومية جاهزة، **{user}**~ 💖\n{emoji} تحصل على: `{base}` + 🎁 المكافأة الإضافية: `{bonus}`\n💼 الإجمالي: `{total}` {total_emoji}\n{streak}",
+  "streak_weekly": "🔥 **المسلسل الأسبوعي:** `{streak}`. أسبوع! (المكافأة: +{bonus})",
+  "streak_daily": "🔥 **تابع المسلسل:** يوم `{streak}`!",
+  "streak_new": "✨ لقد بدأت سلسلة جديدة!",
+  "command_guide": "المطالبة بالمكافأة: {prefix}reward <daily|weekly> للمكافأة اليومية أو الأسبوعية."
+}

@@ -1,0 +1,19 @@
+{
+  "command_description": "它建立了一个带有表情符号的角色扮演系统。",
+  "error_usage": "用法：`设置按钮角色@role；表情符号； @角色2；表情符号`或`删除按钮角色`",
+  "error_min_pairs": "您必须至少匹配 1 个角色和表情符号！",
+  "error_role_not_found": "未找到角色：{role}",
+  "error_no_pairs": "未找到有效的角色表情符号匹配。",
+  "error_not_setup": "它还没有安装。",
+  "menu_title": "🎭 角色选择菜单",
+  "menu_description": "您可以通过按下面的按钮获得您想要的角色。\n\n{pairs}",
+  "success_setup": "按钮角色系统已安装！",
+  "success_removed": "按钮角色消息已被删除。",
+  "usage_setup": "setup",
+  "usage_remove": "remove",
+  "usage_role": "@role",
+  "usage_emoji": "emoji",
+  "usage_role2": "@role2",
+  "usage_emoji2": "emoji",
+  "command_guide": "创建表情按钮自选身份组：{prefix}buttonrole setup @角色 ; 😀 ; @角色2 ; 🔥；删除用 {prefix}buttonrole remove。"
+}

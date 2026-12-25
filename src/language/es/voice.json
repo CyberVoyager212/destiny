@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, el módulo de voz no está instalado en este bot.",
+  "status_active": "El Auto-VC está activo en el canal **{channel}**.",
+  "status_inactive": "El Auto-VC está inactivo actualmente.",
+  "error_invalid_subcommand": "¡Subcomando inválido! Uso: `voice <join|leave|status>`",
+  "error_not_in_voice": "¡Debes estar en un canal de voz para usar este comando!",
+  "success_join": "El bot se unió al canal de voz **{channel}** y permanecerá conectado.",
+  "error_join": "No se pudo unir al canal de voz.",
+  "success_leave": "El bot abandonó el canal de voz.",
+  "error_leave": "No se pudo abandonar el canal de voz.",
+  "error_generic": "Ocurrió un error: {error}",
+  "command_guide": "Gestiona la unión persistente a voz: join conecta el bot al canal de voz, leave desconecta, status muestra el estado.\nEjemplo: {prefix}voice join",
+  "command_description": "Sistema persistente de unión a canales de voz."
+}

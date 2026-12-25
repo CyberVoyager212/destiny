@@ -1,0 +1,9 @@
+{
+  "command_description": "يظهر رصيد المستخدم ورتبته.",
+  "title": "💰 **معلومات الرصيد**",
+  "user_label": "📌 **المستخدم:** <@{userId}>",
+  "balance_label": "💳 **الرصيد:** `{balance}` {emoji}",
+  "rank_label": "🏆 **الفرز:** `{position}`",
+  "error_generic": "حدث خطأ في الحصول على الرصيد ~ يرجى التحلي بالصبر والمحاولة مرة أخرى :c",
+  "command_guide": "عرض الرصيد والمستوى: {prefix}balance أو {prefix}balance @مستخدم لعرض رصيد غيرك."
+}

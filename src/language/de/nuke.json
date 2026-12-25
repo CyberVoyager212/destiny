@@ -1,0 +1,7 @@
+{
+  "command_description": "Löscht alle Nachrichten im Kanal und setzt den Kanal zurück",
+  "loading_message": "**{user}**, der Kanal wird gelöscht... hab einfach etwas Geduld~ >w<",
+  "success_message": "# **Nuked by {username}** 🎉✨\nDer Kanal wurde vollständig gelöscht~",
+  "error_generic": "**{user}**, pfui! Beim Deaktivieren des Kanals ist ein Problem aufgetreten. Versuchen Sie es noch einmal >.<",
+  "command_guide": "Löscht alle Nachrichten im Kanal und setzt ihn zurück. Beispiel: {prefix}nuke"
+}

@@ -1,0 +1,12 @@
+{
+  "command_description": "Puts an admin in temporary stealth mode.",
+  "error_invalid_duration": "Please enter a valid duration~ ⏱ Example: 10s, 10 seconds, 2m, 2 minutes, 1h, 1 hour :3",
+  "error_hierarchy": "I can't put you in stealth mode because your roles are above or equal to mine in the role hierarchy~ 😭",
+  "error_role_create": "Couldn't create stealth role~ 😵",
+  "error_role_set": "A problem occurred while setting roles~ 😢",
+  "success_activated": "Stealth mode active! You're now hidden from channels~ Don't forget to set your Discord status to \"Invisible\"! (active for {duration} uwu ✨)",
+  "error_restore_hierarchy": "Your stealth duration has ended but my role ranking isn't enough to restore your roles (Hierarchy error)! 😵",
+  "success_restored": "Stealth mode ended~ roles restored! >_<",
+  "error_restore_failed": "Stealth mode ended but roles couldn't be restored due to an unknown error~ uwu 😵",
+  "command_guide": "Usage: {prefix}adminstealth [duration]. Example: {prefix}adminstealth 10m. Your channels become invisible for the duration and are restored afterwards."
+}

@@ -1,0 +1,19 @@
+{
+  "command_description": "Richtet ein Rollenauswahl-System mit Emoji-Buttons ein.",
+  "usage_setup": "setup",
+  "usage_remove": "remove",
+  "usage_role": "@Rolle",
+  "usage_emoji": "Emoji",
+  "usage_role2": "@Rolle2",
+  "usage_emoji2": "Emoji",
+  "error_usage": "Verwendung: `{prefix}buttonrole {setup} {role} ; {emoji} ; {role2} ; {emoji2}` oder `{prefix}buttonrole {remove}`",
+  "error_min_pairs": "Du musst mindestens 1 Rollen- und Emoji-Paar angeben!",
+  "error_role_not_found": "Rolle nicht gefunden: {role}",
+  "error_no_pairs": "Keine gültigen Rollen-Emoji-Paare gefunden.",
+  "error_not_setup": "Noch nicht eingerichtet.",
+  "menu_title": "🎭 Rollenauswahlmenü",
+  "menu_description": "Drücke die Buttons unten, um die gewünschten Rollen zu erhalten.\n\n{pairs}",
+  "success_setup": "Button-Rollensystem eingerichtet!",
+  "success_removed": "Button-Rollen-Nachricht gelöscht.",
+  "command_guide": "Richtet ein Rollenauswahlsystem mit Emoji-Buttons ein. Format: setup @rolle ; emoji ; @rolle2 … ; mit \"remove\" entfernen.\nBeispiel: {prefix}buttonrole setup @VIP ; 😀 ; @Member ; 🔥"
+}

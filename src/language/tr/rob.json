@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**, geçerli bir kullanıcıyı etiketle~ kendini veya botu soyamazsın :c",
+  "error_empty_inventory": "**{user}**, hedef kişinin envanteri boş~ çalacak bir şey yok :c",
+  "error_invalid_item": "**{user}**, geçerli bir eşya bulunamadı, hedefin envanteri eksik veya bozuk :c",
+  "success": "**{user}**, başarıyla {target} kişisinden {emoji} **{item}** çaldın ve satıp **{value} {moneyEmoji}** kazandın! ✨",
+  "error_generic": "**{user}**, uf! Soygun sırasında bir sorun çıktı... Lütfen biraz sabırlı ol ve tekrar dene~ :c"
+}

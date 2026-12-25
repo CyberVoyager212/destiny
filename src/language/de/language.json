@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 Spracheinstellungen",
+  "embed_description": "Wähle deine bevorzugte Sprache für Bot-Interaktionen. Befehle bleiben auf Englisch, aber Antworten werden in deiner gewählten Sprache sein.",
+  "embed_footer": "Deine Wahl wird dauerhaft gespeichert",
+  "current_language": "Aktuelle Sprache",
+  "select_placeholder": "Wähle eine Sprache...",
+  "success_changed": "Sprache erfolgreich auf **{language}** geändert!",
+  "preview_title": "Vorschau",
+  "preview_message": "Hallo! So werden Nachrichten auf {language} aussehen.",
+  "command_guide": "Öffnet das Menü, um deine Bot-Sprache zu ändern und zu speichern.\nBeispiel: {prefix}language",
+  "command_description": "Ändert und speichert deine bevorzugte Bot-Sprache."
+}

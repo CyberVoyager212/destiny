@@ -1,0 +1,12 @@
+{
+  "command_description": "Invia il collegamento di invito del bot.",
+  "dm_title": "{botName}- Collegamento di invito",
+  "dm_description": "**🎉 Invita il Bot sul tuo server!**\n\nPuoi aggiungere il bot al tuo server facendo clic sul pulsante in basso.\n\n🔗 **[Link invito]({link})**\n\n✨ Verrà aggiunto con tutte le autorizzazioni!",
+  "dm_footer": "Grazie! ❤️",
+  "success_sent": "**{user}**, link di invito inviato al tuo DM!",
+  "error_dm_closed_title": "DM disattivato",
+  "error_dm_closed_description": "**{username}**, non posso scriverti!\n\n⚙️ **Soluzione:** attiva i messaggi diretti dalle impostazioni del server:\n> Server → Impostazioni privacy → \"Consenti messaggi diretti dai membri del server\" ✅",
+  "error_generic_title": "Si è verificato un errore",
+  "error_generic_description": "⚠️ Si è verificato un errore durante l'invio del link di invito!\n\nPer favore riprova più tardi.",
+  "command_guide": "Esegui `{prefix}botinvite` per ottenere il link per invitare il bot nel tuo server."
+}

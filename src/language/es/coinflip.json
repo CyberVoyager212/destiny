@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Seleccione el lado: `cruz`, `cara` o ingrese directamente la cantidad ~ qwq",
+  "error_invalid_amount": "**{user}**, ingresa una apuesta válida~ qwq",
+  "error_insufficient_balance": "**{user}**, no tienes suficiente dinero~ Actualmente: {balance}",
+  "flipping": "**{user}**, tirando dinero~ 🥺💫",
+  "win": "**{user}**, **{result}** ¡ha llegado! ✨\n> Apuesta: {bet} → Ganancia: {winnings}\n> Total: {balance}",
+  "lose": "**{user}**, **{result}** vino, perdiste~ 😢\n> Perdiste: {bet}\n> Resto: {balance}",
+  "error_generic": "**{user}**, algo salió mal qwq~",
+  "heads": "ESCRIBIENDO",
+  "tails": "cabezas",
+  "command_description": "Apuesta a cara o cruz en el lanzamiento de moneda.",
+  "command_guide": "Apuesta dinero a cara o cruz en el lanzamiento de moneda.\nEjemplo: {prefix}coinflip heads 100"
+}

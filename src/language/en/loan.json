@@ -1,0 +1,18 @@
+{
+  "command_description": "Borrow, repay, or view your loan status.",
+  "borrow_invalid_amount": "Enter a valid amount~ 😖",
+  "borrow_existing_loan": "Pay your current loan, then take a new one~ 😵",
+  "borrow_max_exceeded": "Maximum you can borrow: **{max}** {emoji} 😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** {emoji} transferred to your account ✨\nCredit score: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** {emoji} added ✨\nYour credit score: **{credit}** 💖",
+  "pay_invalid_amount": "Enter a valid payment amount~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | You have no loan right now 😎",
+  "pay_no_loan_normal": "You have no loan 😎",
+  "pay_insufficient_funds": "Insufficient funds 😖",
+  "pay_complete": "You paid off your loan completely! ✨ Your credit score: **{credit}** 💖",
+  "pay_partial": "**{paid}** paid 💪\nRemaining loan: **{remaining}** {emoji}\nCredit: **{credit}** 💖",
+  "status_no_loan": "You have no loan right now~ Credit: **{credit}** 💎",
+  "status_info": "💸 **Your Current Loan:** {amount} {emoji}\n📅 **Borrowed:** {time}\n📊 **Your Credit Score:** {credit}",
+  "error_invalid_subcommand": "Subcommands: `borrow`, `pay`, `status`",
+  "command_guide": "Usage: {prefix}loan borrow <amount> | {prefix}loan pay <amount> | {prefix}loan status. Example: {prefix}loan borrow 500 — take a 500 loan."
+}

@@ -1,0 +1,14 @@
+{
+  "command_description": "Affiche les droits de jetons IA restants et le temps de rechargement.",
+  "embed_title": "Statut des Jetons IA",
+  "embed_tokens": "Jetons Actuels",
+  "embed_max_tokens": "Capacité Maximale",
+  "embed_minute_usage": "Utilisation par Minute",
+  "embed_daily_usage": "Utilisation Quotidienne",
+  "embed_vip": "👑 **Membre VIP:** Limites élevées premium et rechargement rapide actifs !",
+  "embed_normal": "💡 **Membre Standard:** Limites de jetons standard appliquées. Passez VIP pour plus de limites !",
+  "embed_menu_delete": "Ce menu se fermera automatiquement <t:{timestamp}:R>.",
+  "field_next_token": "Prochain Jeton dans",
+  "field_full_capacity": "⚡ Capacité Maximale !",
+  "command_guide": "Affiche vos droits de jetons IA restants et le moment du renouvellement. Exemple : {prefix}ai"
+}

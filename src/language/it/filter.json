@@ -1,0 +1,13 @@
+{
+  "command_description": "Fornisce filtri personalizzati sui canali",
+  "error_invalid_sub": "Hmm~ sembra che il sottocomando sia sbagliato, **{user}**! Utilizzo: \"aggiungi\", \"elimina\", \"elenco\".",
+  "error_no_filters": "Hmm~ dovresti inserire almeno un filtro, **{user}** :c",
+  "success_added": "Riuscito! Filtri salvati per {channel}:\n\"{filters}\".",
+  "error_no_channel_filters": "Hmm~ Nessun filtro impostato per {channel}, **{user}**.",
+  "success_removed": "Fatto~ La cancellazione di {channel}è stata completata con successo!",
+  "error_no_channel_list": "Hmm~ Non esiste alcun filtro per {channel}.",
+  "success_channel_list": "Filtri {channel}:\n\"{filters}\".",
+  "error_no_server_filters": "Al momento non ci sono filtri impostati sul server~",
+  "success_server_list": "Filtri del server:\nXPX0X {filters}",
+  "command_guide": "Usa `{prefix}filter <add|remove|list> [#channel] [parole]` per gestire i filtri automatici."
+}

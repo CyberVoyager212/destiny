@@ -1,0 +1,12 @@
+{
+  "command_description": "Met l'administrateur en mode furtif, rend les salons invisibles et restaure les rôles d'origine après la durée spécifiée.",
+  "error_invalid_duration": "Tu dois entrer une durée valide~ ⏱ Exemple: 10s, 10 secondes, 2m, 2 minutes, 1h, 1 heure :3",
+  "error_hierarchy": "Je ne peux pas te mettre en mode furtif car tes rôles sont supérieurs ou égaux aux miens dans la hiérarchie~ 😭",
+  "error_role_create": "Impossible de créer le rôle furtif~ 😵",
+  "error_role_set": "Un problème est survenu lors de la configuration des rôles~ 😢",
+  "success_activated": "Mode furtif actif! Tu es maintenant masqué des salons~ N'oublie pas de régler ton statut Discord sur \"Invisible\"! (actif pendant {duration} uwu ✨)",
+  "error_restore_hierarchy": "Ta durée furtive est terminée mais mon rang de rôle n'est pas suffisant pour restaurer tes rôles (Erreur de hiérarchie)! 😵",
+  "success_restored": "Mode furtif terminé~ rôles restaurés! >_<",
+  "error_restore_failed": "Le mode furtif est terminé mais les rôles n'ont pas pu être restaurés en raison d'une erreur inconnue~ uwu 😵",
+  "command_guide": "Passe les admins en mode furtif : les salons deviennent invisibles et les rôles d'origine sont restaurés après la durée. Exemple : {prefix}adminstealth 1h"
+}

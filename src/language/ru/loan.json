@@ -1,0 +1,18 @@
+{
+  "command_description": "Займите, оплатите или просмотрите текущий статус задолженности.",
+  "borrow_invalid_amount": "Введите действительную сумму~ 😖",
+  "borrow_existing_loan": "Погасите текущий долг, а затем возьмите новый~ 😵",
+  "borrow_max_exceeded": "Максимум, который вы можете вывести: **{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** перенесен в аккаунт {emoji}✨\nКредитный рейтинг: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** Добавлен {emoji}✨\nВаш кредитный рейтинг: **{credit}** 💖",
+  "pay_invalid_amount": "Введите действительную сумму платежа~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | На данный момент у вас нет долгов 😎",
+  "pay_no_loan_normal": "У вас нет долгов 😎",
+  "pay_insufficient_funds": "У тебя недостаточно денег 😖",
+  "pay_complete": "Вы полностью погасили свой долг! ✨ Ваш кредитный рейтинг: **{credit}** 💖",
+  "pay_partial": "**{paid}** оплачено 💪\nОставшийся долг: **{remaining}** {emoji}Кредит: **{credit}** 💖",
+  "status_no_loan": "В настоящее время у вас нет долгов~ Кредит: **{credit}** 💎",
+  "status_info": "💸 **Текущий долг:** {amount}{emoji}📅 **При получении:** {time}📊 **Ваш кредитный рейтинг:** {credit}",
+  "error_invalid_subcommand": "Подкоманды: `borrow`, `pay`, `status`.",
+  "command_guide": "Use `{prefix}loan borrow <amount>`, `{prefix}loan pay <amount>` or `{prefix}loan status` to manage your loan."
+}

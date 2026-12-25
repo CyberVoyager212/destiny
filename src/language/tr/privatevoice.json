@@ -1,0 +1,19 @@
+{
+  "usage": "Kullanım: `privatevoice <create|delete|listen|setup> [hub-adı] [kategori-adı]`",
+  "invalid_subcommand": "❌ Geçersiz alt komut! `create`, `delete`, `listen` veya `setup` kullan.",
+  "default_hub_name": "Özel Ses",
+  "default_category_name": "Özel Ses Kanalları",
+  "reason_category": "Özel ses kategorisi oluşturma",
+  "hub_exists": "❌ Bu isimde bir hub kanalı zaten var!",
+  "reason_hub": "Özel ses hub kanalı oluşturma",
+  "setup_embed_title": "🎙️ Özel Ses Sistemi Kuruldu",
+  "setup_embed_desc": "Kategori: **{category}**\nHub kanalı: **{hub}**\n\nKullanıcılar hub'a katıldığında otomatik özel kanal açılır.",
+  "create_success": "✅ Özel ses hub'ı oluşturuldu: {channel}",
+  "no_hub_to_delete": "❌ Silinecek hub kanalı bulunamadı.",
+  "reason_delete": "Özel ses hub silme",
+  "delete_success": "✅ Özel ses sistemi ve hub kanalı silindi.",
+  "listen_not_found": "❌ Belirtilen isimde veya ID'de ses kanalı bulunamadı.",
+  "listen_success": "✅ Özel ses hub'ı {channel} olarak ayarlandı!",
+  "command_description": "Özel sesli kanal sistemini yönetir.",
+  "command_guide": "Kullanım: {prefix}privatevoice <create|delete|listen|setup> [hub-adı] [kategori-adı]. Örnek: {prefix}privatevoice setup Sesli - Kategori — hub ve kategori oluşturur."
+}

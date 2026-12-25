@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**, please write a message~ you can't send an empty message :c",
+  "success": "**{user}**, your message was sent successfully! ✨",
+  "error_generic": "**{user}**, oof! Something went wrong while sending the message~ try again :c",
+  "command_description": "Broadcasts the specified message to the server.",
+  "command_guide": "Usage: {prefix}say <message>. Example: {prefix}say Event starts tomorrow! — sent on behalf of the bot."
+}

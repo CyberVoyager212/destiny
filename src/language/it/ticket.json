@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 Pannello di supporto",
+  "panel_default_description": "{success} | Puoi aprire un nuovo ticket premendo il pulsante qui sotto.\n> Questo messaggio è un pannello.",
+  "panel_default_footer": "Pannello creato da: {user}",
+  "panel_title_question": "🛠️ Quale dovrebbe essere il **Titolo del menu**? (puoi lasciarlo come predefinito digitando `skip`)",
+  "panel_description_question": "📝 Cosa dovrebbe essere **Descrizione menu**? (puoi lasciarlo come predefinito digitando `skip`)",
+  "panel_footer_question": "📌 Cosa dovrebbe scrivere **Footer**? (Puoi aggiungere l'ora digitando `?time`, predefinito digitando `skip`)",
+  "error_ticket_exists": "**{user}**, hai già un canale per i biglietti~ ({channel}) \n> Non è necessario aprire altre porte, altrimenti le porte magiche si confonderanno qwq",
+  "confirm_prompt": "**{user}**, devi scrivere **confirm** per aprire un ticket e **cancel** per annullare. (30s)",
+  "confirm_timeout": "**{user}**, il tempo è scaduto :c \n> Sarebbe fantastico se fossi un po' più veloce~",
+  "confirm_cancelled": "**{user}**, hai annullato l'apertura del tuo biglietto~ \n> Forse puoi riprovare un'altra volta ^-^",
+  "ticket_created_title": "🎫 Nuovo biglietto aperto!",
+  "ticket_created_description": "{success} | {user}, la tua richiesta di supporto è stata creata correttamente~ \n> Puoi gestire il tuo biglietto con i pulsanti qui sotto.",
+  "ticket_channel_ready": "**{user}**, il tuo canale ticket è pronto! {channel} \n> Dai, puoi condividere le tue domande lì :3",
+  "error_generic": "**{user}**, si è verificato un errore imprevisto durante l'apertura del ticket >~< \n> Errore: `{error}`",
+  "command_description": "Support tickets.",
+  "command_guide": "Utenti: esegui `{prefix}ticket` per aprire un ticket. Admin: esegui `{prefix}ticket` per il menu di configurazione/gestione."
+}

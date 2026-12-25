@@ -1,0 +1,8 @@
+{
+  "command_description": "一段时间后自动删除已发送的消息",
+  "error_invalid_time": "**{user}**，您必须输入有效时间:c\n例如：`ghostmode 5 此消息将在 5 秒后删除~`",
+  "error_no_message": "**{user}**，如果您写下您的消息，我会非常高兴>w<",
+  "success_sent": "**{user}**，您的消息将在{time}秒后飞走~ 👻✨",
+  "error_generic": "**{user}**，哎呀~幽灵模式出了点问题：c\n你可以再尝试一下吗？ >>///<",
+  "command_guide": "发送一条延时自动删除的消息：{prefix}ghostmode <秒数> <消息>，例如 {prefix}ghostmode 10 这是临时消息。"
+}

@@ -1,0 +1,6 @@
+{
+  "command_description": "Publica un meme aleatorio",
+  "error_no_meme": "**{user}**, no pude encontrar un meme~ ¿puedes volver a intentarlo en un momento? :do",
+  "error_fetch": "**{user}**, aaah~ algo salió mal al traer la teta :c",
+  "command_guide": "Envía un meme aleatorio. Ejemplo: {prefix}meme"
+}

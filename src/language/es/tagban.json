@@ -1,0 +1,21 @@
+{
+  "command_description": "El usuario/rol gestiona la prohibición de etiquetas desde el menú",
+  "embed_title": "Sistema de prohibición de etiquetas",
+  "embed_description": "**Número de etiquetas prohibidas:** {count}Puede evitar que se etiqueten usuarios o roles.\n\n> Se eliminará el menú <t:{timestamp}:R>",
+  "button_ban": "🚫 Etiqueta de prohibición",
+  "button_unban": "Etiqueta abierta",
+  "button_list": "📋 Lista",
+  "prompt_ban": "Etiqueta/ingresa el ID del usuario o rol que deseas prohibir:",
+  "prompt_unban": "Etiqueta/ingresa el ID del usuario o rol que deseas desbloquear:",
+  "error_timeout": "¡Se acabó el tiempo! Intentar otra vez.",
+  "error_not_found": "No se encontró ningún usuario o rol~",
+  "success_banned": "**{name}** ({type}) está marcado como no etiquetable.",
+  "success_unbanned": "**{name}** ({type}) ¡ahora se puede etiquetar!",
+  "list_title": "📋 Etiquetas prohibidas",
+  "list_empty": "la lista está vacía",
+  "list_note": "Mostrando los 25 artículos principales.",
+  "type_user": "usuario",
+  "type_role": "role",
+  "list_total": "Total: {count}",
+  "command_guide": "Abre el menú para gestionar baneos por tag de usuarios y roles. Ejemplo: {prefix}tagban"
+}

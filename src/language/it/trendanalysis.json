@@ -1,0 +1,9 @@
+{
+  "error_guild_only": "{user}, questo comando può essere usato solo in un server!",
+  "error_no_data": "{user}, non ci sono ancora dati sui messaggi da analizzare.",
+  "embed_title": "Attività dei messaggi oraria",
+  "footer": "Analizzato da {user}",
+  "error_generic": "{user}, si è verificato un errore: {error}",
+  "command_description": "Message activity analysis.",
+  "command_guide": "Esegui `{prefix}trendanalysis` per analizzare i trend dei messaggi nel server."
+}

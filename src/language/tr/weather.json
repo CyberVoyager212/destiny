@@ -1,0 +1,11 @@
+{
+  "command_description": "7 günlük hava durumu tahminini gösterir.",
+  "error_no_city": "**{user}**, bir şehir adı gir~ :c",
+  "error_city_notfound": "**{user}**, \"{city}\" şehri bulunamadı~ :c",
+  "error_fetch": "**{user}**, hava durumu alınırken bir sorun oluştu~ :c",
+  "embed_title": "{icon} {name}, {country} — Hava Durumu",
+  "current_weather": "**Şu An:** `{temp}°C`  💨 `{wind} km/h {dir}`",
+  "forecast_title": "📅 7 Günlük Tahmin",
+  "embed_footer": "İsteyen: {requester} • Open-Meteo",
+  "command_guide": "Kullanım: {prefix}weather <şehir>. Örnek: {prefix}weather İstanbul — 7 günlük hava tahminini listeler."
+}

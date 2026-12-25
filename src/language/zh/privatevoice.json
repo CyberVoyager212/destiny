@@ -1,0 +1,19 @@
+{
+  "usage": "用法：`privatevoice <create|delete|listen|setup> [hub-name] [category-name]`",
+  "invalid_subcommand": "❌ 无效的子命令！请使用 `create`、`delete`、`listen` 或 `setup`。",
+  "default_hub_name": "私人语音",
+  "default_category_name": "私人语音频道",
+  "reason_category": "正在创建私人语音分组",
+  "hub_exists": "❌ 已存在同名的中心频道！",
+  "reason_hub": "正在创建私人语音中心频道",
+  "setup_embed_title": "🎙️ 私人语音系统已安装",
+  "setup_embed_desc": "分组：**{category}**\n中心频道：**{hub}**\n\n当用户加入中心频道时，将自动创建一个私人频道。",
+  "create_success": "✅ 私人语音中心频道已创建：{channel}",
+  "no_hub_to_delete": "❌ 未找到可删除的中心频道。",
+  "reason_delete": "正在删除私人语音中心频道",
+  "delete_success": "✅ 私人语音系统和中心频道已删除。",
+  "listen_not_found": "❌ 未找到该名称或 ID 的语音频道。",
+  "listen_success": "✅ 私人语音中心频道已设置为 {channel}！",
+  "command_description": "私人语音频道系统管理。",
+  "command_guide": "私人语音频道管理：{prefix}privatevoice <create|delete|listen|setup> [枢纽名] [分组名]，setup 配置系统，listen 监听频道。"
+}

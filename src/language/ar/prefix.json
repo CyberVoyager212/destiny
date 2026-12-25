@@ -1,0 +1,14 @@
+{
+  "command_description": "يضيف بادئات متعددة إلى الخادم",
+  "info_current": "**البادئات النشطة:** {prefixes}\n✨ لإضافة جديد: `{prefix}البادئة <new>`",
+  "success_reset": "تم حذف كافة البادئات المخصصة. الافتراضي: `{prefix}` ✨",
+  "error_no_prefix": "حدد بادئة للحذف~",
+  "error_cannot_delete_default": "لا يمكن حذف البادئة الافتراضية `{prefix}`~",
+  "error_not_in_list": "`{prefix}` غير موجود في قائمة البادئات الخاصة بك~",
+  "success_remove": "تمت إزالة البادئة `{prefix}` ✨\n📋 البادئات النشطة: {remaining}",
+  "error_too_long": "يمكن أن تتكون البادئة من **5 أحرف**~ :c كحد أقصى",
+  "error_already_exists": "`{prefix}` موجود بالفعل في قائمة البادئات النشطة ~ :c",
+  "success_add": "تمت إضافة `{prefix}` كبادئة! ✨\n📋 **البادئات النشطة:** {all}\n> يمكنك رؤية الأوامر باستخدام `{prefix}help` أو `{default}help`~",
+  "error_generic": "حدث خطأ أثناء ضبط البادئة~ 😢",
+  "command_guide": "عرض البادئات: {prefix}prefix؛ للإضافة استخدم new، وللحذف remove، وللاستعادة الافتراضية reset."
+}

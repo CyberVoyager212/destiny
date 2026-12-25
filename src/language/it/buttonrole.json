@@ -1,0 +1,19 @@
+{
+  "command_description": "Stabilisce un sistema di gioco di ruolo con emoji.",
+  "error_usage": "Utilizzo: `imposta il ruolo del pulsante @role; emoji; @ruolo2; emoji\" o \"elimina ruolo pulsante\".",
+  "error_min_pairs": "Devi abbinare almeno 1 ruolo ed emoji!",
+  "error_role_not_found": "Ruolo non trovato: {role}",
+  "error_no_pairs": "Nessuna corrispondenza valida per emoji di ruolo trovata.",
+  "error_not_setup": "Non è stato ancora installato.",
+  "menu_title": "🎭 Menù di selezione del ruolo",
+  "menu_description": "Puoi ottenere i ruoli che desideri premendo i pulsanti sottostanti.\n\nXPX0X {pairs}",
+  "success_setup": "Il sistema dei ruoli dei pulsanti è stato installato!",
+  "success_removed": "Il messaggio relativo al ruolo del pulsante è stato eliminato.",
+  "usage_setup": "setup",
+  "usage_remove": "remove",
+  "usage_role": "@role",
+  "usage_emoji": "emoji",
+  "usage_role2": "@role2",
+  "usage_emoji2": "emoji",
+  "command_guide": "Configura `{prefix}buttonrole setup @role ; emoji ; @role2 ; emoji2`; usa `{prefix}buttonrole remove` per eliminarlo."
+}

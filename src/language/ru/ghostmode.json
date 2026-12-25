@@ -1,0 +1,8 @@
+{
+  "command_description": "Автоматически удаляет отправленные сообщения через определенный период времени",
+  "error_invalid_time": "**{user}**, необходимо ввести правильное время :c\nПример: `ghostmode 5 Это сообщение будет удалено через 5 секунд~`",
+  "error_no_message": "**{user}**, я был бы очень рад, если бы вы написали свое сообщение >w<",
+  "success_sent": "**{user}**, ваше сообщение улетит через {time}секунд~ 👻✨",
+  "error_generic": "**{user}**, упс~ что-то пошло не так с режимом призрака :c\nМожете ли вы попробовать попробовать еще раз? >>///<",
+  "command_guide": "Use `{prefix}ghostmode <seconds> <message>` to send a message that deletes itself after the given time."
+}

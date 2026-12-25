@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 Support Panel",
+  "panel_default_description": "{success} | Click the button below to open a new ticket.\n> This is a panel message.",
+  "panel_default_footer": "Panel created by: {user}",
+  "panel_title_question": "🛠️ **Menu Title**? (type skip to use default)",
+  "panel_description_question": "📝 **Menu Description**? (type skip to use default)",
+  "panel_footer_question": "📌 What should **Footer** write? (You can add time by typing `?time`, default by typing skip)",
+  "error_ticket_exists": "**{user}**, you already have a ticket channel~ ({channel}) \n> No need to open another, or the magic portals will get confused qwq",
+  "confirm_prompt": "**{user}**, type **confirm** to open ticket, **cancel** to abort. (30s)",
+  "confirm_timeout": "**{user}**, time's up :c \n> Would be great if you were a bit faster~",
+  "confirm_cancelled": "**{user}**, ticket creation cancelled~ \n> Maybe try again another time ^-^",
+  "ticket_created_title": "🎫 New Ticket Opened!",
+  "ticket_created_description": "{success} | {user}, your support request was created successfully~ \n> Use the buttons below to manage your ticket.",
+  "ticket_channel_ready": "**{user}**, your ticket channel is ready! {channel} \n> Go ahead, share your questions there :3",
+  "error_generic": "**{user}**, unexpected error occurred while opening ticket >~< \n> Error: `{error}`",
+  "command_description": "Create and manage support tickets.",
+  "command_guide": "Usage: {prefix}ticket. Example: {prefix}ticket — opens the ticket panel where buttons let you create tickets or manage existing ones."
+}

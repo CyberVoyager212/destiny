@@ -1,0 +1,18 @@
+{
+  "panel_default_title": "🎫 支持面板",
+  "panel_default_description": "{success} |您可以按下面的按钮开立新票证。\n> 此消息是一个面板。",
+  "panel_default_footer": "面板创建者：{user}",
+  "panel_title_question": "🛠️ **菜单标题**应该是什么？（输入 `skip` 可保留默认值）",
+  "panel_description_question": "📝 **菜单描述**应该是什么？（输入 `skip` 可保留默认值）",
+  "panel_footer_question": "📌 **页脚**应该写什么？（输入 `?time` 可添加时间，输入 `skip` 使用默认值）",
+  "error_ticket_exists": "**{user}**，您已有购票渠道~({channel}) \n> 不需要额外打开，不然魔法门会混乱qwq",
+  "confirm_prompt": "**{user}**，输入 **confirm** 开立工单，输入 **cancel** 取消。（30秒）",
+  "confirm_timeout": "**{user}**，时间到了：c \n> 如果你再快一点就好了~",
+  "confirm_cancelled": "**{user}**，您已取消开票~ \n> 也许你可以改天再试^-^",
+  "ticket_created_title": "🎫新票开张啦！",
+  "ticket_created_description": "{success} | {user}，您的支持请求已成功创建~ \n> 您可以使用下面的按钮管理您的票证。",
+  "ticket_channel_ready": "**{user}**，您的购票渠道已准备就绪！ {channel} \n> 来吧，你可以在那里分享你的问题：3",
+  "error_generic": "**{user}**，打开工单时出现意外错误>~< \n> 错误：`{error}`",
+  "command_description": "创建并管理支持工单。",
+  "command_guide": "管理员运行 {prefix}ticket 进入设置向导配置工单系统；普通成员在工单频道点击按钮即可创建工单。"
+}

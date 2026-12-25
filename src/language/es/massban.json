@@ -1,0 +1,8 @@
+{
+  "command_description": "Prohibiciones masivas de usuarios específicos",
+  "error_no_permission": "Oh~ Tampoco tengo permiso para **Prohibir miembros** **{user}**... ¿Qué puedo hacer? :c",
+  "error_no_users": "**{user}**, tienes que decirme a quién debo prohibir~ No puedo simplemente mirarte sin comprender :<",
+  "success_message": "**{user}**, ¡prohibición masiva completada!\n🔨 **Bloqueado con éxito por:** {success} personas\n{error_emoji} **Fallados:** {failed} persona ~ lo siento, hubo un pequeño problema :c",
+  "ban_reason": "Prohibición masiva - Moderador: {moderator}",
+  "command_guide": "Banea a varios usuarios a la vez. Menciona a todos los usuarios a banear.\nEjemplo: {prefix}massban @user1 @user2"
+}

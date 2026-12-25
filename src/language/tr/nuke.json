@@ -1,0 +1,7 @@
+{
+  "command_description": "Kanalı sıfırlar: tüm mesajları siler.",
+  "loading_message": "**{user}**, kanal temizleniyor... biraz sabret~ >w<",
+  "success_message": "# **Nuked by {username}** 🎉✨\nKanal tamamen temizlendi~",
+  "error_generic": "**{user}**, uf! Kanal nukelenirken bir sorun çıktı... tekrar dene >.<",
+  "command_guide": "Kullanım: {prefix}nuke. Örnek: {prefix}nuke — kanalın tüm mesajlarını silip kanalı sıfırlar."
+}

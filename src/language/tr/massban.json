@@ -1,0 +1,8 @@
+{
+  "command_description": "Birden fazla kullanıcıyı toplu yasaklar.",
+  "error_no_permission": "Auu~ benim de **Üyeleri Yasakla** iznim yok **{user}**... ne yapabilirim ki :c",
+  "error_no_users": "**{user}**, kimi yasaklamam gerektiğini söylemelisin~ boş boş bakamam sana :<",
+  "success_message": "**{user}**, toplu ban tamamlandı!\n🔨 **Başarıyla yasaklananlar:** {success} kişi\n{error_emoji} **Başarısız olanlar:** {failed} kişi ~ üzgünüm biraz aksilik oldu :c",
+  "ban_reason": "Mass Ban - Moderator: {moderator}",
+  "command_guide": "Kullanım: {prefix}massban @kullanıcı1 @kullanıcı2 ... Örnek: {prefix}massban @spam1 @spam2 — belirtilen tüm kullanıcıları yasaklar."
+}

@@ -1,0 +1,13 @@
+{
+  "command_description": "Обеспечивает настраиваемую фильтрацию по каналам.",
+  "error_invalid_sub": "Хм~ похоже, что подкоманда неправильная, **{user}**! Использование: «добавить», «удалить», «список».",
+  "error_no_filters": "Хм~ вам следует ввести хотя бы один фильтр, **{user}** :c",
+  "success_added": "Успешный! Фильтры сохранены для {channel}:\n`{filters}`",
+  "error_no_channel_filters": "Хм~ Для {channel}, **{user}** фильтр не установлен.",
+  "success_removed": "Готово~ Удаление {channel}успешно завершено!",
+  "error_no_channel_list": "Хм~ Для {channel}фильтра нет.",
+  "success_channel_list": "Фильтры {channel}:\n`{filters}`",
+  "error_no_server_filters": "На данный момент на сервере не установлены фильтры~",
+  "success_server_list": "Фильтры серверов:\n{filters}",
+  "command_guide": "Use `{prefix}filter <add|remove|list> [#channel] [words]` to manage automatic filters."
+}

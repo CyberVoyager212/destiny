@@ -1,0 +1,18 @@
+{
+  "success_vip": "👑 **[VIP]** | Saygıdeğer VIP üyemiz **{user}**, özel işiniz **{job}** olarak çalıştınız ve yüksek VIP kazancınız verildi~ ✨👑\n> Kazanılan VIP Miktar: **{amount}** {amountEmoji}\n> Toplam Bakiyeniz: **{balance}** {balanceEmoji}",
+  "success_regular": "**{user}**, {job} olarak çalıştın ve kazancın verildi~ ✨\n> Aldığın miktar: **{amount}** {amountEmoji}\n> Şu an toplam paran: **{balance}** {balanceEmoji}\n\n💡 *VIP üye olarak çalışarak 2-3 kat daha fazla maaş alabileceğinizi biliyor muydunuz?*",
+  "error_generic": "**{user}**, çalışırken bir şeyler ters gitti qwq~\n> Hata: `{error}`",
+  "job_software_developer": "Yazılımcı",
+  "job_cashier": "Kasiyer",
+  "job_courier": "Kurye",
+  "job_graphic_designer": "Grafiker",
+  "job_video_editor": "Video Editörü",
+  "job_tea_maker": "Çaycı",
+  "job_web_designer": "Web Tasarımcısı",
+  "job_animator": "Animatör",
+  "job_intern": "Stajyer",
+  "job_surveyor": "Anketör",
+  "job_translator": "Çevirmen",
+  "command_description": "Para kazanmak için çalışırsınız.",
+  "command_guide": "Kullanım: {prefix}work. Örnek: {prefix}work — çalışarak rastgele miktarda para kazanırsınız."
+}

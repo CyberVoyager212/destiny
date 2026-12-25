@@ -1,0 +1,7 @@
+{
+  "command_description": "Belirtilen kullanıcı adına mesaj gönderir.",
+  "error_no_user": "**{user}**, lütfen taklit edilecek kullanıcıyı etiketle! >///<",
+  "error_no_message": "**{user}**, mesajı yazmayı unutmuşsun gibi~ qwq",
+  "error_generic": "Huuu~ bir hata oluştu **{user}** :c Lütfen tekrar dene!",
+  "command_guide": "Kullanım: {prefix}impersonate @kullanıcı <mesaj>. Örnek: {prefix}impersonate @Ahmet merhaba — mesaj o kullanıcı gibi görünür."
+}

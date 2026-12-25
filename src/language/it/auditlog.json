@@ -1,0 +1,18 @@
+{
+  "command_description": "Elenca gli ultimi 50 audit trail",
+  "error_guild_only": "Ops~ **{user}**, questo comando può essere utilizzato solo sui server 😵",
+  "error_no_logs": "Hmm~ **{user}**, record di controllo non trovato:c",
+  "error_fetch": "Ooops~ Si è verificato un errore durante l'accesso al registro di controllo, **{user}** 😵",
+  "embed_title": "📋 Registri di controllo {guild}",
+  "embed_footer": "Pagina {current}/{total}",
+  "button_back": "⬅️ Indietro",
+  "button_next": "➡️ Avanti",
+  "button_close": "Chiudi",
+  "log_user": "**👤 Utente:** {user}",
+  "log_action": "**⚡ Azione:** {action}",
+  "log_target": "**🎯 Obiettivo:** {target}",
+  "log_reason": "**📝 Motivo:** {reason}",
+  "reason_none": "Motivo non dichiarato",
+  "embed_expires": "⏱️ Il menu scade: {timestamp}",
+  "command_guide": "Esegui `{prefix}auditlog` per vedere le ultime 50 azioni del registro di controllo."
+}

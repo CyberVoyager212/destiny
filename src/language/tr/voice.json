@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, ses modülü bu bota kurulu değil.",
+  "status_active": "Otomatik VC **{channel}** kanalında aktif.",
+  "status_inactive": "Otomatik VC şu anda kapalı.",
+  "error_invalid_subcommand": "Geçersiz alt komut! Kullanım: `voice <join|leave|status>`",
+  "error_not_in_voice": "Bu komutu kullanmak için ses kanalında olmalısın!",
+  "success_join": "Bot **{channel}** ses kanalına katıldı ve bağlı kalacak.",
+  "error_join": "Ses kanalına katılınamadı.",
+  "success_leave": "Bot ses kanalından ayrıldı.",
+  "error_leave": "Ses kanalından ayrılamadı.",
+  "error_generic": "Bir hata oluştu: {error}",
+  "command_description": "Kalıcı sesli kanal katılım sistemi.",
+  "command_guide": "Kullanım: {prefix}voice <join|leave|status>. Örnek: {prefix}voice join — botu sesli kanala alır; {prefix}voice leave ayrılır, {prefix}voice status durumu gösterir."
+}

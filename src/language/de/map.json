@@ -1,0 +1,10 @@
+{
+  "command_description": "Sendet das Kartenbild des angegebenen Standorts per DM",
+  "error_no_location": "**{user}**, geben Sie einen Standort an~ :c",
+  "loading_message": "⏳ | **{user}**, Karte wird vorbereitet~ Wird per DM verschickt 📬",
+  "error_no_map": "**{user}**, keine Karte von diesem Standort empfangen~ :c",
+  "error_dm_closed": "**{user}**, beim Abrufen der Karte ist ein Fehler aufgetreten~ :c\n> Ihre DM-Box ist möglicherweise geschlossen!",
+  "dm_map_message": "Karte für **{location}** 🗺️",
+  "success_sent": "**{user}**, Karte an deine DM gesendet~ 📬✨",
+  "command_guide": "Sendet per DM ein Kartenbild des angegebenen Ortes.\nBeispiel: {prefix}map Berlin"
+}

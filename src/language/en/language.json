@@ -1,0 +1,12 @@
+{
+  "embed_title": "🌍 Language Settings",
+  "embed_description": "Choose your preferred language for bot interactions. Commands will remain in English, but responses will be in your selected language.",
+  "embed_footer": "Your choice is saved permanently",
+  "current_language": "Current Language",
+  "select_placeholder": "Choose a language...",
+  "success_changed": "Language successfully changed to **{language}**!",
+  "preview_title": "Preview",
+  "preview_message": "Hello! This is how messages will look in {language}.",
+  "command_description": "Change and save your preferred bot language.",
+  "command_guide": "Usage: {prefix}language. Example: {prefix}language — pick Turkish or English from the language menu."
+}

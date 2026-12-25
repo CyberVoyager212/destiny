@@ -1,0 +1,12 @@
+{
+  "command_description": "AFK moduna geçer veya AFK kullanıcıları listeler.",
+  "list_no_users": "Şu anda hiç AFK kullanıcı yok~ 😢",
+  "list_title": "AFK Kullanıcılar",
+  "list_footer": "Toplam AFK: {count}",
+  "list_reason_none": "Belirtilmemiş",
+  "list_error": "AFK listesini alırken bir hata oluştu~ 😢",
+  "success_afk": "AFK moduna geçtin~ 💤{reason}",
+  "success_afk_reason": " Sebep: **{reason}**",
+  "error_afk": "AFK moduna geçerken bir hata oluştu~ 😢",
+  "command_guide": "Kullanım: {prefix}afk [sebep] veya {prefix}afk list. Örnek: {prefix}afk yemeğe gidiyorum. Tekrar mesaj yazınca AFK'nız otomatik kaldırılır."
+}

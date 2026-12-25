@@ -1,0 +1,11 @@
+{
+  "command_description": "Erstellt eine Einbettungsnachricht im angegebenen Kanal",
+  "error_no_channel": "ℹ**{user}**, bitte markieren Sie den Kanal, an den Sie die Einbettungsnachricht senden möchten~",
+  "question_title": "**{user}**, geben Sie einen Titel für die Einbettung ein. _(Sie können „cancel“ schreiben, um abzubrechen)_",
+  "question_description": "**{user}**, jetzt Beschreibung eingeben. _(Sie können „cancel“ schreiben, um abzubrechen)_",
+  "info_cancelled": "Transaktion abgebrochen~",
+  "success_sent": "**{user}**, Einbettung erfolgreich an Kanal {channel}gesendet!",
+  "error_generic": "**{user}**, ein Fehler ist aufgetreten oder der Vorgang ist abgelaufen~ Bitte versuchen Sie es erneut :c",
+  "embed_footer": "Erstellt von: {user}",
+  "command_guide": "Erstellt eine Embed-Nachricht im angegebenen Kanal.\nBeispiel: {prefix}embed #channel"
+}

@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Choose a side: `heads`, `tails` or enter amount directly~ qwq",
+  "error_invalid_amount": "**{user}**, enter a valid bet amount~ qwq",
+  "error_insufficient_balance": "**{user}**, insufficient balance~ Current: {balance}",
+  "flipping": "**{user}**, flipping coin~ 🥺💫",
+  "win": "**{user}**, **{result}** came up! ✨\n> Your bet: {bet} → Winnings: {winnings}\n> Total: {balance}",
+  "lose": "**{user}**, **{result}** came up, you lost~ 😢\n> Lost: {bet}\n> Remaining: {balance}",
+  "error_generic": "**{user}**, something went wrong qwq~",
+  "heads": "HEADS",
+  "tails": "TAILS",
+  "command_description": "Bets on a coin flip, heads or tails.",
+  "command_guide": "Usage: {prefix}coinflip <heads|tails> [amount]. Example: {prefix}coinflip heads 100 — bet 100 on heads."
+}

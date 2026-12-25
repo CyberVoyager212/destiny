@@ -1,0 +1,12 @@
+{
+  "command_description": "Botun davet bağlantısını gönderir.",
+  "dm_title": "{botName} - Davet Linki",
+  "dm_description": "**🎉 Botu Sunucuna Davet Et!**\n\nAşağıdaki butona tıklayarak botu kendi sunucuna ekleyebilirsin.\n\n🔗 **[Davet Linki]({link})**\n\n✨ Tüm izinlerle birlikte eklenecek!",
+  "dm_footer": "Teşekkürler! ❤️",
+  "success_sent": "**{user}**, davet linki DM'ine gönderildi!",
+  "error_dm_closed_title": "DM Kapalı",
+  "error_dm_closed_description": "**{username}**, sana DM gönderemiyorum!\n\n⚙️ **Çözüm:** Sunucu ayarlarından DM'leri aç:\n> Sunucu → Gizlilik Ayarları → \"Sunucu üyelerinden gelen direkt mesajlara izin ver\" ✅",
+  "error_generic_title": "Hata Oluştu",
+  "error_generic_description": "⚠️ Davet linki gönderilirken hata oluştu!\n\nLütfen daha sonra tekrar dene.",
+  "command_guide": "Kullanım: {prefix}botinvite. Örnek: {prefix}botinvite — sunucunuza botu eklemek için davet bağlantısını alırsınız."
+}

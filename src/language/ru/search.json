@@ -1,0 +1,15 @@
+{
+  "command_description": "Он выполняет поиск в Google и показывает результаты.",
+  "error_no_query": "Введите слово, которое хотите найти~ :c",
+  "searching": "Поиск `{query}`...",
+  "error_no_results": "По запросу `{query}`~ результатов не найдено 😢",
+  "title": "Результаты поиска для «{query}»",
+  "footer": "Страница {current}/{total}• Поиск Google • {username}",
+  "quick_answer": "**Быстрый ответ**\n>{answer}",
+  "knowledge_graph": "**{title}** — {type}>{description}",
+  "button_prev": "◀ Предыдущий",
+  "button_close": "✕ Закрыть",
+  "button_next": "Далее ▶",
+  "error_generic": "При поиске произошла ошибка~ :c",
+  "command_guide": "Run `{prefix}search <query>` to search Google and view results."
+}

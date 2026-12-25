@@ -1,0 +1,19 @@
+{
+  "command_description": "Affiche les messages récemment supprimés avec l'heure à laquelle ils ont été supprimés ou vous pouvez supprimer des enregistrements spécifiques",
+  "error_guild_only": "Aa~ cette commande ne peut être utilisée que sur les serveurs, **{user}** :c",
+  "error_no_messages": "Hmm~ aucun message supprimé trouvé, **{user}** !",
+  "success_download": "Voici tous les messages supprimés, **{user}**~",
+  "error_no_permission": "Désolé, **{user}**, vous n'êtes pas autorisé à utiliser cette commande~",
+  "error_invalid_number": "Numéro de message invalide !",
+  "success_deleted_single": "Message # {num}supprimé avec succès !",
+  "error_user_not_found": "Aucun message supprimé n'a été trouvé pour l'utilisateur spécifié.",
+  "success_deleted_user": "Le message de **{username}** {count}a été supprimé !",
+  "error_no_target": "Spécifiez un numéro ou un nom d'utilisateur à supprimer ! Utilisation : supprimer dmsgs <numéro> ou supprimer dmsgs <utilisateur>",
+  "page_header": "Voici les derniers messages supprimés, **{user}**~ (Page {current}/{total}, Total : {count})",
+  "usage_info": "💡 Utilisation :\n• `delete dmsgs <numéro>` - Supprimer le message\n• `delete dmsgs <user>` - Supprime tous les messages de l'utilisateur",
+  "button_first": "⏪ Premièrement",
+  "button_prev": "◀️ Précédent",
+  "button_next": "Suivant ▶️",
+  "button_last": "Dernier ⏩",
+  "command_guide": "Affiche les messages récemment supprimés avec les heures de suppression ; les sous-commandes dmsgs delete et dmsgs download gèrent les entrées. Exemple : {prefix}deletedmessages"
+}

@@ -1,0 +1,14 @@
+{
+  "command_description": "Aggiunge più prefissi al server",
+  "info_current": "**Prefissi attivi:** {prefixes}\n✨ Per aggiungerne uno nuovo: `{prefix}prefix <nuovo>`",
+  "success_reset": "Tutti i prefissi personalizzati sono stati eliminati. Impostazione predefinita: `{prefix}` ✨",
+  "error_no_prefix": "Specificare il prefisso da eliminare~",
+  "error_cannot_delete_default": "Il prefisso predefinito `{prefix}` non può essere eliminato~",
+  "error_not_in_list": "`{prefix}` non è nel tuo elenco di prefissi~",
+  "success_remove": "Rimosso il prefisso `{prefix}` ✨\n📋 Prefissi attivi: {remaining}",
+  "error_too_long": "Il prefisso può contenere un massimo di **5 caratteri**~ :c",
+  "error_already_exists": "`{prefix}` è già nell'elenco dei prefissi attivi~ :c",
+  "success_add": "`{prefix}` aggiunto come prefisso! ✨\n📋 **Prefissi attivi:** {all}\n> Puoi vedere i comandi con `{prefix}help` o `{default}help`~",
+  "error_generic": "Si è verificato un errore durante l'impostazione del prefisso~ 😢",
+  "command_guide": "Usa `{prefix}prefix [new|remove|reset]` per aggiungere, rimuovere o resettare i prefissi personalizzati del server."
+}

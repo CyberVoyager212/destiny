@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "请输入有效号码~",
+  "error_old_messages_confirm": "**{user}**、{count} 无法集体删除，因为该消息已超过 14 天~\n输入“我同意”即可一一删除，输入“我不同意”即可取消。",
+  "timeout": "时间到了，交易取消~ :c",
+  "success_old_deleted": "{count}旧留言一一删除~✨",
+  "cancelled": "交易取消~:c",
+  "success": "共删除 {count} 条消息~ ✨",
+  "error_generic": "**{user}**，发生错误~重试:c",
+  "confirm_word": "确认",
+  "cancel_word": "取消",
+  "command_description": "删除指定数量的消息。",
+  "command_guide": "删除指定数量的消息：{prefix}clear <数量>，例如 {prefix}clear 20。"
+}

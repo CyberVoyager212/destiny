@@ -1,0 +1,16 @@
+{
+  "command_description": "Enumera los artículos en su inventario",
+  "empty_title": "El inventario está vacío",
+  "empty_desc": "**{user}**, ¡tu inventario está vacío!\n\n💡 Atrapa animales con el comando 'zoológico' o gana artículos con comandos económicos.",
+  "title": "{user} - Inventario",
+  "title_page": "{user} - Inventario ({page}/{total})",
+  "description": "**🎒 Artículos en su inventario**",
+  "quantity": "Cantidad: **{count}**",
+  "total_value": "Valor Total",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "▶️",
+  "error_title": "Se produjo un error",
+  "error_desc": "⚠️ **Error:**\n```{error}```\n\n¡Inténtelo de nuevo más tarde!",
+  "item_unknown": "Desconocido"
+}

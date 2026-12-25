@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**，请标记角色或输入ID~ `whohasrole @Role`",
+  "error_role_not_found": "**{user}**，我找不到指定的角色~请确保标记正确:c",
+  "error_no_members": "**{user}**，这个角色好像没有人uwu~",
+  "embed_title": "具有角色 {role} 的用户",
+  "more_members": "...以及 **{count}** 更多",
+  "footer": "请求者：{user}",
+  "error_generic": "**{user}**，出问题了qwq~\n> 错误：`{error}`",
+  "command_description": "列出拥有指定角色的用户。",
+  "command_guide": "列出拥有某角色的成员：{prefix}whohasrole @角色。"
+}

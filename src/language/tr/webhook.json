@@ -1,0 +1,7 @@
+{
+  "error_no_permission": "**{user}**, bana `Webhookları Yönet` izni verilmemiş :c",
+  "error_no_message": "**{user}**, lütfen gönderilecek mesajı yaz: `webhookat <mesaj>` owo",
+  "error_create_webhook": "**{user}**, webhook oluşturulamadı qwq~\n> Hata: `{error}`",
+  "success": "**{user}**, message sent anonymously~",
+  "error_generic": "**{user}**, webhook mesajı gönderilirken bir hata oluştu qwq~\n> Hata: `{error}`"
+}

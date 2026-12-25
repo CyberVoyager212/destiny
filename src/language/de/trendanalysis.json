@@ -1,0 +1,9 @@
+{
+  "error_guild_only": "{user}, dieser Befehl kann nur auf einem Server verwendet werden!",
+  "error_no_data": "{user}, es gibt noch keine Nachrichtendaten zur Analyse.",
+  "embed_title": "Stündliche Nachrichtenaktivität",
+  "footer": "Analysiert von {user}",
+  "error_generic": "{user}, ein Fehler ist aufgetreten: {error}",
+  "command_guide": "Analysiert die Nachrichtenaktivität des Servers und zeigt Trends an. Beispiel: {prefix}trendanalysis",
+  "command_description": "Analysiert die Nachrichtenaktivität auf dem Server."
+}

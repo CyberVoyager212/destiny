@@ -1,0 +1,16 @@
+{
+  "command_description": "Envanterinizdeki eşyaları listeler",
+  "empty_title": "Envanter Boş",
+  "empty_desc": "**{user}**, envanterin boş!\n\n💡 `zoo` komutuyla hayvan yakala veya ekonomi komutlarıyla eşya kazan.",
+  "title": "{user} - Envanter",
+  "title_page": "{user} - Envanter ({page}/{total})",
+  "description": "**🎒 Envanterindeki Eşyalar**",
+  "quantity": "Miktar: **{count}**",
+  "total_value": "Toplam Değer",
+  "total_value_amount": "**{amount}** 💰",
+  "button_prev": "◀️",
+  "button_next": "▶️",
+  "error_title": "Hata Oluştu",
+  "error_desc": "⚠️ **Hata:**\n```{error}```\n\nLütfen daha sonra tekrar dene!",
+  "item_unknown": "Bilinmeyen"
+}

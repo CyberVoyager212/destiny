@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**, etiqueta a un usuario válido~ no puedes robarte a ti mismo ni al robot :c",
+  "error_empty_inventory": "**{user}**, el inventario de la persona objetivo está vacío ~ no hay nada que robar :c",
+  "error_invalid_item": "**{user}**, no se encontró ningún artículo válido, el inventario del objetivo falta o está dañado :c",
+  "success": "**{user}**, robaste con éxito {emoji} **{item}** de {target} y lo vendiste para ganar **{value} {moneyEmoji}**. ✨",
+  "error_generic": "**{user}**, ¡uf! Hubo un problema durante el robo... Por favor, ten paciencia y vuelve a intentarlo~ :c"
+}

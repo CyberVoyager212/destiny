@@ -1,0 +1,19 @@
+{
+  "command_description": "Показывает недавно удаленные сообщения с указанием времени их удаления или вы можете удалить определенные записи.",
+  "error_guild_only": "Аа~ эту команду можно использовать только на серверах, **{user}** :c",
+  "error_no_messages": "Хмм~ удаленных сообщений не найдено, **{user}**!",
+  "success_download": "Вот все удаленные сообщения, **{user}**~",
+  "error_no_permission": "Извините, **{user}**, у вас нет прав на использование этой команды~",
+  "error_invalid_number": "Неверный номер сообщения!",
+  "success_deleted_single": "Сообщение #{num}успешно удалено!",
+  "error_user_not_found": "Удаленных сообщений для указанного пользователя не найдено.",
+  "success_deleted_user": "Сообщение **{username}** пользователя {count}было удалено!",
+  "error_no_target": "Укажите номер или имя пользователя для удаления! Использование: удалить dmsgs <номер> или удалить dmsgs <пользователь>.",
+  "page_header": "Вот последние удаленные сообщения, **{user}**~ (страница {current}/{total}, всего: {count})",
+  "usage_info": "💡Использование:\n• `delete dmsgs <номер>` — удалить сообщение.\n• `delete dmsgs <пользователь>` — удалить все сообщения пользователя.",
+  "button_first": "⏪ Сначала",
+  "button_prev": "◀️ Предыдущий",
+  "button_next": "Дальше ▶️",
+  "button_last": "Последний ⏩",
+  "command_guide": "Use `{prefix}deletedmessages` to list recent deletions, `delete <user> [time]` to remove records, or `download` to export."
+}

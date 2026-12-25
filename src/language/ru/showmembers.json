@@ -1,0 +1,8 @@
+{
+  "loading": "**{user}**, загрузка участников~ на больших серверах может занять некоторое время ⏱",
+  "error_no_members": "На сервере не найдено участников~ :c",
+  "success": "Всего найдено **{count} участников**!\nВы можете скачать участников сервера в формате .txt ниже ✨",
+  "error_generic": "**{user}**, ух! Произошла ошибка при наборе участников~ :c",
+  "command_description": "Lists all members.",
+  "command_guide": "Run `{prefix}showmembers` to list member tags and IDs."
+}

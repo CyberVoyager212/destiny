@@ -1,0 +1,13 @@
+{
+  "command_description": "提供对频道的自定义过滤",
+  "error_invalid_sub": "嗯~看起来子命令是错误的，**{user}**！用法：“添加”、“删除”、“列表”",
+  "error_no_filters": "嗯~您应该至少输入一个过滤器，**{user}** :c",
+  "success_added": "成功的！为 {channel}保存的过滤器：\n`{filters}`",
+  "error_no_channel_filters": "嗯~{channel}、**{user}**没有设置滤镜。",
+  "success_removed": "完成啦~{channel}的删除已成功完成！",
+  "error_no_channel_list": "嗯~{channel}没有滤镜。",
+  "success_channel_list": "{channel}过滤器：\n`{filters}`",
+  "error_no_server_filters": "服务器上目前没有设置过滤器~",
+  "success_server_list": "服务器过滤器：\n{filters}",
+  "command_guide": "频道消息过滤：{prefix}filter <add|remove|list> [#频道] [词1,词2]，例如 {prefix}filter add #聊天 广告,代刷。"
+}

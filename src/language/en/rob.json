@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**, mention a valid user~ you can't rob yourself or a bot :c",
+  "error_empty_inventory": "**{user}**, target's inventory is empty~ nothing to steal :c",
+  "error_invalid_item": "**{user}**, no valid item found, target's inventory is incomplete or corrupted :c",
+  "success": "**{user}**, you successfully stole {emoji} **{item}** from {target} and sold it for **{value} {moneyEmoji}**! ✨",
+  "error_generic": "**{user}**, oof! Something went wrong during the robbery... Please be patient and try again~ :c"
+}

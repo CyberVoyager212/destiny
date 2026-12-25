@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**، يرجى وضع علامة على الدور أو إدخال المعرف~ `whohasrole @Role`",
+  "error_role_not_found": "**{user}**، لم أتمكن من العثور على الدور المحدد ~ تأكد من وضع علامة عليه بشكل صحيح :c",
+  "error_no_members": "**{user}**، يبدو أنه لا يوجد أحد في هذا الدور uwu~",
+  "embed_title": "المستخدمون ذوو الدور {role}",
+  "more_members": "...و **{count}** المزيد",
+  "footer": "تم الطلب بواسطة: {user}",
+  "error_generic": "**{user}**، حدث خطأ ما qwq~\n> خطأ: `{error}`",
+  "command_description": "سرد المستخدمين الذين لديهم الرتبة المحددة.",
+  "command_guide": "سرد الأعضاء الذين لديهم رتبة معينة: {prefix}whohasrole @رتبة."
+}

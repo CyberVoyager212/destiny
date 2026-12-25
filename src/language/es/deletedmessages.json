@@ -1,0 +1,19 @@
+{
+  "command_description": "Muestra mensajes eliminados recientemente con la hora en que fueron eliminados o puede eliminar registros específicos",
+  "error_guild_only": "Aa~ este comando solo se puede usar en servidores, **{user}** :c",
+  "error_no_messages": "Hmm~ ¡no se encontraron mensajes eliminados, **{user}**!",
+  "success_download": "Aquí están todos los mensajes eliminados, **{user}**~",
+  "error_no_permission": "Lo siento, **{user}**, no estás autorizado a utilizar este comando~",
+  "error_invalid_number": "¡Número de mensaje no válido!",
+  "success_deleted_single": "¡Mensaje #{num}eliminado exitosamente!",
+  "error_user_not_found": "No se encontraron mensajes eliminados para el usuario especificado.",
+  "success_deleted_user": "¡El mensaje {count}de **{username}** ha sido eliminado!",
+  "error_no_target": "¡Especifique un número o nombre de usuario para eliminar! Uso: eliminar dmsgs <número> o eliminar dmsgs <usuario>",
+  "page_header": "Aquí están los últimos mensajes eliminados, **{user}**~ (Página {current}/{total}, Total: {count})",
+  "usage_info": "💡 Uso:\n• `delete dmsgs <número>` - Eliminar mensaje\n• `delete dmsgs <usuario>` - Elimina todos los mensajes del usuario",
+  "button_first": "⏪ Primero",
+  "button_prev": "◀️ Anterior",
+  "button_next": "Siguiente ▶️",
+  "button_last": "Último ⏩",
+  "command_guide": "Muestra los mensajes eliminados recientemente con sus horas; los subcomandos dmsgs delete y dmsgs download gestionan las entradas. Ejemplo: {prefix}deletedmessages"
+}

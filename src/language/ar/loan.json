@@ -1,0 +1,18 @@
+{
+  "command_description": "الاقتراض أو الدفع أو عرض حالة الديون الحالية.",
+  "borrow_invalid_amount": "أدخل مبلغًا صالحًا~ 😖",
+  "borrow_existing_loan": "قم بسداد دينك الحالي، ثم احصل على دين جديد ~ 😵",
+  "borrow_max_exceeded": "الحد الأقصى الذي يمكنك سحبه: **{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** تم النقل إلى حساب {emoji}✨\nدرجة الائتمان: **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** تمت إضافة {emoji}✨\nدرجة الائتمان الخاصة بك: **{credit}** 💖",
+  "pay_invalid_amount": "أدخل مبلغ دفع صالح ~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | ليس عليك حاليا أي ديون 😉",
+  "pay_no_loan_normal": "ليس عليك دين 😉",
+  "pay_insufficient_funds": "ليس لديك المال الكافي 😖",
+  "pay_complete": "لقد سددت ديونك بالكامل! ✨ درجة الائتمان الخاصة بك: **{credit}** 💖",
+  "pay_partial": "**{paid}** مدفوع 💪\nالدين المتبقي: **{remaining}** {emoji}الائتمان: **{credit}** 💖",
+  "status_no_loan": "أنت حاليًا خالي من الديون~ Credit: **{credit}** 💎",
+  "status_info": "💸 **الدين الحالي:** {amount}{emoji}📅 **عند الاستلام:** {time}📊 **درجة الائتمان الخاصة بك:** {credit}",
+  "error_invalid_subcommand": "الأوامر الفرعية: `borrow`، `pay`، `status`",
+  "command_guide": "إدارة القروض: {prefix}loan borrow <المبلغ> للاستلاف، و{prefix}loan pay <المبلغ> للسداد، و{prefix}loan status لعرض الحالة."
+}

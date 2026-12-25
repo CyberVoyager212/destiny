@@ -1,0 +1,18 @@
+{
+  "success_vip": "👑 **[VIP]** | Nostro stimato membro VIP **{user}**, hai svolto il tuo lavoro speciale **{job}** e hai ricevuto guadagni VIP elevati~ ✨👑\n> Importo VIP vinto: **{amount}** {amountEmoji}\n> Il tuo saldo totale: **{balance}** {balanceEmoji}",
+  "success_regular": "**{user}**, hai lavorato come {job} e i tuoi guadagni sono stati dati~ ✨\n> Importo ottenuto: **{amount}** {amountEmoji}\n> Il tuo denaro totale adesso: **{balance}** {balanceEmoji}\n\n💡 *Sapevi che puoi guadagnare 2-3 volte di più lavorando come membro VIP?*",
+  "error_generic": "**{user}**, qualcosa è andato storto durante il funzionamento qwq~\n> Errore: `{error}`",
+  "job_software_developer": "Programmatore",
+  "job_cashier": "Cassiere",
+  "job_courier": "Messaggero",
+  "job_graphic_designer": "Artista grafico",
+  "job_video_editor": "Redattore video",
+  "job_tea_maker": "negozio di tè",
+  "job_web_designer": "Progettista web",
+  "job_animator": "Animatore",
+  "job_intern": "Stagista",
+  "job_surveyor": "Sondaggista",
+  "job_translator": "Traduttore",
+  "command_description": "Work to earn money.",
+  "command_guide": "Esegui `{prefix}work` per lavorare e guadagnare soldi (ha cooldown)."
+}

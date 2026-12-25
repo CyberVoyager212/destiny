@@ -1,0 +1,11 @@
+{
+  "error_no_args": "**{user}**, tagga un ruolo o inserisci l'ID~ \"whohasrole @Role\"",
+  "error_role_not_found": "**{user}**, non sono riuscito a trovare il ruolo specificato~ assicurati di taggarlo correttamente :c",
+  "error_no_members": "**{user}**, sembra che non ci sia nessuno in questo ruolo uwu~",
+  "embed_title": "Utenti con ruolo {role}",
+  "more_members": "...e **{count}** altro ancora",
+  "footer": "Richiesto da: {user}",
+  "error_generic": "**{user}**, qualcosa è andato storto qwq~\n> Errore: `{error}`",
+  "command_description": "Lists users with a role.",
+  "command_guide": "Esegui `{prefix}whohasrole @Ruolo` per vedere tutti coloro che hanno quel ruolo."
+}

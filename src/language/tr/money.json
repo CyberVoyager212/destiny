@@ -1,0 +1,17 @@
+{
+  "command_description": "Yönetici: kullanıcı para yönetimi.",
+  "error_no_user": "Kullanıcı etiketle~",
+  "error_invalid_amount": "Geçerli miktar gir~",
+  "error_generic": "Para işlenirken hata oluştu~",
+  "success_add": "**{user}** kullanıcısına **{amount}** {emoji} eklendi ✨",
+  "success_remove": "**{user}** kullanıcısından **{amount}** {emoji} çıkarıldı ✨",
+  "success_set": "**{user}** bakiyesi **{amount}** {emoji} olarak ayarlandı ✨",
+  "resetting_all": "Tüm bakiyeler sıfırlanıyor... ⏱",
+  "reset_all_title": "Tüm Paralar Sıfırlandı!",
+  "reset_all_description": "**{count}** kullanıcının bakiyesi sıfırlandı ✨",
+  "reset_user_title": "Bakiye Sıfırlandı",
+  "reset_user_field": "Kullanıcı",
+  "reset_balance_field": "Yeni Bakiye",
+  "error_invalid_subcommand": "Geçerli alt komutlar: `add`, `remove`, `set`, `reset`",
+  "command_guide": "Kullanım: {prefix}money <add|remove|set|reset> @kullanıcı [miktar]. Örnek: {prefix}money add @Ahmet 1000 — kullanıcıya 1000 para ekler."
+}

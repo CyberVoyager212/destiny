@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**, bitte schreiben Sie eine Nachricht~ Sie können keine leeren Nachrichten senden :c",
+  "success": "**{user}**, Ihre Nachricht wurde erfolgreich gesendet! ✨",
+  "error_generic": "**{user}**, pfui! Beim Senden der Nachricht ist ein Problem aufgetreten. Versuchen Sie es erneut. :c",
+  "command_guide": "Sendet deine Nachricht als Bot an den Server.\nBeispiel: {prefix}say Willkommen auf dem Server!",
+  "command_description": "Sendet die angegebene Nachricht an den Server."
+}

@@ -1,0 +1,17 @@
+{
+  "command_description": "Admin: Benutzergeldverwaltung",
+  "error_no_user": "Benutzer markieren~",
+  "error_invalid_amount": "Geben Sie einen gültigen Betrag ein",
+  "error_generic": "Bei der Geldverarbeitung ist ein Fehler aufgetreten~",
+  "success_add": "**{amount}** {emoji} zu **{user}** hinzugefügt ✨",
+  "success_remove": "**{amount}** {emoji} aus **{user}** entfernt ✨",
+  "success_set": "**{user}** Guthaben auf **{amount}** {emoji} ✨ gesetzt",
+  "resetting_all": "Alle Guthaben werden zurückgesetzt... ⏱",
+  "reset_all_title": "Alle Münzen zurückgesetzt!",
+  "reset_all_description": "**{count}** Das Guthaben des Benutzers wurde zurückgesetzt ✨",
+  "reset_user_title": "Zurücksetzen des Guthabens",
+  "reset_user_field": "Benutzer",
+  "reset_balance_field": "Neue Balance",
+  "error_invalid_subcommand": "Gültige Unterbefehle: „add“, „remove“, „set“, „reset“.",
+  "command_guide": "Admin-Verwaltung von Nutzer-Geld: add, remove, set oder reset mit Nutzer und Betrag.\nBeispiel: {prefix}money add @user 500"
+}

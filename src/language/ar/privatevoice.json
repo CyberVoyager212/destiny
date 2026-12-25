@@ -1,0 +1,19 @@
+{
+  "usage": "Kullanım: `privatevoice <create|delete|listen|setup> [hub-name] [category-name]`",
+  "invalid_subcommand": "❌ Invalid subcommand! Use `create`, `delete`, `listen` or `setup`.",
+  "default_hub_name": "Private Voice",
+  "default_category_name": "Private Voice Channels",
+  "reason_category": "Creating private voice category",
+  "hub_exists": "❌ A hub channel with that name already exists!",
+  "reason_hub": "Creating private voice hub channel",
+  "setup_embed_title": "🎙️ Private Voice System Installed",
+  "setup_embed_desc": "Category: **{category}**\nHub channel: **{hub}**\n\nWhen users join the hub, a private channel is created automatically.",
+  "create_success": "✅ Private voice hub created: {channel}",
+  "no_hub_to_delete": "❌ No hub channel found to delete.",
+  "reason_delete": "Deleting private voice hub",
+  "delete_success": "✅ Private voice system and hub channel deleted.",
+  "listen_not_found": "❌ No voice channel found with that name or ID.",
+  "listen_success": "✅ Private voice hub set to {channel}!",
+  "command_description": "إدارة نظام القنوات الصوتية الخاصة.",
+  "command_guide": "إدارة القنوات الصوتية الخاصة: {prefix}privatevoice <create|delete|listen|setup> [اسم المركز] [اسم الفئة]؛ setup للإعداد وlisten للاستماع."
+}

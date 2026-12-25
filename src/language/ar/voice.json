@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}، وحدة الصوت غير مثبتة على هذا البوت.",
+  "status_active": "الصوت التلقائي نشط في القناة **{channel}**.",
+  "status_inactive": "الصوت التلقائي غير نشط حاليًا.",
+  "error_invalid_subcommand": "أمر فرعي غير صالح! الاستخدام: `voice <join|leave|status>`",
+  "error_not_in_voice": "يجب أن تكون في قناة صوتية لاستخدام هذا الأمر!",
+  "success_join": "انضم البوت إلى القناة الصوتية **{channel}** وسيبقى متصلًا.",
+  "error_join": "تعذر الانضمام إلى القناة الصوتية.",
+  "success_leave": "غادر البوت القناة الصوتية.",
+  "error_leave": "تعذر مغادرة القناة الصوتية.",
+  "error_generic": "حدث خطأ: {error}",
+  "command_description": "نظام الانضمام المستمر إلى القناة الصوتية.",
+  "command_guide": "إدارة القناة الصوتية: {prefix}voice <join|leave|status> لجعل البوت ينضم أو يغادر القناة الصوتية أو عرض حالة الاتصال."
+}

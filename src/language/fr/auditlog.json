@@ -1,0 +1,18 @@
+{
+  "command_description": "Répertorie les 50 dernières pistes d'audit",
+  "error_guild_only": "Oups~ **{user}**, cette commande ne peut être utilisée que sur les serveurs 😵",
+  "error_no_logs": "Hmm~ **{user}**, enregistrement d'audit introuvable :c",
+  "error_fetch": "Oups~ Une erreur s'est produite lors de l'accès au journal d'audit, **{user}** 😵",
+  "embed_title": "📋 Journaux d'audit {guild}",
+  "embed_footer": "Page {current}/{total}",
+  "button_back": "⬅️ Retour",
+  "button_next": "➡️ Suivant",
+  "button_close": "Fermer",
+  "log_user": "**👤 Utilisateur :** {user}",
+  "log_action": "**⚡Action :** {action}",
+  "log_target": "**🎯 Cible :** {target}",
+  "log_reason": "**📝 Raison :** {reason}",
+  "reason_none": "Raison non indiquée",
+  "embed_expires": "⏱️ Le menu expire : {timestamp}",
+  "command_guide": "Liste les 50 dernières entrées du journal d'audit du serveur. Exemple : {prefix}auditlog"
+}

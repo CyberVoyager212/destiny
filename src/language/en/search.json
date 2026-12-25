@@ -1,0 +1,15 @@
+{
+  "command_description": "Searches Google and displays results.",
+  "error_no_query": "Write the keyword you want to search~ :c",
+  "searching": "Searching for `{query}`...",
+  "error_no_results": "No results found for `{query}`~ 😢",
+  "title": "Search results for \"{query}\"",
+  "footer": "Page {current}/{total} • Google search • {username}",
+  "quick_answer": "**Quick Answer**\n> {answer}",
+  "knowledge_graph": "**{title}** — {type}\n> {description}",
+  "button_prev": "◀ Previous",
+  "button_close": "✕ Close",
+  "button_next": "Next ▶",
+  "error_generic": "An error occurred during search~ :c",
+  "command_guide": "Usage: {prefix}search <query>. Example: {prefix}search discord bot — lists search results."
+}

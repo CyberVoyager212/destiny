@@ -1,0 +1,19 @@
+{
+  "command_description": "Emoji butonlarıyla rol seçim sistemi kurar.",
+  "usage_setup": "kur",
+  "usage_remove": "sil",
+  "usage_role": "@rol",
+  "usage_emoji": "emoji",
+  "usage_role2": "@rol2",
+  "usage_emoji2": "emoji",
+  "error_usage": "Kullanım: `{prefix}buttonrole {setup} {role} ; {emoji} ; {role2} ; {emoji2}` veya `{prefix}buttonrole {remove}`",
+  "error_min_pairs": "En az 1 rol & emoji eşleştirmesi yapmalısın!",
+  "error_role_not_found": "Rol bulunamadı: {role}",
+  "error_no_pairs": "Geçerli rol-emoji eşleşmesi bulunamadı.",
+  "error_not_setup": "Zaten kurulmamış.",
+  "menu_title": "🎭 Rol Seçim Menüsü",
+  "menu_description": "Aşağıdaki butonlara basarak istediğiniz rolleri alabilirsiniz.\n\n{pairs}",
+  "success_setup": "Buton rol sistemi kuruldu!",
+  "success_removed": "Buton rol mesajı silindi.",
+  "command_guide": "Kullanım: {prefix}buttonrole setup @rol ; 😀 ; @rol2 ; 🔥 veya {prefix}buttonrole remove. Örnek: {prefix}buttonrole setup @VIP ; 👑 ; @Üye ; 🎮 — emojiye eşleşen roller buton olarak eklenir."
+}

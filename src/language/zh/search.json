@@ -1,0 +1,15 @@
+{
+  "command_description": "它在 Google 上搜索并显示结果。",
+  "error_no_query": "输入你要搜索的词~ :c",
+  "searching": "正在搜索“{query}”...",
+  "error_no_results": "没有找到“{query}”的结果~ 😢",
+  "title": "搜索结果“{query}”",
+  "footer": "页码 {current}/{total}• Google 搜索 • {username}",
+  "quick_answer": "**快速回复**\n>{answer}",
+  "knowledge_graph": "**{title}** — {type}>{description}",
+  "button_prev": "◀ 上一页",
+  "button_close": "✕ 关闭",
+  "button_next": "下一页 ▶",
+  "error_generic": "搜索时出错~:c",
+  "command_guide": "在 Google 搜索并显示结果：{prefix}search <关键词>，例如 {prefix}search 天气预报。"
+}

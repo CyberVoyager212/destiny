@@ -1,0 +1,18 @@
+{
+  "success_vip": "👑 **[VIP]** | Наш уважаемый VIP-участник **{user}**, вы работали на своей специальной работе **{job}** и получали высокие VIP-заработки~ ✨👑\n> Сумма выигрыша VIP: **{amount}** {amountEmoji}\n> Ваш общий баланс: **{balance}** {balanceEmoji}",
+  "success_regular": "**{user}**, ты работал {job} и твой заработок был выплачен~ ✨\n> Сумма, которую вы получите: **{amount}** {amountEmoji}\n> Ваша общая сумма денег сейчас: **{balance}** {balanceEmoji}\n\n💡 *Знаете ли вы, что работая VIP-участником, вы можете зарабатывать в 2-3 раза больше?*",
+  "error_generic": "**{user}**, во время работы что-то пошло не так qwq~\n> Ошибка: `{error}`",
+  "job_software_developer": "Программист",
+  "job_cashier": "Касса",
+  "job_courier": "Мессенджер",
+  "job_graphic_designer": "Художник-график",
+  "job_video_editor": "Видеоредактор",
+  "job_tea_maker": "чайный магазин",
+  "job_web_designer": "Веб-дизайнер",
+  "job_animator": "Аниматор",
+  "job_intern": "Стажер",
+  "job_surveyor": "Опросник",
+  "job_translator": "Переводчик",
+  "command_description": "Work to earn money.",
+  "command_guide": "Run `{prefix}work` to work and earn money (has cooldown)."
+}

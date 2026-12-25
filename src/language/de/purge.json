@@ -1,0 +1,10 @@
+{
+  "error_no_args": "**{user}**, bitte geben Sie den Benutzer oder das Wort ein, das gelöscht werden soll! Beispiel: `purge @user ; #channel` oder `purge word; alle`",
+  "error_empty_search": "**{user}**, Suchbegriff darf nicht leer sein~ :c",
+  "error_no_messages": "**{user}**, keine geeigneten Nachrichten zum Löschen gefunden ~ möglicherweise zu alt oder bereits gelöscht :c",
+  "success": "**{user}** hat insgesamt **{count}** Nachrichten erfolgreich gelöscht! ✨",
+  "error_channels": "Fehler beim Löschen einiger Kanäle: {channels}. Bitte überprüfen Sie diese manuell",
+  "error_generic": "**{user}**, pfui! Es ist ein Problem aufgetreten und die Transaktion konnte nicht abgeschlossen werden. Bitte versuchen Sie es später noch einmal ~ :c",
+  "command_guide": "Löscht Nachrichten im Format: {prefix}purge @user ; #channel oder purge stichwort ; all.\nBeispiel: {prefix}purge @user ; #chat",
+  "command_description": "Löscht Massen von Nachrichten eines Nutzers oder mit einem Stichwort."
+}

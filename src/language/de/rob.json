@@ -1,0 +1,7 @@
+{
+  "error_invalid_target": "**{user}**, markiere einen gültigen Benutzer~ du kannst weder dich selbst noch den Bot ausrauben :c",
+  "error_empty_inventory": "**{user}**, das Inventar der Zielperson ist leer ~ nichts zu stehlen :c",
+  "error_invalid_item": "**{user}**, kein gültiger Artikel gefunden, das Inventar des Ziels fehlt oder ist beschädigt :c",
+  "success": "**{user}**, Sie haben erfolgreich {emoji} **{item}** von {target} gestohlen und es verkauft, um **{value} {moneyEmoji}** zu gewinnen! ✨",
+  "error_generic": "**{user}**, pfui! Während des Raubüberfalls ist ein Problem aufgetreten... Bitte haben Sie etwas Geduld und versuchen Sie es erneut~ :c"
+}

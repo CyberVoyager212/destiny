@@ -1,0 +1,18 @@
+{
+  "command_description": "Empruntez, payez ou consultez l’état actuel de votre dette.",
+  "borrow_invalid_amount": "Entrez un montant valide~ 😖",
+  "borrow_existing_loan": "Remboursez votre dette actuelle, puis contractez-en une nouvelle ~ 😵",
+  "borrow_max_exceeded": "Maximum que vous pouvez retirer : **{max}** {emoji}😳",
+  "borrow_success_vip": "👑 **[VIP]** | **{amount}** transféré sur le compte {emoji}✨\nCrédit : **{credit}** 💎",
+  "borrow_success_normal": "**{amount}** {emoji}ajouté ✨\nVotre pointage de crédit : **{credit}** 💖",
+  "pay_invalid_amount": "Entrez le montant du paiement valide ~ 😵",
+  "pay_no_loan_vip": "👑 **[VIP]** | Vous n'avez actuellement aucune dette 😎",
+  "pay_no_loan_normal": "Vous n'avez aucune dette 😎",
+  "pay_insufficient_funds": "Vous n'avez pas assez d'argent 😖",
+  "pay_complete": "Vous avez entièrement remboursé votre dette ! ✨ Votre pointage de crédit : **{credit}** 💖",
+  "pay_partial": "**{paid}** payé 💪\nDette restante : **{remaining}** {emoji}Crédit : **{credit}** 💖",
+  "status_no_loan": "Vous n'avez actuellement aucune dette~ Crédit : **{credit}** 💎",
+  "status_info": "💸 **Dette actuelle :** {amount}{emoji}📅 **Une fois reçu :** {time}📊 **Votre pointage de crédit :** {credit}",
+  "error_invalid_subcommand": "Sous-commandes : `borrow`, `pay`, `status`",
+  "command_guide": "Gère les prêts : borrow pour emprunter, pay pour rembourser, status pour l'état actuel.\nExemple : {prefix}loan borrow 500"
+}

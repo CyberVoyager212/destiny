@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Выберите сторону: «решка», «орёл» или введите сумму напрямую~ qwq",
+  "error_invalid_amount": "**{user}**, введите действительную ставку~ qwq",
+  "error_insufficient_balance": "**{user}**, у тебя недостаточно денег~ Сейчас: {balance}",
+  "flipping": "**{user}**, швыряю деньги~ 🥺💫",
+  "win": "**{user}**, **{result}** прибыл! ✨\n> Ставка: {bet} → Победа: {winnings}\n> Всего: {balance}",
+  "lose": "**{user}**, **{result}** пришел, ты проиграл~ 😢\n> Вы проиграли: {bet}\n> Остаток: {balance}",
+  "error_generic": "**{user}**, что-то пошло не так qwq~",
+  "heads": "ПИСЬМО",
+  "tails": "головы",
+  "command_description": "Coin flip betting.",
+  "command_guide": "Use `{prefix}coinflip <heads|tails> [amount]`, e.g. `{prefix}coinflip heads 50`."
+}

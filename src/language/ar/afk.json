@@ -1,0 +1,12 @@
+{
+  "command_description": "يقوم بالتبديل إلى وضع AFK أو يسرد مستخدمي AFK.",
+  "list_no_users": "لا يوجد حاليا أي مستخدمين AFK ~ 😢",
+  "list_title": "مستخدمو AFK",
+  "list_footer": "إجمالي AFK: {count}",
+  "list_reason_none": "غير محدد",
+  "list_error": "حدث خطأ أثناء استرداد قائمة AFK~ 😢",
+  "success_afk": "لقد انتقلت إلى وضع AFK~ 💤{reason}",
+  "success_afk_reason": "السبب: **{reason}**",
+  "error_afk": "حدث خطأ عند التبديل إلى وضع AFK~ 😢",
+  "command_guide": "تعيين حالة الغياب: {prefix}afk [السبب]؛ وعرض جميع المستخدمين الغائبين: {prefix}afk list."
+}

@@ -1,0 +1,13 @@
+{
+  "command_description": "Mostra i diritti sui token IA rimanenti e il tempo di ricarica.",
+  "embed_title": "Stato Token IA",
+  "embed_tokens": "Token Attuali",
+  "embed_max_tokens": "Capacità Massima",
+  "embed_minute_usage": "Uso al Minuto",
+  "embed_daily_usage": "Uso Giornaliero",
+  "embed_vip": "👑 **Membro VIP:** Limiti elevati premium e ricarica rapida attivi!",
+  "embed_normal": "💡 **Membro Standard:** Si applicano i limiti di token standard. Passa a VIP per aumentarli!",
+  "embed_menu_delete": "Questo menu si chiuderà automaticamente <t:{timestamp}:R>.",
+  "field_next_token": "Prossimo Token tra",
+  "field_full_capacity": "⚡ Capacità Massima!"
+}

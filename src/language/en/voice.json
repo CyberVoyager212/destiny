@@ -1,0 +1,14 @@
+{
+  "error_no_module": "{user}, the voice module is not installed on this bot.",
+  "status_active": "Auto-VC is active in channel **{channel}**.",
+  "status_inactive": "Auto-VC is currently inactive.",
+  "error_invalid_subcommand": "Invalid subcommand! Usage: `voice <join|leave|status>`",
+  "error_not_in_voice": "You must be in a voice channel to use this command!",
+  "success_join": "Bot joined voice channel **{channel}** and will stay connected.",
+  "error_join": "Could not join the voice channel.",
+  "success_leave": "Bot left the voice channel.",
+  "error_leave": "Could not leave the voice channel.",
+  "error_generic": "An error occurred: {error}",
+  "command_description": "Persistent voice channel join system.",
+  "command_guide": "Usage: {prefix}voice <join|leave|status>. Example: {prefix}voice join — makes the bot join a voice channel; {prefix}voice leave disconnects, {prefix}voice status shows state."
+}

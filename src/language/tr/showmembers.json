@@ -1,0 +1,8 @@
+{
+  "loading": "**{user}**, üyeler yükleniyor~ büyük sunucularda biraz sürebilir ⏱",
+  "error_no_members": "Sunucuda hiç üye bulunamadı~ :c",
+  "success": "Toplam **{count} üye bulundu**!\nAşağıdan sunucunun üyelerini .txt olarak indirebilirsin ✨",
+  "error_generic": "**{user}**, uf! Üyeler alınırken bir hata oluştu~ :c",
+  "command_description": "Tüm üye etiketlerini ve ID bilgilerini listeler.",
+  "command_guide": "Kullanım: {prefix}showmembers. Örnek: {prefix}showmembers — sunucudaki tüm üyeleri ve ID'lerini listeler."
+}

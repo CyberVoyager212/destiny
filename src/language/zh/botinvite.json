@@ -1,0 +1,12 @@
+{
+  "command_description": "发送机器人的邀请链接。",
+  "dm_title": "{botName}- 邀请链接",
+  "dm_description": "**🎉 邀请机器人到您的服务器！**\n\n您可以通过单击下面的按钮将机器人添加到您自己的服务器。\n\n🔗 **[邀请链接]({link})**\n\n✨ 将添加所有权限！",
+  "dm_footer": "谢谢！ ❤️",
+  "success_sent": "**{user}**，邀请链接已发送至您的 DM！",
+  "error_dm_closed_title": "DM 关闭",
+  "error_dm_closed_description": "**{username}**，我不能给你发私信！\n\n⚙️ **解决方案：** 从服务器设置中打开 DM：\n> 服务器→隐私设置→“允许来自服务器成员的直接消息”✅",
+  "error_generic_title": "发生错误",
+  "error_generic_description": "⚠️发送邀请链接时出错！\n\n请稍后重试。",
+  "command_guide": "获取机器人邀请链接：{prefix}botinvite。"
+}

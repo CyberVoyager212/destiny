@@ -1,0 +1,18 @@
+{
+  "command_description": "列出最近 50 条审计跟踪",
+  "error_guild_only": "哎呀~ **{user}**，这个命令只能在服务器上使用 😵",
+  "error_no_logs": "嗯~ **{user}**，未找到审核记录:c",
+  "error_fetch": "哎呀〜访问审核日志时出错，**{user}** 😵",
+  "embed_title": "📋 {guild}审核日志",
+  "embed_footer": "第{current}/{total}页",
+  "button_back": "⬅️返回",
+  "button_next": "➡️下一个",
+  "button_close": "关闭",
+  "log_user": "**👤 用户：** {user}",
+  "log_action": "**⚡ 行动：** {action}",
+  "log_target": "**🎯目标：** {target}",
+  "log_reason": "**📝 原因：** {reason}",
+  "reason_none": "未说明原因",
+  "embed_expires": "⏱️ 菜单到期时间：{timestamp}",
+  "command_guide": "查看服务器最近 50 条审计日志：{prefix}auditlog。"
+}

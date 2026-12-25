@@ -1,0 +1,19 @@
+{
+  "command_description": "يعرض الرسائل المحذوفة مؤخرًا مع الوقت الذي تم حذفها فيه أو يمكنك حذف سجلات محددة",
+  "error_guild_only": "Aa~ لا يمكن استخدام هذا الأمر إلا على الخوادم، **{user}** :c",
+  "error_no_messages": "حسنًا~ لم يتم العثور على رسائل محذوفة، **{user}**!",
+  "success_download": "وهنا كافة الرسائل المحذوفة، **{user}**~",
+  "error_no_permission": "عذرًا، **{user}**، غير مسموح لك باستخدام هذا الأمر~",
+  "error_invalid_number": "رقم الرسالة غير صالح!",
+  "success_deleted_single": "تم حذف الرسالة #{num}بنجاح!",
+  "error_user_not_found": "لم يتم العثور على رسائل محذوفة للمستخدم المحدد.",
+  "success_deleted_user": "تم حذف رسالة **{username}** {count}!",
+  "error_no_target": "حدد رقمًا أو اسم مستخدم لحذفه! الاستخدام: احذف dmsgs <الرقم> أو احذف dmsgs <user>",
+  "page_header": "إليك آخر الرسائل المحذوفة، **{user}**~ (صفحة {current}/{total}، الإجمالي: {count})",
+  "usage_info": "💡 الاستخدام:\n• `حذف dmsgs <الرقم>` - حذف الرسالة\n• `delete dmsgs <user>` - حذف كافة رسائل المستخدم",
+  "button_first": "⏪ أولا",
+  "button_prev": "◀️ السابقة",
+  "button_next": "التالي ◀️",
+  "button_last": "آخر ⏩",
+  "command_guide": "عرض الرسائل المحذوفة مؤخرًا: {prefix}deletedmessages؛ ولحذف سجل استخدم {prefix}dmsgs delete <مستخدم> [وقت]، وللتنزيل {prefix}dmsgs download."
+}

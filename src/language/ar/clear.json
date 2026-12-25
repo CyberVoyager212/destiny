@@ -1,0 +1,13 @@
+{
+  "error_invalid_amount": "الرجاء إدخال رقم صالح~",
+  "error_old_messages_confirm": "**{user}**، {count} لا يمكن حذفها بشكل جماعي لأن الرسالة أقدم من 14 يومًا~\nاكتب \"أوافق\" للحذف واحدًا تلو الآخر، أو \"لا أوافق\" للإلغاء.",
+  "timeout": "انتهى الوقت، وتم إلغاء المعاملة ~ :c",
+  "success_old_deleted": "{count} تم حذف الرسالة القديمة واحدة تلو الأخرى~ ✨",
+  "cancelled": "تم إلغاء المعاملة ~ :ج",
+  "success": "إجمالي {count} الرسائل المحذوفة~ ✨",
+  "error_generic": "**{user}**، حدث خطأ ~ حاول مرة أخرى :c",
+  "confirm_word": "تأكيد",
+  "cancel_word": "إلغاء",
+  "command_description": "حذف عدد محدد من الرسائل.",
+  "command_guide": "حذف عدد محدد من الرسائل: {prefix}clear <العدد>، مثلاً {prefix}clear 20."
+}

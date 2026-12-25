@@ -1,0 +1,14 @@
+{
+  "command_description": "Показывает оставшиеся токены ИИ и время обновления.",
+  "embed_title": "Статус токенов ИИ",
+  "embed_tokens": "Текущие токены",
+  "embed_max_tokens": "Макс. емкость",
+  "embed_minute_usage": "Минутное использование",
+  "embed_daily_usage": "Дневное использование",
+  "embed_vip": "👑 **VIP-пользователь:** Премиум-лимиты и быстрое обновление активны!",
+  "embed_normal": "💡 **Обычный пользователь:** Применяются стандартные лимиты. Купите VIP для увеличения!",
+  "embed_menu_delete": "Это меню автоматически закроется <t:{timestamp}:R>.",
+  "field_next_token": "Следующий токен через",
+  "field_full_capacity": "⚡ Полная емкость!",
+  "command_guide": "Run `{prefix}ai` (alias `{prefix}token`) to see your remaining AI credits and refresh time."
+}

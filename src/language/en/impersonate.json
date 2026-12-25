@@ -1,0 +1,7 @@
+{
+  "command_description": "Sends a message on behalf of the specified user.",
+  "error_no_user": "**{user}**, please mention the user to impersonate! >///<",
+  "error_no_message": "**{user}**, you seem to have forgotten to write the message~ qwq",
+  "error_generic": "Huuu~ an error occurred **{user}** :c Please try again!",
+  "command_guide": "Usage: {prefix}impersonate @user <message>. Example: {prefix}impersonate @Alice hello — the message appears as if sent by that user."
+}

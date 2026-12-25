@@ -1,0 +1,8 @@
+{
+  "command_description": "Esclude in blocco gli utenti specificati",
+  "error_no_permission": "Oh~ Nemmeno io ho il permesso di **Ban Membri** **{user}**... cosa posso fare :c",
+  "error_no_users": "**{user}**, devi dirmi chi dovrei bannare~ Non posso fissarti senza capire :<",
+  "success_message": "**{user}**, divieto di massa completato!\n🔨 **Bannato con successo da:** {success} persone\n{error_emoji} **Quelli non riusciti:** {failed} persona ~ mi dispiace, c'è stato un piccolo intoppo :c",
+  "ban_reason": "Divieto di massa - Moderatore: {moderator}",
+  "command_guide": "Admin: usa `{prefix}massban @user1 @user2 ...` per bannare più utenti contemporaneamente."
+}

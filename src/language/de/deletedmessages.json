@@ -1,0 +1,19 @@
+{
+  "command_description": "Zeigt kürzlich gelöschte Nachrichten mit dem Zeitpunkt an, zu dem sie gelöscht wurden, oder Sie können bestimmte Datensätze löschen",
+  "error_guild_only": "Aa~ Dieser Befehl kann nur auf Servern verwendet werden, **{user}** :c",
+  "error_no_messages": "Hmm~ keine gelöschten Nachrichten gefunden, **{user}**!",
+  "success_download": "Hier sind alle gelöschten Nachrichten, **{user}**~",
+  "error_no_permission": "Entschuldigung, **{user}**, Sie sind nicht berechtigt, diesen Befehl zu verwenden~",
+  "error_invalid_number": "Ungültige Nachrichtennummer!",
+  "success_deleted_single": "Nachricht #{num}erfolgreich gelöscht!",
+  "error_user_not_found": "Für den angegebenen Benutzer wurden keine gelöschten Nachrichten gefunden.",
+  "success_deleted_user": "**{username}**s Nachricht {count}wurde gelöscht!",
+  "error_no_target": "Geben Sie eine Nummer oder einen Benutzernamen zum Löschen an! Verwendung: dmsgs <Nummer> löschen oder dmsgs <Benutzer> löschen",
+  "page_header": "Hier sind die letzten gelöschten Nachrichten, **{user}**~ (Seite {current}/{total}, Gesamt: {count})",
+  "usage_info": "💡 Verwendung:\n• „delete dmsgs <Nummer>“ – Nachricht löschen\n• „delete dmsgs <Benutzer>“ – Alle Nachrichten des Benutzers löschen",
+  "button_first": "⏪ Zuerst",
+  "button_prev": "◀️ Zurück",
+  "button_next": "Weiter ▶️",
+  "button_last": "Zuletzt ⏩",
+  "command_guide": "Zeigt zuletzt gelöschte Nachrichten mit Löschzeiten; Unterbefehle dmsgs delete und dmsgs download verwalten die Einträge. Beispiel: {prefix}deletedmessages"
+}

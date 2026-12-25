@@ -1,0 +1,13 @@
+{
+  "error_invalid_side": "Sélectionnez le côté : « pile », « face » ou entrez directement le montant ~ qwq",
+  "error_invalid_amount": "**{user}**, entrez un pari valide~ qwq",
+  "error_insufficient_balance": "**{user}**, vous n'avez pas assez d'argent~ Actuellement : {balance}",
+  "flipping": "**{user}**, je jette de l'argent~ 🥺💫",
+  "win": "**{user}**, **{result}** est arrivé ! ✨\n> Pari : {bet} → Gagner : {winnings}\n> Total : {balance}",
+  "lose": "**{user}**, **{result}** est venu, tu as perdu~ 😢\n> Vous avez perdu : {bet}\n> Reste : {balance}",
+  "error_generic": "**{user}**, quelque chose s'est mal passé qwq~",
+  "heads": "EN ÉCRIVANT",
+  "tails": "têtes",
+  "command_description": "Parie pile ou face sur le lancer de pièce.",
+  "command_guide": "Parie de l'argent sur pile ou face au lancer de pièce.\nExemple : {prefix}coinflip heads 100"
+}

@@ -1,0 +1,7 @@
+{
+  "error_no_message": "**{user}**, scrivi un messaggio~ non puoi inviare messaggi vuoti :c",
+  "success": "**{user}**, il tuo messaggio è stato inviato con successo! ✨",
+  "error_generic": "**{user}**, uff! Si è verificato un problema durante l'invio del messaggio~ riprova :c",
+  "command_description": "Broadcasts a message.",
+  "command_guide": "Usa `{prefix}say <messaggio>` per far pubblicare il testo dal bot nel canale."
+}

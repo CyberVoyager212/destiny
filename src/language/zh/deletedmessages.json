@@ -1,0 +1,19 @@
+{
+  "command_description": "显示最近删除的邮件及其删除时间，或者您可以删除特定记录",
+  "error_guild_only": "啊~这个命令只能在服务器上使用，**{user}** :c",
+  "error_no_messages": "嗯~没有找到已删除的消息，**{user}**！",
+  "success_download": "这是所有已删除的消息，**{user}**~",
+  "error_no_permission": "抱歉，**{user}**，您无权使用该命令~",
+  "error_invalid_number": "留言号码无效！",
+  "success_deleted_single": "消息#{num}已成功删除！",
+  "error_user_not_found": "未找到指定用户的已删除邮件。",
+  "success_deleted_user": "**{username}**的消息{count}已被删除！",
+  "error_no_target": "指定要删除的号码或用户名！用法：删除 dmsgs <number> 或删除 dmsgs <user>",
+  "page_header": "这是最后删除的消息，**{user}**~（页面{current}/{total}，总计：{count}）",
+  "usage_info": "💡用途：\n• `delete dmsgs <number>` - 删除消息\n• `delete dmsgs <user>` - 删除用户的所有消息",
+  "button_first": "⏪ 第一",
+  "button_prev": "◀️ 上一页",
+  "button_next": "下一页▶️",
+  "button_last": "最后⏩",
+  "command_guide": "查看最近删除的消息：{prefix}deletedmessages；用 {prefix}dmsgs delete <用户> [时间] 删除记录，{prefix}dmsgs download 下载记录。"
+}

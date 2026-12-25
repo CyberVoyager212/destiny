@@ -1,0 +1,11 @@
+{
+  "command_description": "Creates an embed message in the specified channel.",
+  "error_no_channel": "ℹ**{user}**, please mention the channel where you want to send the embed message~",
+  "question_title": "**{user}**, enter a title for the embed. _(type 'cancel' to cancel)_",
+  "question_description": "**{user}**, now enter the description. _(type 'cancel' to cancel)_",
+  "info_cancelled": "Operation cancelled~",
+  "success_sent": "**{user}**, embed successfully sent to {channel}!",
+  "error_generic": "**{user}**, an error occurred or the operation timed out~ Please try again :c",
+  "embed_footer": "Created by {user}",
+  "command_guide": "Usage: {prefix}embed #channel. Example: {prefix}embed #announcements — starts the embed creation flow in that channel."
+}

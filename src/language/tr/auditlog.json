@@ -1,0 +1,18 @@
+{
+  "command_description": "Sunucunun son 50 denetim kaydı girişini listeler.",
+  "error_guild_only": "Ooops~ **{user}**, bu komut sadece sunucularda kullanılabilir 😵",
+  "error_no_logs": "Hımm~ **{user}**, denetim kaydı bulunamadı :c",
+  "error_fetch": "Ooops~ Denetim kaydına erişirken bir hata oluştu, **{user}** 😵",
+  "embed_title": "📋 {guild} Denetim Kayıtları",
+  "embed_footer": "Sayfa {current}/{total}",
+  "button_back": "⬅️ Geri",
+  "button_next": "➡️ İleri",
+  "button_close": "Kapat",
+  "log_user": "**👤 Kullanıcı:** {user}",
+  "log_action": "**⚡ Eylem:** {action}",
+  "log_target": "**🎯 Hedef:** {target}",
+  "log_reason": "**📝 Sebep:** {reason}",
+  "reason_none": "Sebep belirtilmemiş",
+  "embed_expires": "⏱️ Menü silinme zamanı: {timestamp}",
+  "command_guide": "Kullanım: {prefix}auditlog. Örnek: {prefix}auditlog — son 50 audit log kaydını (silme, ban, kanal değişikliği vb.) gösterir."
+}

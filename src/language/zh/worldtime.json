@@ -1,0 +1,14 @@
+{
+  "command_description": "显示不同城市的当前时间",
+  "embed_title": "世界时间🌍",
+  "embed_footer": "请求者：{requester}",
+  "error_fetch": "糟糕~ **{user}**，检索世界时间时出错：c 请重试！",
+  "city_istanbul": "🇹🇷 伊斯坦布尔",
+  "city_newyork": "🇺🇸纽约",
+  "city_london": "🇬🇧 伦敦",
+  "city_tokyo": "🇯🇵 东京",
+  "city_sydney": "🇦🇺 悉尼",
+  "city_berlin": "🇩🇪柏林",
+  "city_saopaulo": "🇧🇷圣保罗",
+  "command_guide": "查看世界各地城市的实时时钟：{prefix}worldtime。"
+}

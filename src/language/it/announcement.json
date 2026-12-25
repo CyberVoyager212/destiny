@@ -1,0 +1,11 @@
+{
+  "command_description": "Invia un messaggio di annuncio privato a tutti i membri",
+  "error_no_message": "**{user}**, scrivi l'annuncio che vuoi inviare~",
+  "embed_title": "Annuncio inviato!",
+  "success_sent": "**Invio riuscito:** {count}",
+  "error_failed": "**Impossibile inviare:** {count}",
+  "embed_footer": "Annuncio pubblicato da: {sender}",
+  "error_send": "**{user}**, si è verificato un errore durante l'invio del messaggio di annuncio~ Riprova :c",
+  "dm_title": "📢 **ANNUNCIO**",
+  "command_guide": "Usa `{prefix}announcement <message>` per inviare un DM a tutti i membri nella loro lingua preferita."
+}

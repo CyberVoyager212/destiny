@@ -1,0 +1,21 @@
+{
+  "command_description": "Recomienda anime del grupo de servidores.",
+  "error_no_system": "¡No hay ningún sistema de recomendación de anime instalado en el servidor! 😵",
+  "success_system_deleted": "¡El sistema de recomendación de anime y el grupo se eliminaron con éxito! ✨",
+  "setup_title": "⚙️ Configuración del sistema de recomendación de anime",
+  "setup_description": "No pude encontrar un canal de anime configurado en el servidor. ¿Te gustaría crear un nuevo canal de **🔥┃anime・recomendación** y agregar el **anime {count}predeterminado** al grupo?",
+  "setup_button_yes": "Sí, instalar",
+  "setup_button_no": "Cancelar",
+  "setup_success_title": "¡Instalación exitosa!",
+  "setup_success_description": "Canal creado exitosamente: {channel}🎬 ¡Se ha agregado **{count}Cantidad** al grupo de servidores de anime legendario predeterminado! Los miembros pueden agregar nuevos escribiendo al canal.",
+  "setup_error": "¡Ocurrió un error al crear el canal!",
+  "setup_cancelled": "El proceso de instalación ha sido cancelado.",
+  "setup_timeout": "El tiempo de instalación ha expirado.",
+  "error_empty_pool": "¡Aún no hay anime en la piscina! Primero agregue nombres de anime al canal <#{channelId}>.",
+  "error_all_watched": "**¡Guau!** Agotaste todo el anime en el grupo de servidores ~ ¡No queda ningún anime nuevo para mostrar! 😵",
+  "recommend_title": "🎬 | ¡Tengo una gran recomendación de anime para ti!",
+  "recommend_description": "Tu anime de la suerte de hoy: **{anime}** ✨",
+  "recommend_footer": "{botName}| Anime que no has visto en la piscina: {remaining}",
+  "error_generic": "Hubo un error técnico al hacer la sugerencia~ 😢",
+  "command_guide": "Recomienda un anime del pool del servidor; con «remove» puedes eliminar una entrada. Ejemplo: {prefix}animerecommend remove"
+}

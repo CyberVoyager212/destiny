@@ -1,0 +1,15 @@
+{
+  "error_no_member": "**{user}**, отметьте человека или введите его идентификатор~",
+  "error_invalid_amount": "Введите действительную положительную сумму, пожалуйста~",
+  "error_has_loan": "Вы не можете осуществить перевод, пока у вас есть долг qwq~ Сначала заплатите.",
+  "error_insufficient_balance": "Недостаточный баланс~",
+  "success": "Сумма **{user}**, {emoji} **{amount}** переведена на **{target}**! Нажмите ✅ для подтверждения, ❌ для отмены~",
+  "confirm": "Трансфер успешно подтвержден! 🎉",
+  "cancel": "Трансфер отменен qwq~",
+  "timeout": "⏱ Время истекло, перенос не подтвержден~",
+  "error_generic": "Произошла ошибка. qwq~ попробуйте еще раз.",
+  "btn_confirm": "Подтвердить ✅",
+  "btn_cancel": "Отмена ❌",
+  "command_description": "Transfer money.",
+  "command_guide": "Use `{prefix}transfer <member> <amount>` to send money to another user."
+}
