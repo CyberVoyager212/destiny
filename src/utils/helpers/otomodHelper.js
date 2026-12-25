@@ -22,7 +22,7 @@ function defaultConfig() {
     features: {
       profanity: {
         enabled: true,
-        words: ['sikim', 'oç', 'amk'],
+        words: ['fuck', 'shit', 'bitch', 'asshole', 'cunt', 'nigger', 'faggot', 'whore', 'slut', 'bastard', 'dick', 'pussy', 'cock'],
         action: 'delete',
       },
       antispam: {

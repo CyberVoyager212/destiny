@@ -12,7 +12,7 @@ const DEFAULT_AUTOMOD = {
   enabled: true,
   muteRoleId: null,
   features: {
-    profanity: { enabled: true, words: ['s*ç', 'oç', 'amk'], action: 'delete' },
+    profanity: { enabled: true, words: ['fuck', 'shit', 'bitch', 'asshole', 'cunt', 'nigger', 'faggot', 'whore', 'slut', 'bastard', 'dick', 'pussy', 'cock'], action: 'delete' },
     antispam: {
       enabled: true,
       messages: 5,
